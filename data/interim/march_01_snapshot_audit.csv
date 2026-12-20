@@ -1,0 +1,51 @@
+position,song_snap_a,artist_snap_a,popularity_snap_a,song_snap_b,artist_snap_b,popularity_snap_b,same_song,same_artist,same_popularity,is_identical_position_record
+1,FARDOS,JC Reyes & De La Ghetto,78,FARDOS,JC Reyes & De La Ghetto,79,True,True,False,False
+2,Manos Rotas,DELLAFUENTE & Morad,85,Manos Rotas,DELLAFUENTE & Morad,85,True,True,True,True
+3,LA FALDA,Myke Towers,94,LA FALDA,Myke Towers,94,True,True,True,True
+4,X'CLUSIVO,Gonzy,81,X'CLUSIVO,Gonzy,81,True,True,True,True
+5,LUNA,Feid,97,LUNA,Feid,97,True,True,True,True
+6,M.A.I,Milo j,89,M.A.I,Milo j,89,True,True,True,True
+7,Una Foto Remix (feat. Emilia),Mesita & Nicki Nicole & Tiago PZK,92,Una Foto Remix (feat. Emilia),Mesita & Nicki Nicole & Tiago PZK,92,True,True,True,True
+8,"Young Miko: Bzrp Music Sessions, Vol. 58",Bizarrap & Young Miko,94,Casanova,Soolking & Lola Indigo & Rvfv,82,False,False,False,False
+9,Mamichula - con Nicki Nicole,Trueno,88,Mamichula - con Nicki Nicole,Trueno,88,True,True,True,True
+10,Casanova,Soolking & Lola Indigo & Rvfv,83,Gata Only,FloyyMenor & Cris Mj,90,False,False,False,False
+11,Gata Only,FloyyMenor & Cris Mj,90,"Young Miko: Bzrp Music Sessions, Vol. 58",Bizarrap & Young Miko,94,False,False,False,False
+12,No Te Quieren Conmigo,Gaby Music & Lunay & Luar La L,89,No Te Quieren Conmigo,Gaby Music & Lunay & Luar La L,89,True,True,True,True
+13,La_Original.mp3,Emilia,85,El Patio,Pepe y Vizio & Delaossa & KIDDO,73,False,False,False,False
+14,LA ÚLTIMA,Quevedo,84,La_Original.mp3,Emilia,85,False,False,False,False
+15,PERRO NEGRO,Bad Bunny,95,LA ÚLTIMA,Quevedo,83,False,False,False,False
+16,El Patio,Pepe y Vizio & Delaossa & KIDDO,73,PERRO NEGRO,Bad Bunny,95,False,False,False,False
+17,UNA BACHATA,Lola Indigo,77,UNA BACHATA,Lola Indigo,77,True,True,True,True
+18,Buscando Money,TWENTY SIX & Tayson Kryss,60,Buscando Money,TWENTY SIX & Tayson Kryss,61,True,True,False,False
+19,A 300,JC Reyes & Pedro Calderon & Blacknife,79,A 300,JC Reyes & Pedro Calderon & Blacknife,79,True,True,True,True
+20,CONTIGO (with Tiësto),KAROL G & Tiësto,90,CONTIGO (with Tiësto),KAROL G & Tiësto,90,True,True,True,True
+21,Columbia,Quevedo,92,LA CAPI,Myke Towers,80,False,False,False,False
+22,BAD BOY,Chris Jedi & Gaby Music & Dei V,77,Columbia,Quevedo,91,False,False,False,False
+23,MODELITO,Mora,83,BAD BOY,Chris Jedi & Gaby Music & Dei V,77,False,False,False,False
+24,LA CAPI,Myke Towers,80,MODELITO,Mora,83,False,False,False,False
+25,REINA,Mora,84,EMPELOTICA,Lenny Tavárez & Feid,78,False,False,False,False
+26,DILUVIO,Rauw Alejandro,90,REINA,Mora,84,False,False,False,False
+27,COSAS QUE NO TE DIJE,Saiko,84,Hey Lil Mama,Eladio Carrion,85,False,False,False,False
+28,QLONA,KAROL G,93,Narcotics (with Bryant Myers),Dei V & Bryant Myers,84,False,False,False,False
+29,EMPELOTICA,Lenny Tavárez & Feid,77,DILUVIO,Rauw Alejandro,90,False,False,False,False
+30,Hey Lil Mama,Eladio Carrion,86,COSAS QUE NO TE DIJE,Saiko,84,False,False,False,False
+31,Narcotics (with Bryant Myers),Dei V & Bryant Myers,84,Madrid City,Ana Mena,79,False,False,False,False
+32,Madrid City,Ana Mena,79,OA,Anuel AA & Quevedo & Maluma,86,False,False,False,False
+33,BABY HELLO,Rauw Alejandro,78,QLONA,KAROL G,93,False,False,False,False
+34,OA,Anuel AA & Quevedo & Maluma,86,BABY HELLO,Rauw Alejandro,77,False,False,False,False
+35,POLARIS - Remix,Saiko & Feid & Quevedo,83,POLARIS - Remix,Saiko & Feid & Quevedo,83,True,True,True,True
+36,"Japoni (feat. Camin, Moncho Chavea, Jthyago & Samueliyo Baby)",Oscar el Ruso & Samuel G & Omar Montes,77,La Bachata,Manuel Turizo,86,False,False,False,False
+37,La Bachata,Manuel Turizo,87,"Japoni (feat. Camin, Moncho Chavea, Jthyago & Samueliyo Baby)",Oscar el Ruso & Samuel G & Omar Montes,77,False,False,False,False
+38,LALA,Myke Towers,92,Quien Es Dei V?,Dei V,81,False,False,False,False
+39,Si No Estás,iñigo quintero,93,Si No Estás,iñigo quintero,93,True,True,True,True
+40,Buenas,Quevedo & Saiko,80,Buenas,Quevedo & Saiko,80,True,True,True,True
+41,Quien Es Dei V?,Dei V,81,ASI ES LA VIDA,Enrique Iglesias & Maria Becerra,84,False,False,False,False
+42,ASI ES LA VIDA,Enrique Iglesias & Maria Becerra,84,LALA,Myke Towers,92,False,False,False,False
+43,lady madrizZz,céro,75,VAGABUNDO,Sebastian Yatra & Manuel Turizo & Beéle,86,False,False,False,False
+44,VAGABUNDO,Sebastian Yatra & Manuel Turizo & Beéle,86,lady madrizZz,céro,75,False,False,False,False
+45,Holanda,Jhayco,86,El Cielo,Sky Rompiendo & Feid & Myke Towers,85,False,False,False,False
+46,El Cielo,Sky Rompiendo & Feid & Myke Towers,85,PERREO LENTO,Chris Jedi & Gaby Music & Dei V,73,False,False,False,False
+47,NO PIENSO LLAMAR,Soge Culebra,70,Holanda,Jhayco,86,False,False,False,False
+48,El Mambo,Kiko Rivera,76,Tacos Gucci,Anuel AA,84,False,False,False,False
+49,Tacos Gucci,Anuel AA,84,NO PIENSO LLAMAR,Soge Culebra,70,False,False,False,False
+50,TU$$I (with Dei V),YOVNGCHIMI,76,TU$$I (with Dei V),YOVNGCHIMI,76,True,True,True,True

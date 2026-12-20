@@ -1,0 +1,76 @@
+{
+  "execution_timestamp_utc": "2026-12-20T16:11:28.378097+00:00",
+  "transformation_version": "0.2.0",
+  "config_sha256": "4991ac70c52b813c5df0e4a04a9438f93a6e74a8d758088b0bf0bde5076be436",
+  "raw_dataset": {
+    "filename": "Atlantic_Spain.csv",
+    "path": "data\\raw\\Atlantic_Spain.csv",
+    "size_bytes": 3707510,
+    "sha256": "b004a3d297c271fe4dcc952d2d4b53f7252e97f3696de136a65422ec0e5a3254",
+    "row_count": 27800,
+    "column_count": 11
+  },
+  "output_row_counts": {
+    "chart_observations": 27700,
+    "quarantined_rows": 100,
+    "daily_chart_metadata": 554,
+    "song_master": 575,
+    "data_quality_flags": 1162,
+    "observation_calendar": 559
+  },
+  "summaries": {
+    "date_validation": {
+      "invalid_date_count": 0,
+      "min_date": "2024-05-18",
+      "max_date": "2025-11-27",
+      "calendar_days": 559,
+      "observed_dates": 555,
+      "missing_dates_count": 4,
+      "missing_dates": [
+        "2025-03-14",
+        "2025-03-25",
+        "2025-07-11",
+        "2025-08-13"
+      ],
+      "is_chronologically_ordered": true,
+      "days_with_unexpected_row_count": 1
+    },
+    "march_01_snapshot": {
+      "target_date": "2025-03-01",
+      "total_rows": 100,
+      "exact_duplicate_rows": 15,
+      "identical_position_records": 15,
+      "conflicting_position_records": 35,
+      "songs_in_both_snapshots": 49,
+      "songs_only_in_snapshot_a": 1,
+      "songs_only_in_snapshot_b": 1,
+      "materially_different": true
+    },
+    "identity_resolution": {
+      "raw_unique_songs": 545,
+      "normalized_unique_songs": 538,
+      "raw_unique_artists": 306,
+      "normalized_unique_artists": 301,
+      "provisional_song_ids": 575,
+      "variants_needing_review": 8
+    },
+    "chart_integrity": {
+      "total_rules_triggered": 0,
+      "passed_all_rules": true
+    },
+    "metadata_validation": {
+      "popularity_zero_count": 106,
+      "duration_outlier_count": 0,
+      "single_multitrack_count": 956,
+      "unexpected_album_type_count": 0,
+      "invalid_total_tracks_count": 0,
+      "invalid_explicit_count": 0,
+      "invalid_cover_url_count": 0
+    }
+  },
+  "environment": {
+    "python_version": "3.11.9",
+    "pandas_version": "3.1.2"
+  },
+  "status": "success"
+}

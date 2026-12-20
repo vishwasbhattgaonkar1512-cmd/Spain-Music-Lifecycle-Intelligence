@@ -1,0 +1,576 @@
+song_id,normalized_song,normalized_artist,original_song,original_artist,raw_title_variants,raw_artist_variants,observation_count,review_status,merge_rationale
+0 confianza||rvfv,0 confianza,rvfv,0 CONFIANZA,Rvfv,1,1,20,auto_ok,Single exact raw spelling
+"1 de enero, puntacana||rels b","1 de enero, puntacana",rels b,"1 de Enero, Puntacana",Rels B,1,1,1,auto_ok,Single exact raw spelling
+1000cosas||lola indigo & manuel turizo,1000cosas,lola indigo & manuel turizo,1000COSAS,Lola Indigo & Manuel Turizo,1,1,245,auto_ok,Single exact raw spelling
+100xciento||foreign teck & eladio carrion & de la ghetto,100xciento,foreign teck & eladio carrion & de la ghetto,100xCiento,Foreign Teck & Eladio Carrion & De La Ghetto,1,1,11,auto_ok,Single exact raw spelling
+14 febreros||quevedo,14 febreros,quevedo,14 FEBREROS,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+2am||sebastian yatra & bad gyal,2am,sebastian yatra & bad gyal,2AM,Sebastian Yatra & Bad Gyal,1,1,4,auto_ok,Single exact raw spelling
+2xll||jc reyes & yovngchimi & slayter,2xll,jc reyes & yovngchimi & slayter,2xLL,JC Reyes & YOVNGCHIMI & Slayter,1,1,26,auto_ok,Single exact raw spelling
+3 caídas||saiko,3 caídas,saiko,3 CAÍDAS,SAIKO,1,1,8,auto_ok,Single exact raw spelling
+4 prez||cruz cafuné,4 prez,cruz cafuné,4 PREZ,Cruz Cafuné,1,1,2,auto_ok,Single exact raw spelling
+4to 23||aitana,4to 23,aitana,4TO 23,Aitana,1,1,9,auto_ok,Single exact raw spelling
+50 palos||feid,50 palos,feid,50 PALOS,Feid,1,1,1,auto_ok,Single exact raw spelling
+57||karol g & feid & dfzm,57,karol g & feid & dfzm,57,KAROL G & Feid & DFZM,1,1,18,auto_ok,Single exact raw spelling
+58||jhayco,58,jhayco,58,JHAYCO,1,1,8,auto_ok,Single exact raw spelling
+69||nicky jam & feid,69,nicky jam & feid,69,Nicky Jam & Feid,1,1,41,auto_ok,Single exact raw spelling
+a 300||jc reyes & pedro calderon,a 300,jc reyes & pedro calderon,A 300,JC Reyes & Pedro Calderon,1,1,148,auto_ok,Single exact raw spelling
+a 300||jc reyes & pedro calderon & blacknife,a 300,jc reyes & pedro calderon & blacknife,A 300,JC Reyes & Pedro Calderon & Blacknife,1,1,106,auto_ok,Single exact raw spelling
+a new star (2 0 2 4)||rels b,a new star (2 0 2 4),rels b,a new star (2 0 2 4),Rels B,1,1,16,auto_ok,Single exact raw spelling
+acho pr||bad bunny,acho pr,bad bunny,ACHO PR,Bad Bunny,1,1,7,auto_ok,Single exact raw spelling
+acróstico||shakira,acróstico,shakira,Acróstico,Shakira,1,1,53,auto_ok,Single exact raw spelling
+adivino||myke towers,adivino,myke towers,ADIVINO,Myke Towers,1,1,85,auto_ok,Single exact raw spelling
+adivino||myke towers & bad bunny,adivino,myke towers & bad bunny,ADIVINO,Myke Towers & Bad Bunny,1,1,116,auto_ok,Single exact raw spelling
+akureyri||aitana & sebastian yatra,akureyri,aitana & sebastian yatra,Akureyri,Aitana & Sebastian Yatra,1,1,34,auto_ok,Single exact raw spelling
+alakran||feid,alakran,feid,ALAKRAN,Feid,1,1,3,auto_ok,Single exact raw spelling
+alegría||tiago pzk,alegría,tiago pzk,Alegría,Tiago PZK,1,1,8,auto_ok,Single exact raw spelling
+all i want for christmas is you||mariah carey,all i want for christmas is you,mariah carey,All I Want for Christmas Is You,Mariah Carey,1,1,20,auto_ok,Single exact raw spelling
+alucin||eugenio esquivel & grupo marca registrada & sebastian esquivel,alucin,eugenio esquivel & grupo marca registrada & sebastian esquivel,Alucin,Eugenio Esquivel & Grupo Marca Registrada & Sebastian Esquivel,1,1,35,auto_ok,Single exact raw spelling
+amanece||anuel aa & haze,amanece,anuel aa & haze,Amanece,Anuel AA & Haze,1,1,15,auto_ok,Single exact raw spelling
+amaneció||quevedo,amaneció,quevedo,AMANECIÓ,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+amar de nuevo||rauw alejandro,amar de nuevo,rauw alejandro,Amar De Nuevo,Rauw Alejandro,1,1,1,auto_ok,Single exact raw spelling
+amargura||karol g,amargura,karol g,AMARGURA,KAROL G,1,1,153,auto_ok,Single exact raw spelling
+andando||morad,andando,morad,Andando,Morad,1,1,17,auto_ok,Single exact raw spelling
+antes||rvfv & edu garcía,antes,rvfv & edu garcía,Antes,Rvfv & Edu García,1,1,58,auto_ok,Single exact raw spelling
+antidepresivos||saiko,antidepresivos,saiko,Antidepresivos,Saiko,1,1,136,auto_ok,Single exact raw spelling
+apaga el cel||floyymenor,apaga el cel,floyymenor,APAGA EL CEL,FloyyMenor,1,1,14,auto_ok,Single exact raw spelling
+apaga el cel||floyymenor & lewis somes,apaga el cel,floyymenor & lewis somes,APAGA EL CEL,FloyyMenor & Lewis Somes,1,1,75,auto_ok,Single exact raw spelling
+apt.||rosé & bruno mars,apt.,rosé & bruno mars,APT.,ROSÉ & Bruno Mars,1,1,7,auto_ok,Single exact raw spelling
+aqyne||aitana,aqyne,aitana,AQYNE,Aitana,1,1,3,auto_ok,Single exact raw spelling
+arena y sal||omar montes & saiko & tunvao,arena y sal,omar montes & saiko & tunvao,Arena y Sal,Omar Montes & Saiko & Tunvao,1,1,242,auto_ok,Single exact raw spelling
+arranca (feat. omega)||becky g & omega,arranca (feat. omega),becky g & omega,Arranca (feat. Omega),Becky G & Omega,1,1,69,auto_ok,Single exact raw spelling
+asi es la vida||enrique iglesias & maria becerra,asi es la vida,enrique iglesias & maria becerra,ASI ES LA VIDA,Enrique Iglesias & Maria Becerra,1,1,66,auto_ok,Single exact raw spelling
+attitude (feat. charlie wilson & cash cobain)||don toliver,attitude (feat. charlie wilson & cash cobain),don toliver,ATTITUDE (FEAT. CHARLIE WILSON & CASH COBAIN),Don Toliver,1,1,1,auto_ok,Single exact raw spelling
+aunque llegue otro (feat. jay wheeler)||myke towers,aunque llegue otro (feat. jay wheeler),myke towers,AUNQUE LLEGUE OTRO (feat. Jay Wheeler),Myke Towers,1,1,1,auto_ok,Single exact raw spelling
+ayer y hoy||mora,ayer y hoy,mora,AYER Y HOY,Mora,1,1,2,auto_ok,Single exact raw spelling
+ayer||dellafuente,ayer,dellafuente,Ayer,DELLAFUENTE,1,1,2,auto_ok,Single exact raw spelling
+baby hello||rauw alejandro,baby hello,rauw alejandro,BABY HELLO,Rauw Alejandro,1,1,281,auto_ok,Single exact raw spelling
+baby hello||rauw alejandro & bizarrap,baby hello,rauw alejandro & bizarrap,BABY HELLO,Rauw Alejandro & Bizarrap,1,1,14,auto_ok,Single exact raw spelling
+baby nueva||bad bunny,baby nueva,bad bunny,BABY NUEVA,Bad Bunny,1,1,15,auto_ok,Single exact raw spelling
+bad boy||chris jedi & gaby music & dei v,bad boy,chris jedi & gaby music & dei v,BAD BOY,Chris Jedi & Gaby Music & Dei V,1,1,27,auto_ok,Single exact raw spelling
+badgyal||saiko,badgyal,saiko,BADGYAL,SAIKO,1,1,208,auto_ok,Single exact raw spelling
+bailando bachata||chayanne,bailando bachata,chayanne,Bailando Bachata,Chayanne,1,1,9,auto_ok,Single exact raw spelling
+baja pa' acá||rauw alejandro,baja pa' acá,rauw alejandro,Baja Pa' Acá,Rauw Alejandro,1,1,4,auto_ok,Single exact raw spelling
+bandidona||saiko,bandidona,saiko,Bandidona,Saiko,1,1,13,auto_ok,Single exact raw spelling
+bandit||don toliver,bandit,don toliver,BANDIT,Don Toliver,1,1,1,auto_ok,Single exact raw spelling
+barro||duki,barro,duki,Barro,Duki,1,1,1,auto_ok,Single exact raw spelling
+baticano||bad bunny,baticano,bad bunny,BATICANO,Bad Bunny,1,1,5,auto_ok,Single exact raw spelling
+bby boo - remix||izaak & jhayco & anuel aa,bby boo - remix,izaak & jhayco & anuel aa,BBY BOO - REMIX,iZaak & Jhayco & Anuel AA,1,1,115,auto_ok,Single exact raw spelling
+beautiful things||benson boone,beautiful things,benson boone,Beautiful Things,Benson Boone,1,1,91,auto_ok,Single exact raw spelling
+bendecido||eladio carrion,bendecido,eladio carrion,Bendecido,Eladio Carrion,1,1,6,auto_ok,Single exact raw spelling
+"besame (feat. tiago pzk, khea & neo pistea) - remix||bhavi & seven kayne & milo j","besame (feat. tiago pzk, khea & neo pistea) - remix",bhavi & seven kayne & milo j,"BESAME (feat. Tiago PZK, Khea & Neo Pistea) - Remix",Bhavi & Seven Kayne & Milo j,1,1,11,auto_ok,Single exact raw spelling
+besitos bb 2.0||el perla & omar montes & saiko,besitos bb 2.0,el perla & omar montes & saiko,Besitos BB 2.0,El Perla & Omar Montes & SAIKO,1,1,11,auto_ok,Single exact raw spelling
+beso prohibido||beny jr,beso prohibido,beny jr,Beso Prohibido,Beny Jr,1,1,1,auto_ok,Single exact raw spelling
+besos (with kidd keo & neelo)||swaggglock & kidd keo & neelo,besos (with kidd keo & neelo),swaggglock & kidd keo & neelo,BESOS (with Kidd Keo & Neelo),SwaggGlock & Kidd Keo & Neelo,1,1,30,auto_ok,Single exact raw spelling
+beso||rosalía & rauw alejandro,beso,rosalía & rauw alejandro,BESO,ROSALÍA & Rauw Alejandro,1,1,142,auto_ok,Single exact raw spelling
+birds of a feather||billie eilish,birds of a feather,billie eilish,BIRDS OF A FEATHER,Billie Eilish,1,1,2,auto_ok,Single exact raw spelling
+boreal||saiko,boreal,saiko,BOREAL,SAIKO,1,1,4,auto_ok,Single exact raw spelling
+brindis||duki,brindis,duki,Brindis,Duki,1,1,3,auto_ok,Single exact raw spelling
+bubalu||feid,bubalu,feid,BUBALU,Feid,1,1,7,auto_ok,Single exact raw spelling
+bubalu||feid & rema,bubalu,feid & rema,BUBALU,Feid & Rema,1,1,6,auto_ok,Single exact raw spelling
+buenas noches||quevedo,buenas noches,quevedo,BUENAS NOCHES,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+buenas||quevedo & saiko,buenas,quevedo & saiko,Buenas,Quevedo & SAIKO | Quevedo & Saiko,1,2,169,needs_review,Merged via NFKC/case/whitespace normalization
+buscando money||twenty six & tayson kryss,buscando money,twenty six & tayson kryss,Buscando Money,TWENTY SIX & Tayson Kryss,1,1,72,auto_ok,Single exact raw spelling
+buscarte lejos||duki,buscarte lejos,duki,Buscarte Lejos,Duki,1,1,7,auto_ok,Single exact raw spelling
+caché||myke towers,caché,myke towers,CACHÉ,Myke Towers,1,1,1,auto_ok,Single exact raw spelling
+cafe malibú||sech & mora & saiko,cafe malibú,sech & mora & saiko,Cafe Malibú,Sech & Mora & Saiko,1,1,59,auto_ok,Single exact raw spelling
+call me maybe||duki,call me maybe,duki,CALL ME MAYBE,Duki,1,1,1,auto_ok,Single exact raw spelling
+cangrinaje||cruz cafuné,cangrinaje,cruz cafuné,Cangrinaje,Cruz Cafuné,1,1,1,auto_ok,Single exact raw spelling
+capri sun||b10 & kilvertz,capri sun,b10 & kilvertz,Capri Sun,B10 & Kilvertz,1,1,14,auto_ok,Single exact raw spelling
+carita triste||ana mena & emilia,carita triste,ana mena & emilia,CARITA TRISTE,Ana Mena & Emilia,1,1,84,auto_ok,Single exact raw spelling
+cartera & tacos||myke towers,cartera & tacos,myke towers,CARTERA & TACOS,Myke Towers,1,1,1,auto_ok,Single exact raw spelling
+casanova||soolking & lola indigo & rvfv,casanova,soolking & lola indigo & rvfv,Casanova,Soolking & Lola Indigo & Rvfv,1,1,167,auto_ok,Single exact raw spelling
+caserio||yandel & saiko,caserio,yandel & saiko,Caserio,Yandel & SAIKO,1,1,1,auto_ok,Single exact raw spelling
+caída del cielo <3||rels b,caída del cielo <3,rels b,caída del cielo <3,Rels B,1,1,2,auto_ok,Single exact raw spelling
+celine (with kidd keo)||ghost killer track & kidd keo,celine (with kidd keo),ghost killer track & kidd keo,Celine (with Kidd Keo),Ghost Killer Track & Kidd Keo,1,1,55,auto_ok,Single exact raw spelling
+cha cha cha||käärijä,cha cha cha,käärijä,Cha Cha Cha,Käärijä,1,1,3,auto_ok,Single exact raw spelling
+chapiadora.com||quevedo,chapiadora.com,quevedo,CHAPIADORA.COM,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+chihiro||billie eilish,chihiro,billie eilish,CHIHIRO,Billie Eilish,1,1,7,auto_ok,Single exact raw spelling
+chorrito pa las animas||feid,chorrito pa las animas,feid,CHORRITO PA LAS ANIMAS,Feid,1,1,28,auto_ok,Single exact raw spelling
+chula||jc reyes,chula,jc reyes,CHULA,JC Reyes,1,1,8,auto_ok,Single exact raw spelling
+chulo pt.2||bad gyal & tokischa & young miko,chulo pt.2,bad gyal & tokischa & young miko,Chulo pt.2,Bad Gyal & Tokischa & Young Miko,1,1,87,auto_ok,Single exact raw spelling
+cine 🚬||duki,cine 🚬,duki,Cine 🚬,Duki,1,1,1,auto_ok,Single exact raw spelling
+classy 101||feid,classy 101,feid,CLASSY 101,Feid,1,1,28,auto_ok,Single exact raw spelling
+classy 101||feid & young miko,classy 101,feid & young miko,CLASSY 101 | Classy 101,Feid & Young Miko,2,1,183,needs_review,Merged via NFKC/case/whitespace normalization
+clavaito||chanel & abraham mateo,clavaito,chanel & abraham mateo,Clavaito,Chanel & Abraham Mateo,1,1,153,auto_ok,Single exact raw spelling
+coco chanel||eladio carrion,coco chanel,eladio carrion,Coco Chanel,Eladio Carrion,1,1,127,auto_ok,Single exact raw spelling
+coco loco||maluma,coco loco,maluma,COCO LOCO,Maluma,1,1,113,auto_ok,Single exact raw spelling
+cohete||shakira,cohete,shakira,Cohete,Shakira,1,1,6,auto_ok,Single exact raw spelling
+colmillo||tainy,colmillo,tainy,COLMILLO,Tainy,1,1,9,auto_ok,Single exact raw spelling
+columbia||quevedo,columbia,quevedo,Columbia,Quevedo,1,1,462,auto_ok,Single exact raw spelling
+cometa halley||saiko,cometa halley,saiko,COMETA HALLEY,SAIKO,1,1,8,auto_ok,Single exact raw spelling
+committed||rauw alejandro,committed,rauw alejandro,Committed,Rauw Alejandro,1,1,1,auto_ok,Single exact raw spelling
+como camarón||estopa,como camarón,estopa,Como Camarón,Estopa,1,1,35,auto_ok,Single exact raw spelling
+como suenan las estrellas||saiko,como suenan las estrellas,saiko,COMO SUENAN LAS ESTRELLAS,SAIKO,1,1,22,auto_ok,Single exact raw spelling
+competencia||myke towers,competencia,myke towers,COMPETENCIA,Myke Towers,1,1,2,auto_ok,Single exact raw spelling
+comuna 3||jc reyes & the rude boyz,comuna 3,jc reyes & the rude boyz,COMUNA 3,JC Reyes & The Rude Boyz,1,1,2,auto_ok,Single exact raw spelling
+comuna 3||jc reyes & the rudeboyz,comuna 3,jc reyes & the rudeboyz,COMUNA 3,JC Reyes & The Rudeboyz,1,1,120,auto_ok,Single exact raw spelling
+conexión||cano,conexión,cano,Conexión,Cano,1,1,14,auto_ok,Single exact raw spelling
+conexión||cano & jc reyes,conexión,cano & jc reyes,Conexión,Cano & JC Reyes,1,1,2,auto_ok,Single exact raw spelling
+constelación||duki,constelación,duki,Constelación,Duki,1,1,8,auto_ok,Single exact raw spelling
+constelación||duki & lia kali,constelación,duki & lia kali,Constelación,Duki & Lia Kali,1,1,2,auto_ok,Single exact raw spelling
+contigo (with tiësto)||karol g & tiësto,contigo (with tiësto),karol g & tiësto,CONTIGO (with Tiësto),KAROL G & Tiësto,1,1,34,auto_ok,Single exact raw spelling
+copa vacía||shakira & manuel turizo,copa vacía,shakira & manuel turizo,Copa Vacía,Shakira & Manuel Turizo,1,1,27,auto_ok,Single exact raw spelling
+corazón roto - remix||brray & jhayco & ryan castro,corazón roto - remix,brray & jhayco & ryan castro,Corazón Roto - Remix,Brray & Jhayco & Ryan Castro,1,1,33,auto_ok,Single exact raw spelling
+corazón roto pt. 3||brray & anuel aa & chencho corleone,corazón roto pt. 3,brray & anuel aa & chencho corleone,Corazón Roto pt. 3,Brray & Anuel AA & Chencho Corleone,1,1,104,auto_ok,Single exact raw spelling
+corazón vacío||maria becerra,corazón vacío,maria becerra,CORAZÓN VACÍO,Maria Becerra,1,1,101,auto_ok,Single exact raw spelling
+corleone||saiko,corleone,saiko,CORLEONE,Saiko,1,1,20,auto_ok,Single exact raw spelling
+corleone||saiko & yandel,corleone,saiko & yandel,CORLEONE,Saiko & Yandel,1,1,7,auto_ok,Single exact raw spelling
+cosa nuestra||rauw alejandro,cosa nuestra,rauw alejandro,Cosa Nuestra,Rauw Alejandro,1,1,2,auto_ok,Single exact raw spelling
+cosas pendientes||maluma,cosas pendientes,maluma,Cosas Pendientes,Maluma,1,1,2,auto_ok,Single exact raw spelling
+cosas que no te dije||saiko,cosas que no te dije,saiko,COSAS QUE NO TE DIJE,SAIKO | Saiko,1,2,252,needs_review,Merged via NFKC/case/whitespace normalization
+cosmeticos||myke towers,cosmeticos,myke towers,COSMETICOS,Myke Towers,1,1,2,auto_ok,Single exact raw spelling
+cruel summer||taylor swift,cruel summer,taylor swift,Cruel Summer,Taylor Swift,1,1,1,auto_ok,Single exact raw spelling
+crush||sky rompiendo & dei v,crush,sky rompiendo & dei v,CRUSH,Sky Rompiendo & Dei V,1,1,137,auto_ok,Single exact raw spelling
+cuando te vi | crossover #5||big one & maria becerra & trueno,cuando te vi | crossover #5,big one & maria becerra & trueno,Cuando Te Vi | CROSSOVER #5,Big One & Maria Becerra & Trueno,1,1,114,auto_ok,Single exact raw spelling
+cupido||engel montaz & kuv507 & latinnites music,cupido,engel montaz & kuv507 & latinnites music,Cupido,Engel Montaz & Kuv507 & Latinnites Music,1,1,15,auto_ok,Single exact raw spelling
+cupido||tini,cupido,tini,Cupido,TINI,1,1,105,auto_ok,Single exact raw spelling
+cybertruck||bad bunny,cybertruck,bad bunny,CYBERTRUCK,Bad Bunny,1,1,8,auto_ok,Single exact raw spelling
+cómo te atreves||morat,cómo te atreves,morat,Cómo Te Atreves,Morat,1,1,1,auto_ok,Single exact raw spelling
+córcega||mora,córcega,mora,CÓRCEGA,Mora,1,1,4,auto_ok,Single exact raw spelling
+cúrame||rauw alejandro,cúrame,rauw alejandro,Cúrame,Rauw Alejandro,1,1,15,auto_ok,Single exact raw spelling
+dararí||aitana,dararí,aitana,Dararí,Aitana,1,1,6,auto_ok,Single exact raw spelling
+de plastilina||lola indigo & pepe y vizio,de plastilina,lola indigo & pepe y vizio,DE PLASTILINA,Lola Indigo & Pepe y Vizio,1,1,2,auto_ok,Single exact raw spelling
+degenere 👑 (feat. benny blanco)||myke towers,degenere 👑 (feat. benny blanco),myke towers,DEGENERE 👑 (feat. benny blanco),Myke Towers,1,1,39,auto_ok,Single exact raw spelling
+demo #5: nostalgia - spanglish version||flowgpt,demo #5: nostalgia - spanglish version,flowgpt,DEMO #5: nostalgIA - Spanglish Version,FlowGPT,1,1,2,auto_ok,Single exact raw spelling
+deportivo||blessd & anuel aa,deportivo,blessd & anuel aa,DEPORTIVO,Blessd & Anuel AA,1,1,4,auto_ok,Single exact raw spelling
+desataaa||ovy on the drums & myke towers & saiko,desataaa,ovy on the drums & myke towers & saiko,DESATAAA,Ovy On The Drums & Myke Towers & SAIKO | Ovy On The Drums & Myke Towers & Saiko,1,2,113,needs_review,Merged via NFKC/case/whitespace normalization
+despechá||rosalía,despechá,rosalía,DESPECHÁ,ROSALÍA,1,1,51,auto_ok,Single exact raw spelling
+después de la 1||cris mj & floyymenor,después de la 1,cris mj & floyymenor,Después De La 1,Cris Mj & FloyyMenor,1,1,63,auto_ok,Single exact raw spelling
+desquite||feid,desquite,feid,DESQUITE,Feid,1,1,1,auto_ok,Single exact raw spelling
+detrás del dj||rels b,detrás del dj,rels b,Detrás del DJ,Rels B,1,1,1,auto_ok,Single exact raw spelling
+diabla||los diozes,diabla,los diozes,DIABLA,Los Diozes,1,1,25,auto_ok,Single exact raw spelling
+diablita (feat. yovngchimi)||myke towers,diablita (feat. yovngchimi),myke towers,DIABLITA (feat. YOVNGCHIMI),Myke Towers,1,1,9,auto_ok,Single exact raw spelling
+diabólica||cris mj,diabólica,cris mj,Diabólica,Cris Mj,1,1,156,auto_ok,Single exact raw spelling
+diamonds||mora,diamonds,mora,DIAMONDS,Mora,1,1,4,auto_ok,Single exact raw spelling
+dicelo||lianet rivero & lia & gatillo,dicelo,lianet rivero & lia & gatillo,Dicelo,Lianet Rivero & Lia & Gatillo,1,1,4,auto_ok,Single exact raw spelling
+die with a smile||lady gaga & bruno mars,die with a smile,lady gaga & bruno mars,Die With A Smile,Lady Gaga & Bruno Mars,1,1,48,auto_ok,Single exact raw spelling
+diluvio||rauw alejandro,diluvio,rauw alejandro,DILUVIO,Rauw Alejandro,1,1,187,auto_ok,Single exact raw spelling
+dinero y fama (feat. omar montes)||myke towers,dinero y fama (feat. omar montes),myke towers,DINERO y FAMA (feat. Omar Montes),Myke Towers,1,1,1,auto_ok,Single exact raw spelling
+dios #1||cruz cafuné,dios #1,cruz cafuné,Dios #1,Cruz Cafuné,1,1,1,auto_ok,Single exact raw spelling
+do it 4 th€ gram||cruz cafuné,do it 4 th€ gram,cruz cafuné,do it 4 th€ gram,Cruz Cafuné,1,1,1,auto_ok,Single exact raw spelling
+doblexxó||j balvin,doblexxó,j balvin,Doblexxó,J Balvin,1,1,12,auto_ok,Single exact raw spelling
+don't lie||duki,don't lie,duki,don't liE,Duki,1,1,5,auto_ok,Single exact raw spelling
+donde se aprende a querer?||mora,donde se aprende a querer?,mora,DONDE SE APRENDE A QUERER?,Mora,1,1,152,auto_ok,Single exact raw spelling
+dubai||trueno & beny jr,dubai,trueno & beny jr,DUBAI,Trueno & Beny Jr,1,1,8,auto_ok,Single exact raw spelling
+duro de verdad pt.2||los sufridos,duro de verdad pt.2,los sufridos,Duro De Verdad pt.2,Los Sufridos,1,1,1,auto_ok,Single exact raw spelling
+duro de verdad pt.2||los sufridos & bad gyal,duro de verdad pt.2,los sufridos & bad gyal,Duro De Verdad pt.2,Los Sufridos & Bad Gyal,1,1,68,auto_ok,Single exact raw spelling
+duro||quevedo,duro,quevedo,DURO,Quevedo,1,1,26,auto_ok,Single exact raw spelling
+déjame entrar||rauw alejandro,déjame entrar,rauw alejandro,Déjame Entrar,Rauw Alejandro,1,1,9,auto_ok,Single exact raw spelling
+el chacal||mora,el chacal,mora,EL CHACAL,Mora,1,1,4,auto_ok,Single exact raw spelling
+el cielo||sky rompiendo & feid & myke towers,el cielo,sky rompiendo & feid & myke towers,El Cielo,Sky Rompiendo & Feid & Myke Towers,1,1,270,auto_ok,Single exact raw spelling
+el condenao||lola indigo,el condenao,lola indigo,EL CONDENAO,Lola Indigo,1,1,12,auto_ok,Single exact raw spelling
+el conjuntito||el bobe & omar montes,el conjuntito,el bobe & omar montes,El Conjuntito,El Bobe & Omar Montes,1,1,180,auto_ok,Single exact raw spelling
+el destello||juanjo bona & martin urrutia,el destello,juanjo bona & martin urrutia,El Destello,Juanjo Bona & Martin Urrutia,1,1,1,auto_ok,Single exact raw spelling
+el estribillo||quevedo,el estribillo,quevedo,EL ESTRIBILLO,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+el fin del mundo||la la love you,el fin del mundo,la la love you,El Fin del Mundo,La La Love You,1,1,98,auto_ok,Single exact raw spelling
+el jefe||shakira & fuerza regida,el jefe,shakira & fuerza regida,El Jefe,Shakira & Fuerza Regida,1,1,10,auto_ok,Single exact raw spelling
+el malo||eladio carrion,el malo,eladio carrion,El Malo,Eladio Carrion,1,1,27,auto_ok,Single exact raw spelling
+el mambo||kiko rivera,el mambo,kiko rivera,El Mambo,Kiko Rivera,1,1,144,auto_ok,Single exact raw spelling
+el merengue||marshmello,el merengue,marshmello,El Merengue,Marshmello,1,1,317,auto_ok,Single exact raw spelling
+el merengue||marshmello & manuel turizo,el merengue,marshmello & manuel turizo,El Merengue,Marshmello & Manuel Turizo,1,1,170,auto_ok,Single exact raw spelling
+el pantalon - rumbas||omar montes,el pantalon - rumbas,omar montes,EL PANTALON - RUMBAS,Omar Montes,1,1,101,auto_ok,Single exact raw spelling
+el patio||pepe y vizio & delaossa & kiddo,el patio,pepe y vizio & delaossa & kiddo,El Patio,Pepe y Vizio & Delaossa & KIDDO,1,1,151,auto_ok,Single exact raw spelling
+el tonto||lola indigo,el tonto,lola indigo,EL TONTO,Lola Indigo,1,1,205,auto_ok,Single exact raw spelling
+ella baila sola||eslabon armado,ella baila sola,eslabon armado,Ella Baila Sola,Eslabon Armado,1,1,84,auto_ok,Single exact raw spelling
+empelotica||lenny tavárez & feid,empelotica,lenny tavárez & feid,EMPELOTICA,Lenny Tavárez & Feid,1,1,35,auto_ok,Single exact raw spelling
+emrata||myke towers,emrata,myke towers,EMRATA,Myke Towers,1,1,1,auto_ok,Single exact raw spelling
+en to lao||haze & jhayco,en to lao,haze & jhayco,En To Lao,Haze & Jhayco,1,1,11,auto_ok,Single exact raw spelling
+enamórate||nicki nicole & bad gyal,enamórate,nicki nicole & bad gyal,Enamórate,Nicki Nicole & Bad Gyal,1,1,15,auto_ok,Single exact raw spelling
+eroticaaaaaaa||gonzy,eroticaaaaaaa,gonzy,EROTICAAAAAAA,Gonzy,1,1,15,auto_ok,Single exact raw spelling
+es un secreto||plan b,es un secreto,plan b,Es un Secreto,Plan B,1,1,13,auto_ok,Single exact raw spelling
+escriurem||chiara oliver & martin urrutia,escriurem,chiara oliver & martin urrutia,Escriurem,Chiara Oliver & Martin Urrutia,1,1,1,auto_ok,Single exact raw spelling
+eskeleto||saiko,eskeleto,saiko,ESKELETO,SAIKO,1,1,113,auto_ok,Single exact raw spelling
+espectacular||sky rompiendo & rauw alejandro,espectacular,sky rompiendo & rauw alejandro,Espectacular,Sky Rompiendo & Rauw Alejandro,1,1,2,auto_ok,Single exact raw spelling
+espresso martini||rauw alejandro,espresso martini,rauw alejandro,Espresso Martini,Rauw Alejandro,1,1,5,auto_ok,Single exact raw spelling
+espresso||sabrina carpenter,espresso,sabrina carpenter,Espresso,Sabrina Carpenter,1,1,24,auto_ok,Single exact raw spelling
+europapa||joost,europapa,joost,Europapa,Joost,1,1,5,auto_ok,Single exact raw spelling
+eva longoria||ozuna,eva longoria,ozuna,Eva Longoria,Ozuna,1,1,90,auto_ok,Single exact raw spelling
+extasisssssss||saiko,extasisssssss,saiko,Extasisssssss,Saiko,1,1,43,auto_ok,Single exact raw spelling
+falsos recuerdos||abraham mateo & omar montes,falsos recuerdos,abraham mateo & omar montes,Falsos Recuerdos,Abraham Mateo & Omar Montes,1,1,24,auto_ok,Single exact raw spelling
+fantasías||mora,fantasías,mora,FANTASÍAS,Mora,1,1,6,auto_ok,Single exact raw spelling
+fardos||jc reyes & de la ghetto,fardos,jc reyes & de la ghetto,FARDOS,JC Reyes & De La Ghetto,1,1,159,auto_ok,Single exact raw spelling
+fecha - intro extended||renzo pianciola,fecha - intro extended,renzo pianciola,Fecha - Intro Extended,Renzo Pianciola,1,1,2,auto_ok,Single exact raw spelling
+fecha||feid & yandel,fecha,feid & yandel,Fecha,Feid & Yandel,1,1,5,auto_ok,Single exact raw spelling
+feliz navidad||josé feliciano,feliz navidad,josé feliciano,Feliz Navidad,José Feliciano,1,1,3,auto_ok,Single exact raw spelling
+feliz navidad||saiko,feliz navidad,saiko,Feliz Navidad,Saiko,1,1,2,auto_ok,Single exact raw spelling
+ferxxo 151||feid,ferxxo 151,feid,FERXXO 151,Feid,1,1,20,auto_ok,Single exact raw spelling
+ferxxo 151||feid & icon,ferxxo 151,feid & icon,FERXXO 151,Feid & ICON,1,1,35,auto_ok,Single exact raw spelling
+ferxxo 30||feid,ferxxo 30,feid,FERXXO 30,Feid,1,1,2,auto_ok,Single exact raw spelling
+ferxxo edition||feid,ferxxo edition,feid,FERXXO EDITION,Feid,1,1,2,auto_ok,Single exact raw spelling
+figo||dellafuente & morad,figo,dellafuente & morad,Figo,DELLAFUENTE & Morad,1,1,1,auto_ok,Single exact raw spelling
+finales de agosto||saiko,finales de agosto,saiko,FINALES DE AGOSTO,SAIKO,1,1,2,auto_ok,Single exact raw spelling
+fina||bad bunny,fina,bad bunny,FINA,Bad Bunny,1,1,36,auto_ok,Single exact raw spelling
+flow violento - remix||yosoyplex & ruven,flow violento - remix,yosoyplex & ruven,Flow Violento - Remix,YoSoyPlex & Ruven,1,1,8,auto_ok,Single exact raw spelling
+flowers||miley cyrus,flowers,miley cyrus,Flowers,Miley Cyrus,1,1,18,auto_ok,Single exact raw spelling
+"flowhot (feat. arcángel, de la ghetto, randy)||the academy: segunda misión & sech & dalex","flowhot (feat. arcángel, de la ghetto, randy)",the academy: segunda misión & sech & dalex,"FLOWHOT (feat. Arcángel, De La Ghetto, Randy)",The Academy: Segunda Misión & Sech & Dalex,1,1,1,auto_ok,Single exact raw spelling
+fortnight (feat. post malone)||taylor swift,fortnight (feat. post malone),taylor swift,Fortnight (feat. Post Malone),Taylor Swift,1,1,9,auto_ok,Single exact raw spelling
+fosforito||dellafuente,fosforito,dellafuente,Fosforito,DELLAFUENTE,1,1,1,auto_ok,Single exact raw spelling
+friki||gonzy,friki,gonzy,FRIKI,Gonzy,1,1,198,auto_ok,Single exact raw spelling
+fruto||bizarrap & milo j,fruto,bizarrap & milo j,Fruto,Bizarrap & Milo j,1,1,36,auto_ok,Single exact raw spelling
+frío||myke towers,frío,myke towers,FRÍO,Myke Towers,1,1,1,auto_ok,Single exact raw spelling
+"fé, cojones y paciencia||eladio carrion","fé, cojones y paciencia",eladio carrion,"Fé, Cojones y Paciencia",Eladio Carrion,1,1,1,auto_ok,Single exact raw spelling
+g-wa||zheus,g-wa,zheus,G-WA,ZHEUS,1,1,5,auto_ok,Single exact raw spelling
+gangster (pqfnedg)||ovy on the drums & quevedo & yandel,gangster (pqfnedg),ovy on the drums & quevedo & yandel,GANGSTER (PQFNEDG),Ovy On The Drums & Quevedo & Yandel,1,1,12,auto_ok,Single exact raw spelling
+gangsters y pistolas||feid,gangsters y pistolas,feid,GANGSTERS Y PISTOLAS,Feid,1,1,2,auto_ok,Single exact raw spelling
+gata only (mashup)||dj agus lima,gata only (mashup),dj agus lima,Gata Only (Mashup),Dj Agus Lima,1,1,2,auto_ok,Single exact raw spelling
+gata only||floyymenor,gata only,floyymenor,Gata Only,FloyyMenor,1,1,55,auto_ok,Single exact raw spelling
+gata only||floyymenor & cris mj,gata only,floyymenor & cris mj,Gata Only,FloyyMenor & Cris Mj,1,1,161,auto_ok,Single exact raw spelling
+gatita gangster||karol g,gatita gangster,karol g,GATITA GANGSTER,KAROL G,1,1,63,auto_ok,Single exact raw spelling
+gatitas sandungueras vol.1||alvaro diaz,gatitas sandungueras vol.1,alvaro diaz,GATITAS SANDUNGUERAS VOL.1,Alvaro Diaz,1,1,46,auto_ok,Single exact raw spelling
+gitana (feat. bryartz)||pablo chill-e,gitana (feat. bryartz),pablo chill-e,Gitana (feat. Bryartz),Pablo Chill-E,1,1,45,auto_ok,Single exact raw spelling
+goteras||omar montes & jc reyes,goteras,omar montes & jc reyes,Goteras,Omar Montes & JC Reyes,1,1,145,auto_ok,Single exact raw spelling
+gracias por nada||bad bunny,gracias por nada,bad bunny,GRACIAS POR NADA,Bad Bunny,1,1,7,auto_ok,Single exact raw spelling
+gran día||mau y ricky & guaynaa,gran día,mau y ricky & guaynaa,Gran Día,Mau y Ricky & Guaynaa,1,1,13,auto_ok,Single exact raw spelling
+gran vía||quevedo,gran vía,quevedo,GRAN VÍA,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+guay||ozuna & bad gyal,guay,ozuna & bad gyal,Guay,Ozuna & Bad Gyal,1,1,90,auto_ok,Single exact raw spelling
+hablame claro||yandel,hablame claro,yandel,HABLAME CLARO,Yandel,1,1,1,auto_ok,Single exact raw spelling
+hablame claro||yandel & feid,hablame claro,yandel & feid,HABLAME CLARO | Hablame Claro,Yandel & Feid,2,1,27,needs_review,Merged via NFKC/case/whitespace normalization
+hala madrid ...y nada más||real madrid,hala madrid ...y nada más,real madrid,Hala Madrid ...y nada más,Real Madrid,1,1,1,auto_ok,Single exact raw spelling
+halo||quevedo,halo,quevedo,HALO,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+hardaway||duki,hardaway,duki,Hardaway,Duki,1,1,1,auto_ok,Single exact raw spelling
+hasta olvidarte||mau y ricky,hasta olvidarte,mau y ricky,Hasta Olvidarte,Mau y Ricky,1,1,6,auto_ok,Single exact raw spelling
+hay lupita||lomiiel,hay lupita,lomiiel,HAY LUPITA,Lomiiel,1,1,103,auto_ok,Single exact raw spelling
+hay lupita||megan koffe,hay lupita,megan koffe,Hay Lupita,Megan Koffe,1,1,13,auto_ok,Single exact raw spelling
+haz lo que quieras conmigo||walls,haz lo que quieras conmigo,walls,haz lo que quieras conmigo,Walls,1,1,20,auto_ok,Single exact raw spelling
+headshot||anuel aa,headshot,anuel aa,Headshot,Anuel AA,1,1,1,auto_ok,Single exact raw spelling
+heavy is the crown||linkin park,heavy is the crown,linkin park,Heavy Is the Crown,Linkin Park,1,1,1,auto_ok,Single exact raw spelling
+heavyweight||eladio carrion,heavyweight,eladio carrion,Heavyweight,Eladio Carrion,1,1,1,auto_ok,Single exact raw spelling
+hermosa casualidad||sen senra & aitana,hermosa casualidad,sen senra & aitana,Hermosa Casualidad,Sen Senra & Aitana,1,1,6,auto_ok,Single exact raw spelling
+hey bb||saiko,hey bb,saiko,HEY BB,SAIKO,1,1,5,auto_ok,Single exact raw spelling
+hey lil mama||eladio carrion,hey lil mama,eladio carrion,Hey Lil Mama,Eladio Carrion,1,1,77,auto_ok,Single exact raw spelling
+hey mor||ozuna,hey mor,ozuna,Hey Mor,Ozuna,1,1,97,auto_ok,Single exact raw spelling
+hibiki||bad bunny,hibiki,bad bunny,HIBIKI,Bad Bunny,1,1,49,auto_ok,Single exact raw spelling
+historias por contar||operación triunfo 2023,historias por contar,operación triunfo 2023,Historias Por Contar,Operación Triunfo 2023,1,1,3,auto_ok,Single exact raw spelling
+holanda||jhayco,holanda,jhayco,Holanda,Jhayco,1,1,218,auto_ok,Single exact raw spelling
+holly jolly christmas||michael bublé,holly jolly christmas,michael bublé,Holly Jolly Christmas,Michael Bublé,1,1,3,auto_ok,Single exact raw spelling
+houdini||dua lipa,houdini,dua lipa,Houdini,Dua Lipa,1,1,7,auto_ok,Single exact raw spelling
+hoy||valentino merlo & the la planta,hoy,valentino merlo & the la planta,Hoy,Valentino Merlo & The La Planta,1,1,6,auto_ok,Single exact raw spelling
+i can do it with a broken heart||taylor swift,i can do it with a broken heart,taylor swift,I Can Do It With a Broken Heart,Taylor Swift,1,1,1,auto_ok,Single exact raw spelling
+i like the way you kiss me||artemas,i like the way you kiss me,artemas,i like the way you kiss me,Artemas,1,1,21,auto_ok,Single exact raw spelling
+ia||clarent,ia,clarent,IA,Clarent,1,1,24,auto_ok,Single exact raw spelling
+ia||clarent & mora,ia,clarent & mora,IA,Clarent & Mora,1,1,15,auto_ok,Single exact raw spelling
+iguales||quevedo,iguales,quevedo,IGUALES,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+il capo||rauw alejandro,il capo,rauw alejandro,IL Capo,Rauw Alejandro,1,1,1,auto_ok,Single exact raw spelling
+imagínate||danny ocean & kapo,imagínate,danny ocean & kapo,Imagínate,Danny Ocean & Kapo,1,1,13,auto_ok,Single exact raw spelling
+imperio||duki,imperio,duki,Imperio,Duki,1,1,19,auto_ok,Single exact raw spelling
+it's beginning to look a lot like christmas||michael bublé,it's beginning to look a lot like christmas,michael bublé,It's Beginning to Look a Lot like Christmas,Michael Bublé,1,1,3,auto_ok,Single exact raw spelling
+it's the most wonderful time of the year||andy williams,it's the most wonderful time of the year,andy williams,It's the Most Wonderful Time of the Year,Andy Williams,1,1,3,auto_ok,Single exact raw spelling
+"japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)||oscar el ruso & samuel g & omar montes","japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)",oscar el ruso & samuel g & omar montes,"Japoni (Feat. Camin, Moncho Chavea, Jthyago & Samueliyo Baby) | Japoni (feat. Camin, Moncho Chavea, Jthyago & Samueliyo Baby)",Oscar el Ruso & Samuel G & Omar Montes,2,1,71,needs_review,Merged via NFKC/case/whitespace normalization
+jingle bell rock||bobby helms,jingle bell rock,bobby helms,Jingle Bell Rock,Bobby Helms,1,1,3,auto_ok,Single exact raw spelling
+k-pop||travis scott & bad bunny & the weeknd,k-pop,travis scott & bad bunny & the weeknd,K-POP,Travis Scott & Bad Bunny & The Weeknd,1,1,14,auto_ok,Single exact raw spelling
+kassandra||quevedo,kassandra,quevedo,KASSANDRA,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+khé?||rauw alejandro,khé?,rauw alejandro,Khé?,Rauw Alejandro,1,1,11,auto_ok,Single exact raw spelling
+ktm||jhayco & bryant myers & luar la l,ktm,jhayco & bryant myers & luar la l,KTM,Jhayco & Bryant Myers & Luar La L,1,1,4,auto_ok,Single exact raw spelling
+la 125||quevedo,la 125,quevedo,LA 125,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+la baby||brytiago,la baby,brytiago,La Baby,Brytiago,1,1,16,auto_ok,Single exact raw spelling
+la baby||tainy,la baby,tainy,LA BABY,Tainy,1,1,11,auto_ok,Single exact raw spelling
+la bachata||manuel turizo,la bachata,manuel turizo,La Bachata,Manuel Turizo,1,1,537,auto_ok,Single exact raw spelling
+la bebe - remix||yng lvcas & peso pluma,la bebe - remix,yng lvcas & peso pluma,La Bebe - Remix,Yng Lvcas & Peso Pluma,1,1,104,auto_ok,Single exact raw spelling
+la canción feliz del disco||eladio carrion,la canción feliz del disco,eladio carrion,La Canción Feliz Del Disco,Eladio Carrion,1,1,4,auto_ok,Single exact raw spelling
+la capi||myke towers,la capi,myke towers,LA CAPI,Myke Towers,1,1,232,auto_ok,Single exact raw spelling
+la falda||myke towers,la falda,myke towers,LA FALDA,Myke Towers,1,1,358,auto_ok,Single exact raw spelling
+la fiesta||pedro capó,la fiesta,pedro capó,La Fiesta,Pedro Capó,1,1,17,auto_ok,Single exact raw spelling
+la gata bajo la lluvia||naiara,la gata bajo la lluvia,naiara,La Gata Bajo La Lluvia,Naiara,1,1,1,auto_ok,Single exact raw spelling
+la inocente||mora,la inocente,mora,LA INOCENTE,Mora,1,1,31,auto_ok,Single exact raw spelling
+la jumpa||arcángel,la jumpa,arcángel,La Jumpa,Arcángel,1,1,37,auto_ok,Single exact raw spelling
+la marina sta morena||figa flawas,la marina sta morena,figa flawas,LA MARINA STA MORENA,Figa Flawas,1,1,69,auto_ok,Single exact raw spelling
+la nena||lyanno & rauw alejandro,la nena,lyanno & rauw alejandro,LA NENA,Lyanno & Rauw Alejandro,1,1,27,auto_ok,Single exact raw spelling
+la noia||angelina mango,la noia,angelina mango,la noia,Angelina Mango,1,1,1,auto_ok,Single exact raw spelling
+la ranger (feat. myke towers)||the academy: segunda misión & justin quiles & lenny tavárez,la ranger (feat. myke towers),the academy: segunda misión & justin quiles & lenny tavárez,LA RANGER (feat. Myke Towers),The Academy: Segunda Misión & Justin Quiles & Lenny Tavárez,1,1,107,auto_ok,Single exact raw spelling
+la raíz d€l mal||cruz cafuné,la raíz d€l mal,cruz cafuné,la raíz d€l mal,Cruz Cafuné,1,1,4,auto_ok,Single exact raw spelling
+la reina||lola indigo,la reina,lola indigo,LA REINA,Lola Indigo,1,1,162,auto_ok,Single exact raw spelling
+la rijana||saiko,la rijana,saiko,LA RIJANA,SAIKO,1,1,2,auto_ok,Single exact raw spelling
+la rizos [dime si le comento a la pura]||las 2k & chardo chardemio & melody records international,la rizos [dime si le comento a la pura],las 2k & chardo chardemio & melody records international,La Rizos [Dime Si Le Comento a la Pura],Las 2K & Chardo Chardemio & Melody Records International,1,1,69,auto_ok,Single exact raw spelling
+la roja baila - himno oficial de la selección española||sergio ramos & niña pastori & redone,la roja baila - himno oficial de la selección española,sergio ramos & niña pastori & redone,La roja baila - Himno oficial de la selección española,Sergio Ramos & Niña Pastori & RedOne,1,1,2,auto_ok,Single exact raw spelling
+la sevillana - sevillanas||omar montes,la sevillana - sevillanas,omar montes,LA SEVILLANA - SEVILLANAS,Omar Montes,1,1,60,auto_ok,Single exact raw spelling
+la sevillana||omar montes,la sevillana,omar montes,LA SEVILLANA,Omar Montes,1,1,21,auto_ok,Single exact raw spelling
+la torre picasso||arde bogotá,la torre picasso,arde bogotá,La Torre Picasso,Arde Bogotá,1,1,1,auto_ok,Single exact raw spelling
+la vida sin ti||rels b,la vida sin ti,rels b,La Vida Sin Ti,Rels B,1,1,63,auto_ok,Single exact raw spelling
+la vida sin ti||rels b & lia kali,la vida sin ti,rels b & lia kali,La Vida Sin Ti,Rels B & Lia Kali,1,1,3,auto_ok,Single exact raw spelling
+la vuelta||feid,la vuelta,feid,LA VUELTA,Feid,1,1,1,auto_ok,Single exact raw spelling
+la última||quevedo,la última,quevedo,LA ÚLTIMA,Quevedo,1,1,47,auto_ok,Single exact raw spelling
+la_original.mp3||emilia,la_original.mp3,emilia,La_Original.mp3,Emilia,1,1,201,auto_ok,Single exact raw spelling
+lady madrizzz||céro,lady madrizzz,céro,lady madrizZz,céro,1,1,117,auto_ok,Single exact raw spelling
+laguna||mora,laguna,mora,LAGUNA,Mora,1,1,4,auto_ok,Single exact raw spelling
+lala||myke towers,lala,myke towers,LALA,Myke Towers,1,1,309,auto_ok,Single exact raw spelling
+las babys||aitana,las babys,aitana,LAS BABYS,Aitana,1,1,82,auto_ok,Single exact raw spelling
+las bratz (remix)||aissa & jc reyes & saiko,las bratz (remix),aissa & jc reyes & saiko,Las Bratz (Remix),Aissa & JC Reyes & Saiko,1,1,10,auto_ok,Single exact raw spelling
+last christmas - single version||wham!,last christmas - single version,wham!,Last Christmas - Single Version,Wham!,1,1,5,auto_ok,Single exact raw spelling
+latte (feat. maria becerra)||the academy: segunda misión & sech & dalex,latte (feat. maria becerra),the academy: segunda misión & sech & dalex,LATTE (feat. Maria Becerra),The Academy: Segunda Misión & Sech & Dalex,1,1,1,auto_ok,Single exact raw spelling
+let it snow! let it snow! let it snow! (with the b. swanson quartet)||frank sinatra,let it snow! let it snow! let it snow! (with the b. swanson quartet),frank sinatra,Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet),Frank Sinatra,1,1,1,auto_ok,Single exact raw spelling
+let it snow! let it snow! let it snow!||dean martin,let it snow! let it snow! let it snow!,dean martin,Let It Snow! Let It Snow! Let It Snow!,Dean Martin,1,1,3,auto_ok,Single exact raw spelling
+like i can (feat. aitana)||sam smith & aitana,like i can (feat. aitana),sam smith & aitana,Like I Can (feat. Aitana),Sam Smith & Aitana,1,1,1,auto_ok,Single exact raw spelling
+lo que no ves de mí||juanjo bona,lo que no ves de mí,juanjo bona,Lo que no ves de mí,Juanjo Bona,1,1,1,auto_ok,Single exact raw spelling
+lo que tiene||morad & beny jr & rvfv,lo que tiene,morad & beny jr & rvfv,Lo Que Tiene,Morad & Beny Jr & Rvfv,1,1,254,auto_ok,Single exact raw spelling
+lokita||mora,lokita,mora,LOKITA,Mora,1,1,4,auto_ok,Single exact raw spelling
+lollipop||darell,lollipop,darell,Lollipop,Darell,1,1,105,auto_ok,Single exact raw spelling
+los del espacio||lit killah,los del espacio,lit killah,Los del Espacio,LIT killah,1,1,257,auto_ok,Single exact raw spelling
+los días contados||quevedo,los días contados,quevedo,LOS DÍAS CONTADOS,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+los pits||bad bunny,los pits,bad bunny,LOS PITS,Bad Bunny,1,1,7,auto_ok,Single exact raw spelling
+los ángeles||aitana,los ángeles,aitana,Los Ángeles,Aitana,1,1,80,auto_ok,Single exact raw spelling
+luces de tecno||feid,luces de tecno,feid,LUCES DE TECNO,Feid,1,1,124,auto_ok,Single exact raw spelling
+luchas mentales||eladio carrion,luchas mentales,eladio carrion,Luchas Mentales,Eladio Carrion,1,1,1,auto_ok,Single exact raw spelling
+luna llena||beny jr,luna llena,beny jr,Luna llena,Beny Jr,1,1,119,auto_ok,Single exact raw spelling
+luna||feid,luna,feid,LUNA,Feid,1,1,356,auto_ok,Single exact raw spelling
+luna||saiko,luna,saiko,LUNA,SAIKO,1,1,12,auto_ok,Single exact raw spelling
+lunch||billie eilish,lunch,billie eilish,LUNCH,Billie Eilish,1,1,12,auto_ok,Single exact raw spelling
+m.a.i||milo j,m.a.i,milo j,M.A.I,Milo j,1,1,99,auto_ok,Single exact raw spelling
+ma meilleure ennemie (from the series arcane league of legends)||stromae & pomme & arcane,ma meilleure ennemie (from the series arcane league of legends),stromae & pomme & arcane,Ma Meilleure Ennemie (from the series Arcane League of Legends),Stromae & Pomme & Arcane,1,1,1,auto_ok,Single exact raw spelling
+madrid city||ana mena,madrid city,ana mena,Madrid City,Ana Mena,1,1,180,auto_ok,Single exact raw spelling
+mal de amores||natos y waor & israel b,mal de amores,natos y waor & israel b,Mal de amores,Natos y Waor & Israel B,1,1,4,auto_ok,Single exact raw spelling
+mala suerte||lola indigo & dellafuente,mala suerte,lola indigo & dellafuente,MALA SUERTE,Lola Indigo & DELLAFUENTE,1,1,7,auto_ok,Single exact raw spelling
+malicia||dellafuente,malicia,dellafuente,Malicia,DELLAFUENTE,1,1,6,auto_ok,Single exact raw spelling
+mama's boy||eladio carrion,mama's boy,eladio carrion,Mama's Boy,Eladio Carrion,1,1,1,auto_ok,Single exact raw spelling
+mamasota||manuel turizo & yandel,mamasota,manuel turizo & yandel,Mamasota,Manuel Turizo & Yandel,1,1,1,auto_ok,Single exact raw spelling
+mami chula||jhayco & quevedo,mami chula,jhayco & quevedo,Mami Chula,Jhayco & Quevedo,1,1,118,auto_ok,Single exact raw spelling
+mamichula - con nicki nicole||trueno,mamichula - con nicki nicole,trueno,Mamichula - con Nicki Nicole,Trueno,1,1,43,auto_ok,Single exact raw spelling
+manos rotas||dellafuente & morad,manos rotas,dellafuente & morad,Manos Rotas,DELLAFUENTE & Morad,1,1,328,auto_ok,Single exact raw spelling
+maquillaje - remix||refracted arg,maquillaje - remix,refracted arg,Maquillaje - Remix,refracted arg,1,1,4,auto_ok,Single exact raw spelling
+maquillaje - remix||renn & myke towers & nio garcia,maquillaje - remix,renn & myke towers & nio garcia,Maquillaje - Remix,Renn & Myke Towers & Nio Garcia,1,1,4,auto_ok,Single exact raw spelling
+maquillaje||renn & yexel,maquillaje,renn & yexel,Maquillaje,Renn & Yexel,1,1,65,auto_ok,Single exact raw spelling
+marea||mora,marea,mora,MAREA,Mora,1,1,2,auto_ok,Single exact raw spelling
+martini||dei v,martini,dei v,Martini,Dei V,1,1,150,auto_ok,Single exact raw spelling
+me has invitado a bailar||dani fernández,me has invitado a bailar,dani fernández,Me has invitado a bailar,Dani Fernández,1,1,85,auto_ok,Single exact raw spelling
+media luna||mora,media luna,mora,MEDIA LUNA,Mora,1,1,14,auto_ok,Single exact raw spelling
+mejor así||myke towers,mejor así,myke towers,MEJOR ASÍ,Myke Towers,1,1,1,auto_ok,Single exact raw spelling
+memorias||mora,memorias,mora,MEMORIAS,Mora,1,1,10,auto_ok,Single exact raw spelling
+mencionar||eladio carrion,mencionar,eladio carrion,Mencionar,Eladio Carrion,1,1,1,auto_ok,Single exact raw spelling
+mercedes carota||bad bunny,mercedes carota,bad bunny,MERCEDES CAROTA,Bad Bunny,1,1,8,auto_ok,Single exact raw spelling
+mercho||lil cake & migrantes,mercho,lil cake & migrantes,MERCHO,LiL CaKe & Migrantes,1,1,104,auto_ok,Single exact raw spelling
+mi cuarto||tiago pzk & rels b,mi cuarto,tiago pzk & rels b,Mi Cuarto,Tiago PZK & Rels B,1,1,1,auto_ok,Single exact raw spelling
+mi droga||myke towers,mi droga,myke towers,MI DROGA,Myke Towers,1,1,3,auto_ok,Single exact raw spelling
+mi ex tenía razón||karol g,mi ex tenía razón,karol g,MI EX TENÍA RAZÓN,KAROL G,1,1,22,auto_ok,Single exact raw spelling
+mi lova||bad gyal & myke towers,mi lova,bad gyal & myke towers,Mi Lova,Bad Gyal & Myke Towers,1,1,41,auto_ok,Single exact raw spelling
+mi luz (ft. rels b)||rvfv,mi luz (ft. rels b),rvfv,Mi Luz (ft. Rels B),Rvfv,1,1,172,auto_ok,Single exact raw spelling
+mi nena remix||maikel delacalle & quevedo,mi nena remix,maikel delacalle & quevedo,Mi Nena Remix,Maikel Delacalle & Quevedo,1,1,24,auto_ok,Single exact raw spelling
+miamor||aitana,miamor,aitana,miamor,Aitana,1,1,3,auto_ok,Single exact raw spelling
+miamor||aitana & rels b,miamor,aitana & rels b,miamor,Aitana & Rels B,1,1,29,auto_ok,Single exact raw spelling
+mientras me curo del cora||karol g,mientras me curo del cora,karol g,MIENTRAS ME CURO DEL CORA,KAROL G,1,1,10,auto_ok,Single exact raw spelling
+mil mujeres||rauw alejandro,mil mujeres,rauw alejandro,Mil Mujeres,Rauw Alejandro,1,1,1,auto_ok,Single exact raw spelling
+"milo j: bzrp music sessions, vol. 57||bizarrap & milo j","milo j: bzrp music sessions, vol. 57",bizarrap & milo j,"Milo J: Bzrp Music Sessions, Vol. 57",Bizarrap & Milo j,1,1,59,auto_ok,Single exact raw spelling
+"milo j: bzrp music sessions, vol. 57||paul thin","milo j: bzrp music sessions, vol. 57",paul thin,"Milo J: Bzrp Music Sessions, Vol. 57",Paul Thin,1,1,2,auto_ok,Single exact raw spelling
+mirame||blessd & ovy on the drums,mirame,blessd & ovy on the drums,Mirame,Blessd & Ovy On The Drums,1,1,16,auto_ok,Single exact raw spelling
+mis tías||juanjo bona,mis tías,juanjo bona,Mis Tías,Juanjo Bona,1,1,2,auto_ok,Single exact raw spelling
+modelito||mora,modelito,mora,MODELITO,Mora,1,1,278,auto_ok,Single exact raw spelling
+mojabi ghost||tainy,mojabi ghost,tainy,MOJABI GHOST,Tainy,1,1,33,auto_ok,Single exact raw spelling
+monaco||bad bunny,monaco,bad bunny,MONACO,Bad Bunny,1,1,78,auto_ok,Single exact raw spelling
+mr. moondial||quevedo,mr. moondial,quevedo,MR. MOONDIAL,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+mr. october||bad bunny,mr. october,bad bunny,MR. OCTOBER,Bad Bunny,1,1,8,auto_ok,Single exact raw spelling
+my love||de la ghetto & quevedo,my love,de la ghetto & quevedo,My Love,De La Ghetto & Quevedo,1,1,27,auto_ok,Single exact raw spelling
+m€ntiras||cruz cafuné,m€ntiras,cruz cafuné,m€ntiras,Cruz Cafuné,1,1,1,auto_ok,Single exact raw spelling
+nadie sabe||bad bunny,nadie sabe,bad bunny,NADIE SABE,Bad Bunny,1,1,15,auto_ok,Single exact raw spelling
+nana del hilo rojo||saiko,nana del hilo rojo,saiko,NANA DEL HILO ROJO,SAIKO,1,1,5,auto_ok,Single exact raw spelling
+narcotics (with bryant myers)||dei v & bryant myers,narcotics (with bryant myers),dei v & bryant myers,Narcotics (with Bryant Myers),Dei V & Bryant Myers,1,1,187,auto_ok,Single exact raw spelling
+"natanael cano: bzrp music sessions, vol. 59||bizarrap & natanael cano","natanael cano: bzrp music sessions, vol. 59",bizarrap & natanael cano,"Natanael Cano: Bzrp Music Sessions, Vol. 59",Bizarrap & Natanael Cano,1,1,8,auto_ok,Single exact raw spelling
+new woman (feat. rosalía)||lisa & rosalía,new woman (feat. rosalía),lisa & rosalía,New Woman (feat. ROSALÍA),LISA & ROSALÍA,1,1,14,auto_ok,Single exact raw spelling
+ni me conozco||rauw alejandro,ni me conozco,rauw alejandro,Ni Me Conozco,Rauw Alejandro,1,1,6,auto_ok,Single exact raw spelling
+niña bonita||feid & sean paul,niña bonita,feid & sean paul,Niña Bonita,Feid & Sean Paul,1,1,83,auto_ok,Single exact raw spelling
+no digas na||feid & yandel,no digas na,feid & yandel,No Digas Na,Feid & Yandel,1,1,4,auto_ok,Single exact raw spelling
+no estuviste en lo malo - remix||morad & beny jr & dellafuente,no estuviste en lo malo - remix,morad & beny jr & dellafuente,No Estuviste En Lo Malo - REMIX,Morad & Beny Jr & DELLAFUENTE,1,1,112,auto_ok,Single exact raw spelling
+no estuviste en lo malo||morad,no estuviste en lo malo,morad,No Estuviste En Lo Malo,Morad,1,1,11,auto_ok,Single exact raw spelling
+no has cambiado||baby rasta & noriel & hades66,no has cambiado,baby rasta & noriel & hades66,No Has Cambiado,Baby Rasta & Noriel & Hades66,1,1,24,auto_ok,Single exact raw spelling
+no me quiero casar||bad bunny,no me quiero casar,bad bunny,NO ME QUIERO CASAR,Bad Bunny,1,1,6,auto_ok,Single exact raw spelling
+no pienso llamar||soge culebra,no pienso llamar,soge culebra,NO PIENSO LLAMAR,Soge Culebra,1,1,139,auto_ok,Single exact raw spelling
+no pienso llamar||soge culebra & quevedo & garabatto,no pienso llamar,soge culebra & quevedo & garabatto,NO PIENSO LLAMAR,Soge Culebra & Quevedo & GARABATTO,1,1,7,auto_ok,Single exact raw spelling
+no soy eterno||bizarrap & milo j,no soy eterno,bizarrap & milo j,No soy Eterno,Bizarrap & Milo j,1,1,7,auto_ok,Single exact raw spelling
+no te quieren conmigo - remix||gaby music & anuel aa & luar la l,no te quieren conmigo - remix,gaby music & anuel aa & luar la l,No Te Quieren Conmigo - Remix,Gaby Music & Anuel AA & Luar La L,1,1,21,auto_ok,Single exact raw spelling
+no te quieren conmigo||gaby music & lunay & luar la l,no te quieren conmigo,gaby music & lunay & luar la l,No Te Quieren Conmigo,Gaby Music & Lunay & Luar La L,1,1,109,auto_ok,Single exact raw spelling
+no_se_ve.mp3||emilia,no_se_ve.mp3,emilia,No_Se_Ve.mp3,Emilia,1,1,75,auto_ok,Single exact raw spelling
+no_se_ve.mp3||emilia & ludmilla & zecca,no_se_ve.mp3,emilia & ludmilla & zecca,No_se_ve.mp3,Emilia & LUDMILLA & ZECCA,1,1,134,auto_ok,Single exact raw spelling
+nochentera||vicco,nochentera,vicco,Nochentera,Vicco,1,1,156,auto_ok,Single exact raw spelling
+noemú||quevedo,noemú,quevedo,NOEMÚ,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+nueva era||duki,nueva era,duki,Nueva Era,Duki,1,1,25,auto_ok,Single exact raw spelling
+número telefónico||saiko,número telefónico,saiko,NÚMERO TELEFÓNICO,SAIKO,1,1,12,auto_ok,Single exact raw spelling
+oa||anuel aa & quevedo & maluma,oa,anuel aa & quevedo & maluma,OA,Anuel AA & Quevedo & Maluma,1,1,191,auto_ok,Single exact raw spelling
+obvio||myke towers,obvio,myke towers,OBVIO,Myke Towers,1,1,1,auto_ok,Single exact raw spelling
+offline||young miko,offline,young miko,offline,Young Miko,1,1,69,auto_ok,Single exact raw spelling
+ohnana||kapo,ohnana,kapo,Ohnana,Kapo,1,1,145,auto_ok,Single exact raw spelling
+omega (feat. ralphie choo)||rosalía,omega (feat. ralphie choo),rosalía,Omega (feat. Ralphie Choo),ROSALÍA,1,1,14,auto_ok,Single exact raw spelling
+orgullosa de papá||cano,orgullosa de papá,cano,Orgullosa De Papá,Cano,1,1,6,auto_ok,Single exact raw spelling
+otra noche (feat. darell)||myke towers,otra noche (feat. darell),myke towers,OTRA NOCHE (feat. Darell),Myke Towers,1,1,85,auto_ok,Single exact raw spelling
+otra noche||myke towers & darell,otra noche,myke towers & darell,OTRA NOCHE,Myke Towers & Darell,1,1,4,auto_ok,Single exact raw spelling
+otra oportunidad||myke towers,otra oportunidad,myke towers,OTRA OPORTUNIDAD,Myke Towers,1,1,1,auto_ok,Single exact raw spelling
+otro round||myke towers,otro round,myke towers,OTRO ROUND,Myke Towers,1,1,1,auto_ok,Single exact raw spelling
+oye bb||omar montes & nicky jam,oye bb,omar montes & nicky jam,Oye BB,Omar Montes & Nicky Jam,1,1,1,auto_ok,Single exact raw spelling
+pa' la vuelta||eladio carrion & morad,pa' la vuelta,eladio carrion & morad,PA' LA VUELTA,Eladio Carrion & Morad,1,1,1,auto_ok,Single exact raw spelling
+pacto (feat. bryant myers & dei v) - remix||jay wheeler & anuel aa & hades66,pacto (feat. bryant myers & dei v) - remix,jay wheeler & anuel aa & hades66,Pacto (feat. Bryant Myers & Dei V) - Remix,Jay Wheeler & Anuel AA & Hades66,1,1,66,auto_ok,Single exact raw spelling
+pacto (feat. luar la l)||jay wheeler,pacto (feat. luar la l),jay wheeler,Pacto (feat. Luar La L),Jay Wheeler,1,1,31,auto_ok,Single exact raw spelling
+pasajero||mora,pasajero,mora,PASAJERO,Mora,1,1,45,auto_ok,Single exact raw spelling
+pasaporte||rauw alejandro,pasaporte,rauw alejandro,Pasaporte,Rauw Alejandro,1,1,1,auto_ok,Single exact raw spelling
+pasaporte||rauw alejandro & mr. naisgai,pasaporte,rauw alejandro & mr. naisgai,Pasaporte,Rauw Alejandro & Mr. Naisgai,1,1,1,auto_ok,Single exact raw spelling
+pasiempre||tainy,pasiempre,tainy,PASIEMPRE,Tainy,1,1,19,auto_ok,Single exact raw spelling
+passoa||jhayco,passoa,jhayco,Passoa,JHAYCO,1,1,20,auto_ok,Single exact raw spelling
+passoa||jhayco & kapo,passoa,jhayco & kapo,Passoa,JHAYCO & Kapo,1,1,20,auto_ok,Single exact raw spelling
+paz||morad,paz,morad,Paz,Morad,1,1,3,auto_ok,Single exact raw spelling
+pedro||jaxomy & agatino romero & raffaella carrà,pedro,jaxomy & agatino romero & raffaella carrà,Pedro,Jaxomy & Agatino Romero & Raffaella Carrà,1,1,35,auto_ok,Single exact raw spelling
+peligrosa||floyymenor,peligrosa,floyymenor,PELIGROSA,FloyyMenor,1,1,119,auto_ok,Single exact raw spelling
+penas de antaño||bizarrap & milo j,penas de antaño,bizarrap & milo j,Penas de Antaño,Bizarrap & Milo j,1,1,4,auto_ok,Single exact raw spelling
+perdió este culo||bad gyal,perdió este culo,bad gyal,Perdió Este Culo,Bad Gyal,1,1,28,auto_ok,Single exact raw spelling
+perreo lento||chris jedi & gaby music & dei v,perreo lento,chris jedi & gaby music & dei v,PERREO LENTO,Chris Jedi & Gaby Music & Dei V,1,1,26,auto_ok,Single exact raw spelling
+perro negro||bad bunny,perro negro,bad bunny,PERRO NEGRO,Bad Bunny,1,1,194,auto_ok,Single exact raw spelling
+perros&gata$||nicki nicole & saiko,perros&gata$,nicki nicole & saiko,PERROS&GATA$,Nicki Nicole & SAIKO,1,1,4,auto_ok,Single exact raw spelling
+"peso pluma: bzrp music sessions, vol. 55||bizarrap & peso pluma","peso pluma: bzrp music sessions, vol. 55",bizarrap & peso pluma,"Peso Pluma: Bzrp Music Sessions, Vol. 55",Bizarrap & Peso Pluma,1,1,29,auto_ok,Single exact raw spelling
+pide||mora,pide,mora,PIDE,Mora,1,1,4,auto_ok,Single exact raw spelling
+piribiri||jc reyes & pedro calderon,piribiri,jc reyes & pedro calderon,PIRIBIRI,JC Reyes & Pedro Calderon,1,1,41,auto_ok,Single exact raw spelling
+playa del inglés||quevedo,playa del inglés,quevedo,PLAYA DEL INGLÉS,Quevedo,1,1,159,auto_ok,Single exact raw spelling
+please please please||sabrina carpenter,please please please,sabrina carpenter,Please Please Please,Sabrina Carpenter,1,1,9,auto_ok,Single exact raw spelling
+polaris - remix||saiko,polaris - remix,saiko,POLARIS - Remix,SAIKO,1,1,12,auto_ok,Single exact raw spelling
+polaris - remix||saiko & feid & quevedo,polaris - remix,saiko & feid & quevedo,POLARIS - Remix,SAIKO & Feid & Quevedo | Saiko & Feid & Quevedo,1,2,311,needs_review,Merged via NFKC/case/whitespace normalization
+polaris||saiko,polaris,saiko,Polaris,Saiko,1,1,25,auto_ok,Single exact raw spelling
+por atrás||quevedo,por atrás,quevedo,POR ATRÁS,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+potra salvaje - hard remix||isabel aaiún & fernando moreno,potra salvaje - hard remix,isabel aaiún & fernando moreno,Potra Salvaje - Hard Remix,Isabel Aaiún & Fernando Moreno,1,1,114,auto_ok,Single exact raw spelling
+potra salvaje||isabel aaiún,potra salvaje,isabel aaiún,Potra Salvaje,Isabel Aaiún,1,1,50,auto_ok,Single exact raw spelling
+privilegios||feid,privilegios,feid,PRIVILEGIOS,Feid,1,1,2,auto_ok,Single exact raw spelling
+probemas mentales||jzaeb & eix,probemas mentales,jzaeb & eix,Probemas Mentales,JZAEB & Eix,1,1,1,auto_ok,Single exact raw spelling
+problemas mentales||jzaeb & eix,problemas mentales,jzaeb & eix,Problemas Mentales,JZAEB & Eix,1,1,2,auto_ok,Single exact raw spelling
+provenza||karol g,provenza,karol g,PROVENZA,KAROL G,1,1,6,auto_ok,Single exact raw spelling
+"ptazeta: bzrp music sessions, vol. 45||paul thin & ruslana","ptazeta: bzrp music sessions, vol. 45",paul thin & ruslana,"Ptazeta: Bzrp Music Sessions, Vol. 45",Paul Thin & RUSLANA,1,1,2,auto_ok,Single exact raw spelling
+punto g||quevedo,punto g,quevedo,PUNTO G,Quevedo,1,1,162,auto_ok,Single exact raw spelling
+pólvora||mora,pólvora,mora,PÓLVORA,Mora,1,1,11,auto_ok,Single exact raw spelling
+q u e v a s h a c e r h o y ?||omar courtz,q u e v a s h a c e r h o y ?,omar courtz,Q U E V A S H A C E R H O Y ?,Omar Courtz,1,1,64,auto_ok,Single exact raw spelling
+qlona||karol g,qlona,karol g,QLONA,KAROL G,1,1,341,auto_ok,Single exact raw spelling
+que asco de todo||quevedo,que asco de todo,quevedo,QUE ASCO DE TODO,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+que me lleve el aire||luis cortés,que me lleve el aire,luis cortés,Que Me Lleve el Aire,Luis Cortés,1,1,8,auto_ok,Single exact raw spelling
+que te vaya bien||rvfv,que te vaya bien,rvfv,Que te vaya bien,Rvfv,1,1,21,auto_ok,Single exact raw spelling
+quevedo #49 after hour the mixtape||dj saot st,quevedo #49 after hour the mixtape,dj saot st,QUEVEDO #49 AFTER HOUR THE MIXTAPE,DJ Saot ST,1,1,1,auto_ok,Single exact raw spelling
+"quevedo: bzrp music sessions, vol. 52||bizarrap & quevedo","quevedo: bzrp music sessions, vol. 52",bizarrap & quevedo,"Quevedo: Bzrp Music Sessions, Vol. 52",Bizarrap & Quevedo,1,1,133,auto_ok,Single exact raw spelling
+quickie||dei v,quickie,dei v,Quickie,Dei V,1,1,7,auto_ok,Single exact raw spelling
+quien es dei v?||dei v,quien es dei v?,dei v,Quien Es Dei V?,Dei V,1,1,195,auto_ok,Single exact raw spelling
+quizás si quizás no||alvaro diaz & quevedo,quizás si quizás no,alvaro diaz & quevedo,QUIZÁS SI QUIZÁS NO,Alvaro Diaz & Quevedo,1,1,29,auto_ok,Single exact raw spelling
+quién es dei v?||dei v,quién es dei v?,dei v,Quién es Dei V?,Dei V,1,1,1,auto_ok,Single exact raw spelling
+qué pasaría...||rauw alejandro,qué pasaría...,rauw alejandro,Qué Pasaría...,Rauw Alejandro,1,1,11,auto_ok,Single exact raw spelling
+qué pecao||manuel turizo,qué pecao,manuel turizo,Qué Pecao,Manuel Turizo,1,1,4,auto_ok,Single exact raw spelling
+qué pecao||manuel turizo & kapo,qué pecao,manuel turizo & kapo,Qué Pecao,Manuel Turizo & Kapo,1,1,49,auto_ok,Single exact raw spelling
+rang€ rov€r||cruz cafuné,rang€ rov€r,cruz cafuné,rang€ rov€r,Cruz Cafuné,1,1,1,auto_ok,Single exact raw spelling
+rapapa||jc reyes,rapapa,jc reyes,RAPAPA,JC Reyes,1,1,38,auto_ok,Single exact raw spelling
+rapeadita love||rels b,rapeadita love,rels b,Rapeadita LOVE,Rels B,1,1,1,auto_ok,Single exact raw spelling
+rapido (with cris mj)||dei v,rapido (with cris mj),dei v,Rapido (with Cris Mj),Dei V,1,1,162,auto_ok,Single exact raw spelling
+rara vez||taiu & milo j,rara vez,taiu & milo j,Rara Vez,Taiu & Milo j,1,1,147,auto_ok,Single exact raw spelling
+"rauw alejandro: bzrp music sessions, vol. 56||bizarrap & rauw alejandro","rauw alejandro: bzrp music sessions, vol. 56",bizarrap & rauw alejandro,"Rauw Alejandro: Bzrp Music Sessions, Vol. 56",Bizarrap & Rauw Alejandro,1,1,111,auto_ok,Single exact raw spelling
+razones||ozuna & anuel aa & mambo kingz,razones,ozuna & anuel aa & mambo kingz,Razones,Ozuna & Anuel AA & Mambo Kingz,1,1,6,auto_ok,Single exact raw spelling
+real gangsta love||trueno,real gangsta love,trueno,REAL GANGSTA LOVE,Trueno,1,1,154,auto_ok,Single exact raw spelling
+reina||mora,reina,mora,REINA,Mora,1,1,228,auto_ok,Single exact raw spelling
+remember me||duki,remember me,duki,Remember Me,Duki,1,1,4,auto_ok,Single exact raw spelling
+remix exclusivo||feid,remix exclusivo,feid,REMIX EXCLUSIVO,Feid,1,1,17,auto_ok,Single exact raw spelling
+revolú||rauw alejandro,revolú,rauw alejandro,Revolú,Rauw Alejandro,1,1,7,auto_ok,Single exact raw spelling
+"ride or die, pt. 2 (with villano antillano & tokischa)||sevdaliza & villano antillano & tokischa","ride or die, pt. 2 (with villano antillano & tokischa)",sevdaliza & villano antillano & tokischa,"Ride Or Die, Pt. 2 (with Villano Antillano & Tokischa)",Sevdaliza & Villano Antillano & Tokischa,1,1,5,auto_ok,Single exact raw spelling
+ritmo de medallo||feid,ritmo de medallo,feid,RITMO DE MEDALLO,Feid,1,1,2,auto_ok,Single exact raw spelling
+ritual||myke towers,ritual,myke towers,RITUAL,Myke Towers,1,1,1,auto_ok,Single exact raw spelling
+rko||eladio carrion,rko,eladio carrion,RKO,Eladio Carrion,1,1,4,auto_ok,Single exact raw spelling
+rockin' around the christmas tree||brenda lee,rockin' around the christmas tree,brenda lee,Rockin' Around The Christmas Tree,Brenda Lee,1,1,4,auto_ok,Single exact raw spelling
+rockstar 2.0||duki,rockstar 2.0,duki,RoCKSTAR 2.0,Duki,1,1,8,auto_ok,Single exact raw spelling
+rockstar 2.0||duki & jhayco,rockstar 2.0,duki & jhayco,RoCKSTAR 2.0,Duki & Jhayco,1,1,1,auto_ok,Single exact raw spelling
+romero santo||dellafuente,romero santo,dellafuente,Romero Santo,DELLAFUENTE,1,1,5,auto_ok,Single exact raw spelling
+rompeolas||martin urrutia,rompeolas,martin urrutia,rompeolas,Martin Urrutia,1,1,2,auto_ok,Single exact raw spelling
+rosas||la oreja de van gogh,rosas,la oreja de van gogh,Rosas,La Oreja de Van Gogh,1,1,10,auto_ok,Single exact raw spelling
+rueda||rvfv,rueda,rvfv,RUEDA,Rvfv,1,1,70,auto_ok,Single exact raw spelling
+rápido||mora,rápido,mora,RÁPIDO,Mora,1,1,7,auto_ok,Single exact raw spelling
+s91||karol g,s91,karol g,S91,KAROL G,1,1,49,auto_ok,Single exact raw spelling
+sangre y fe||cruz cafuné,sangre y fe,cruz cafuné,Sangre y Fe,Cruz Cafuné,1,1,20,auto_ok,Single exact raw spelling
+santa tell me||ariana grande,santa tell me,ariana grande,Santa Tell Me,Ariana Grande,1,1,3,auto_ok,Single exact raw spelling
+santa||rvssian,santa,rvssian,Santa,Rvssian,1,1,188,auto_ok,Single exact raw spelling
+santa||rvssian & rauw alejandro & ayra starr,santa,rvssian & rauw alejandro & ayra starr,Santa,Rvssian & Rauw Alejandro & Ayra Starr,1,1,36,auto_ok,Single exact raw spelling
+se fue||rauw alejandro,se fue,rauw alejandro,Se Fue,Rauw Alejandro,1,1,11,auto_ok,Single exact raw spelling
+se grita||morad,se grita,morad,Se Grita,Morad,1,1,16,auto_ok,Single exact raw spelling
+se me olvida||maisak & feid,se me olvida,maisak & feid,SE ME OLVIDA,Maisak & Feid,1,1,79,auto_ok,Single exact raw spelling
+se pone las nike||cano,se pone las nike,cano,Se Pone Las Nike,Cano,1,1,22,auto_ok,Single exact raw spelling
+se te nota (feat. peso pluma)||myke towers,se te nota (feat. peso pluma),myke towers,SE TE NOTA (feat. Peso Pluma),Myke Towers,1,1,2,auto_ok,Single exact raw spelling
+seda||bad bunny,seda,bad bunny,SEDA,Bad Bunny,1,1,119,auto_ok,Single exact raw spelling
+sexesexy||mushkaa,sexesexy,mushkaa,SexeSexy,Mushkaa,1,1,6,auto_ok,Single exact raw spelling
+sexo desenfrenado||myke towers,sexo desenfrenado,myke towers,SEXO DESENFRENADO,Myke Towers,1,1,1,auto_ok,Single exact raw spelling
+seya||gims,seya,gims,SEYA,GIMS,1,1,109,auto_ok,Single exact raw spelling
+"shakira: bzrp music sessions, vol. 53||bizarrap & shakira","shakira: bzrp music sessions, vol. 53",bizarrap & shakira,"Shakira: Bzrp Music Sessions, Vol. 53",Bizarrap & Shakira,1,1,61,auto_ok,Single exact raw spelling
+shars 2023||al safir,shars 2023,al safir,Shars 2023,Al Safir,1,1,2,auto_ok,Single exact raw spelling
+shibatto||quevedo,shibatto,quevedo,SHIBATTO,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+si antes te hubiera conocido||karol g,si antes te hubiera conocido,karol g,Si Antes Te Hubiera Conocido,KAROL G,1,1,157,auto_ok,Single exact raw spelling
+si la calle llama - remix||eladio carrion,si la calle llama - remix,eladio carrion,Si La Calle Llama - Remix,Eladio Carrion,1,1,104,auto_ok,Single exact raw spelling
+si no es contigo||cris mj,si no es contigo,cris mj,SI NO ES CONTIGO,Cris Mj,1,1,92,auto_ok,Single exact raw spelling
+si no estás||iñigo quintero,si no estás,iñigo quintero,Si No Estás,iñigo quintero,1,1,186,auto_ok,Single exact raw spelling
+si sabe ferxxo||blessd,si sabe ferxxo,blessd,SI SABE FERXXO,Blessd,1,1,31,auto_ok,Single exact raw spelling
+"si si si si (feat. eladio carrion, bryant myers, dei v)||the academy: segunda misión","si si si si (feat. eladio carrion, bryant myers, dei v)",the academy: segunda misión,"SI SI SI SI (feat. Eladio Carrion, Bryant Myers, Dei V)",The Academy: Segunda Misión,1,1,1,auto_ok,Single exact raw spelling
+"si si si si (feat. eladio carrion, bryant myers, dei v)||the academy: segunda misión & justin quiles & lenny tavárez","si si si si (feat. eladio carrion, bryant myers, dei v)",the academy: segunda misión & justin quiles & lenny tavárez,"SI SI SI SI (feat. Eladio Carrion, Bryant Myers, Dei V)",The Academy: Segunda Misión & Justin Quiles & Lenny Tavárez,1,1,58,auto_ok,Single exact raw spelling
+si te pegas||rauw alejandro,si te pegas,rauw alejandro,SI TE PEGAS,Rauw Alejandro,1,1,4,auto_ok,Single exact raw spelling
+sigo enamorau'||eladio carrion,sigo enamorau',eladio carrion,Sigo Enamorau',Eladio Carrion,1,1,1,auto_ok,Single exact raw spelling
+sin gato (miau!)||rels b,sin gato (miau!),rels b,Sin Gato (MIAU!),Rels B,1,1,3,auto_ok,Single exact raw spelling
+sleigh ride||the ronettes,sleigh ride,the ronettes,Sleigh Ride,The Ronettes,1,1,3,auto_ok,Single exact raw spelling
+snowman||sia,snowman,sia,Snowman,Sia,1,1,3,auto_ok,Single exact raw spelling
+sofi - remix||samueliyo baby & kevin roldan,sofi - remix,samueliyo baby & kevin roldan,Sofi - Remix,Samueliyo Baby & KEVIN ROLDAN,1,1,3,auto_ok,Single exact raw spelling
+solita y sueltaaa||rels b,solita y sueltaaa,rels b,Solita y SueltAAA,Rels B,1,1,3,auto_ok,Single exact raw spelling
+soltera||shakira,soltera,shakira,Soltera,Shakira,1,1,61,auto_ok,Single exact raw spelling
+sonrisa||eladio carrion,sonrisa,eladio carrion,Sonrisa,Eladio Carrion,1,1,1,auto_ok,Single exact raw spelling
+sorry 4 that much||feid,sorry 4 that much,feid,SORRY 4 THAT MUCH,Feid,1,1,38,auto_ok,Single exact raw spelling
+spanish teteo||rvfv & rels b & omar montes,spanish teteo,rvfv & rels b & omar montes,SPANISH TETEO,Rvfv & Rels B & Omar Montes,1,1,2,auto_ok,Single exact raw spelling
+sport+ rmx||clarent & myke towers,sport+ rmx,clarent & myke towers,Sport+ RMX,Clarent & Myke Towers,1,1,9,auto_ok,Single exact raw spelling
+star||jc reyes,star,jc reyes,STAR,JC Reyes,1,1,37,auto_ok,Single exact raw spelling
+suano||ntg & amenazzy,suano,ntg & amenazzy,Suano,NTG & Amenazzy,1,1,80,auto_ok,Single exact raw spelling
+supernova||saiko,supernova,saiko,SUPERNOVA | Supernova,SAIKO | Saiko,2,2,207,needs_review,Merged via NFKC/case/whitespace normalization
+t'as peur||aya nakamura,t'as peur,aya nakamura,T'as peur,Aya Nakamura,1,1,4,auto_ok,Single exact raw spelling
+tacos gucci||anuel aa,tacos gucci,anuel aa,Tacos Gucci,Anuel AA,1,1,12,auto_ok,Single exact raw spelling
+también||myke towers,también,myke towers,TAMBIÉN,Myke Towers,1,1,88,auto_ok,Single exact raw spelling
+tanta droga||eladio carrion,tanta droga,eladio carrion,Tanta Droga,Eladio Carrion,1,1,1,auto_ok,Single exact raw spelling
+taste||sabrina carpenter,taste,sabrina carpenter,Taste,Sabrina Carpenter,1,1,6,auto_ok,Single exact raw spelling
+tattoo||loreen,tattoo,loreen,Tattoo,Loreen,1,1,16,auto_ok,Single exact raw spelling
+te fallé||quevedo,te fallé,quevedo,TE FALLÉ,Quevedo,1,1,4,auto_ok,Single exact raw spelling
+te menti||ozuna & saiko & ovy on the drums,te menti,ozuna & saiko & ovy on the drums,Te Menti,Ozuna & Saiko & Ovy On The Drums,1,1,11,auto_ok,Single exact raw spelling
+telefono nuevo||bad bunny,telefono nuevo,bad bunny,TELEFONO NUEVO,Bad Bunny,1,1,15,auto_ok,Single exact raw spelling
+tengo un plan||key-key,tengo un plan,key-key,Tengo Un Plan,Key-Key,1,1,69,auto_ok,Single exact raw spelling
+thalía - remix||cyril kamer & rvfv & polimá westcoast,thalía - remix,cyril kamer & rvfv & polimá westcoast,Thalía - Remix,Cyril Kamer & Rvfv & Polimá Westcoast,1,1,34,auto_ok,Single exact raw spelling
+thalía||cyril kamer,thalía,cyril kamer,Thalía,Cyril Kamer,1,1,81,auto_ok,Single exact raw spelling
+the code||nemo,the code,nemo,The Code,Nemo,1,1,5,auto_ok,Single exact raw spelling
+the emptiness machine||linkin park,the emptiness machine,linkin park,The Emptiness Machine,Linkin Park,1,1,17,auto_ok,Single exact raw spelling
+thunder y lightning||bad bunny,thunder y lightning,bad bunny,THUNDER Y LIGHTNING,Bad Bunny,1,1,35,auto_ok,Single exact raw spelling
+timeless (with playboi carti)||the weeknd & playboi carti,timeless (with playboi carti),the weeknd & playboi carti,Timeless (with Playboi Carti),The Weeknd & Playboi Carti,1,1,1,auto_ok,Single exact raw spelling
+todo contigo||álvaro de luna,todo contigo,álvaro de luna,Todo Contigo,Álvaro De Luna,1,1,129,auto_ok,Single exact raw spelling
+todo lit||eladio carrion,todo lit,eladio carrion,Todo Lit,Eladio Carrion,1,1,1,auto_ok,Single exact raw spelling
+toy en el mic||bizarrap & milo j,toy en el mic,bizarrap & milo j,Toy en el Mic,Bizarrap & Milo j,1,1,7,auto_ok,Single exact raw spelling
+tqg||karol g,tqg,karol g,TQG,KAROL G,1,1,120,auto_ok,Single exact raw spelling
+tqmqa||eladio carrion,tqmqa,eladio carrion,TQMQA,Eladio Carrion,1,1,32,auto_ok,Single exact raw spelling
+tranquila baby||eladio carrion,tranquila baby,eladio carrion,Tranquila Baby,Eladio Carrion,1,1,1,auto_ok,Single exact raw spelling
+trato de estar bien||duki,trato de estar bien,duki,Trato De Estar Bien,Duki,1,1,5,auto_ok,Single exact raw spelling
+trending remix (with myke towers)||dei v,trending remix (with myke towers),dei v,Trending Remix (with Myke Towers),Dei V,1,1,137,auto_ok,Single exact raw spelling
+tu ritmo||eladio carrion,tu ritmo,eladio carrion,Tu Ritmo,Eladio Carrion,1,1,1,auto_ok,Single exact raw spelling
+tu silueta||diegote,tu silueta,diegote,Tu Silueta,Diegote,1,1,106,auto_ok,Single exact raw spelling
+tu$$i (with dei v)||yovngchimi,tu$$i (with dei v),yovngchimi,TU$$I (with Dei V),YOVNGCHIMI,1,1,159,auto_ok,Single exact raw spelling
+tuya||rosalía,tuya,rosalía,TUYA,ROSALÍA,1,1,38,auto_ok,Single exact raw spelling
+tú con él||rauw alejandro,tú con él,rauw alejandro,Tú Con Él,Rauw Alejandro,1,1,7,auto_ok,Single exact raw spelling
+un deseo||mora,un deseo,mora,UN DESEO,Mora,1,1,2,auto_ok,Single exact raw spelling
+un desperdicio||rels b,un desperdicio,rels b,Un Desperdicio,Rels B,1,1,16,auto_ok,Single exact raw spelling
+un preview||bad bunny,un preview,bad bunny,UN PREVIEW,Bad Bunny,1,1,37,auto_ok,Single exact raw spelling
+un rodeoooo||rels b,un rodeoooo,rels b,Un Rodeoooo,Rels B,1,1,57,auto_ok,Single exact raw spelling
+un x100to||grupo frontera & bad bunny,un x100to,grupo frontera & bad bunny,un x100to,Grupo Frontera & Bad Bunny,1,1,27,auto_ok,Single exact raw spelling
+una bachata||lola indigo,una bachata,lola indigo,UNA BACHATA,Lola Indigo,1,1,76,auto_ok,Single exact raw spelling
+una foto remix (feat. emilia)||mesita & nicki nicole & tiago pzk,una foto remix (feat. emilia),mesita & nicki nicole & tiago pzk,Una Foto Remix (feat. Emilia),Mesita & Nicki Nicole & Tiago PZK,1,1,153,auto_ok,Single exact raw spelling
+una velita||bad bunny,una velita,bad bunny,Una Velita,Bad Bunny,1,1,6,auto_ok,Single exact raw spelling
+underneath the tree||kelly clarkson,underneath the tree,kelly clarkson,Underneath the Tree,Kelly Clarkson,1,1,3,auto_ok,Single exact raw spelling
+uwaie||kapo,uwaie,kapo,UWAIE,Kapo,1,1,100,auto_ok,Single exact raw spelling
+vacile||yan block,vacile,yan block,Vacile,Yan Block,1,1,105,auto_ok,Single exact raw spelling
+vagabundo||sebastian yatra,vagabundo,sebastian yatra,VAGABUNDO,Sebastian Yatra,1,1,3,auto_ok,Single exact raw spelling
+vagabundo||sebastian yatra & manuel turizo & beéle,vagabundo,sebastian yatra & manuel turizo & beéle,VAGABUNDO,Sebastian Yatra & Manuel Turizo & Beéle,1,1,384,auto_ok,Single exact raw spelling
+vampire||olivia rodrigo,vampire,olivia rodrigo,vampire,Olivia Rodrigo,1,1,1,auto_ok,Single exact raw spelling
+vente conmigo||feid,vente conmigo,feid,VENTE CONMIGO,Feid,1,1,7,auto_ok,Single exact raw spelling
+vida de rock||duki,vida de rock,duki,Vida De Rock,Duki,1,1,8,auto_ok,Single exact raw spelling
+vista al mar||quevedo,vista al mar,quevedo,VISTA AL MAR,Quevedo,1,1,33,auto_ok,Single exact raw spelling
+volver||tainy,volver,tainy,VOLVER,Tainy,1,1,1,auto_ok,Single exact raw spelling
+vou 787||bad bunny,vou 787,bad bunny,VOU 787,Bad Bunny,1,1,5,auto_ok,Single exact raw spelling
+vuelve candy b||bad bunny,vuelve candy b,bad bunny,VUELVE CANDY B,Bad Bunny,1,1,5,auto_ok,Single exact raw spelling
+"vvs switch (feat. hades66, luar la l & cdobleta) - remix||pressure 9x19 & anuel aa & yovngchimi","vvs switch (feat. hades66, luar la l & cdobleta) - remix",pressure 9x19 & anuel aa & yovngchimi,"VVS Switch (feat. Hades66, Luar La L & CDobleta) - Remix",Pressure 9X19 & Anuel AA & YOVNGCHIMI,1,1,13,auto_ok,Single exact raw spelling
+wanda||quevedo,wanda,quevedo,WANDA,Quevedo,1,1,145,auto_ok,Single exact raw spelling
+we can't be friends (wait for your love)||ariana grande,we can't be friends (wait for your love),ariana grande,we can't be friends (wait for your love),Ariana Grande,1,1,8,auto_ok,Single exact raw spelling
+where she goes||bad bunny,where she goes,bad bunny,WHERE SHE GOES,Bad Bunny,1,1,154,auto_ok,Single exact raw spelling
+whisky||samuel g & oscar el ruso & aissa,whisky,samuel g & oscar el ruso & aissa,Whisky,Samuel G & Oscar el Ruso & Aissa,1,1,15,auto_ok,Single exact raw spelling
+wya remix red||j abdiel & de la rose & yan block,wya remix red,j abdiel & de la rose & yan block,WYA REMIX RED,J Abdiel & De La Rose & Yan Block,1,1,140,auto_ok,Single exact raw spelling
+x'clusivo - remix||gonzy,x'clusivo - remix,gonzy,X'CLUSIVO - REMIX,Gonzy,1,1,42,auto_ok,Single exact raw spelling
+x'clusivo - remix||gonzy & saiko & arcángel,x'clusivo - remix,gonzy & saiko & arcángel,X'CLUSIVO - REMIX,Gonzy & SAIKO & Arcángel,1,1,220,auto_ok,Single exact raw spelling
+x'clusivo||gonzy,x'clusivo,gonzy,X'CLUSIVO,Gonzy,1,1,37,auto_ok,Single exact raw spelling
+xxx_rosario_xxx||saiko,xxx_rosario_xxx,saiko,Xxx_Rosario_xxX,Saiko,1,1,13,auto_ok,Single exact raw spelling
+ya es navidad popurrí: ya es navidad- zúmbale a la pandereta - ya vienen los reyes magos - arre borriquito - ya es navidad||raya real,ya es navidad popurrí: ya es navidad- zúmbale a la pandereta - ya vienen los reyes magos - arre borriquito - ya es navidad,raya real,Ya es Navidad Popurrí: Ya es Navidad- Zúmbale a la pandereta - Ya vienen los Reyes Magos - Arre Borriquito - Ya es Navidad,Raya Real,1,1,1,auto_ok,Single exact raw spelling
+yandel 150||yandel,yandel 150,yandel,Yandel 150,Yandel,1,1,125,auto_ok,Single exact raw spelling
+yankee 150||yandel & feid & daddy yankee,yankee 150,yandel & feid & daddy yankee,Yankee 150,Yandel & Feid & Daddy Yankee,1,1,1,auto_ok,Single exact raw spelling
+"yes, and?||ariana grande","yes, and?",ariana grande,"yes, and?",Ariana Grande,1,1,7,auto_ok,Single exact raw spelling
+yo lo soñé||saiko,yo lo soñé,saiko,YO LO SOÑÉ,SAIKO,1,1,109,auto_ok,Single exact raw spelling
+yo lo soñé||saiko & omar montes,yo lo soñé,saiko & omar montes,YO LO SOÑÉ,SAIKO & Omar Montes,1,1,9,auto_ok,Single exact raw spelling
+yo sé||yan block & torrres,yo sé,yan block & torrres,Yo sé,Yan Block & TORRRES,1,1,26,auto_ok,Single exact raw spelling
+yo tengo un novio||lola indigo,yo tengo un novio,lola indigo,YO TENGO UN NOVIO,Lola Indigo,1,1,8,auto_ok,Single exact raw spelling
+yotuloko||omar montes & rels b,yotuloko,omar montes & rels b,YOTULOKO,Omar Montes & Rels B,1,1,114,auto_ok,Single exact raw spelling
+"young miko: bzrp music sessions, vol. 58||bizarrap & young miko","young miko: bzrp music sessions, vol. 58",bizarrap & young miko,"Young Miko: Bzrp Music Sessions, Vol. 58",Bizarrap & Young Miko,1,1,100,auto_ok,Single exact raw spelling
+zorra||nebulossa,zorra,nebulossa,ZORRA,Nebulossa,1,1,21,auto_ok,Single exact raw spelling

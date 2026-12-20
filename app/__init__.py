@@ -1,0 +1,1 @@
+"""SMLI Streamlit application package."""

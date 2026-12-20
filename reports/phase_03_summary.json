@@ -1,0 +1,168 @@
+{
+  "churn": {
+    "total_valid_dates": 554,
+    "confirmed_continuous_transitions": 548,
+    "uncertain_gap_transitions": 5,
+    "mean_daily_entries": 1.7208029197080292,
+    "mean_daily_exits": 1.7208029197080292,
+    "mean_jaccard_similarity": 0.9373321788997538,
+    "mean_replacement_ratio": 0.034416058394160585,
+    "mean_rank_movement": -0.23196129568734172,
+    "median_rank_movement": 0.0
+  },
+  "spells": {
+    "total_spells": 1243,
+    "unique_songs": 575,
+    "completed_confirmed_spells": 780,
+    "right_censored_spells": 50,
+    "left_censored_spells": 50,
+    "uncertain_boundary_spells": 370,
+    "median_observed_days": 8.0
+  },
+  "reentry": {
+    "total_reappearance_events": 668,
+    "confirmed_reentry_events": 386,
+    "uncertain_reappearance_events": 282,
+    "songs_with_confirmed_reentry": 183,
+    "median_gap_days_confirmed": 3.0,
+    "median_prev_spell_days": 5.0,
+    "median_reentry_spell_days": 4.0
+  },
+  "lifecycle": {
+    "window": 7,
+    "slope_threshold": 0.5,
+    "peak_tolerance": 2,
+    "min_history": 3,
+    "total_classified_rows": 27700,
+    "stage_counts": {
+      "Mature": 9705,
+      "Decline": 8193,
+      "Growth": 4214,
+      "Peak": 3901,
+      "Re-entered": 668,
+      "New Entry": 525,
+      "Unclassified": 494
+    }
+  },
+  "survival": {
+    "all": {
+      "group": "all",
+      "n_subjects": 525,
+      "n_events": 399,
+      "n_censored": 126,
+      "median_survival_days": 7
+    },
+    "album": {
+      "group": "album",
+      "n_subjects": 271,
+      "n_events": 217,
+      "n_censored": 54,
+      "median_survival_days": 6
+    },
+    "single": {
+      "group": "single",
+      "n_subjects": 254,
+      "n_events": 182,
+      "n_censored": 72,
+      "median_survival_days": 13
+    },
+    "logrank_album_vs_single": {
+      "group_a": "album",
+      "group_b": "single",
+      "chi2_statistic": 13.326102613478215,
+      "p_value": 0.00026173695856046564
+    }
+  },
+  "hypothesis_tests": [
+    {
+      "hypothesis_id": "H1",
+      "description": "Initial observed rank vs observed persistence (non-left-censored)",
+      "unit_of_analysis": "song_id",
+      "test_name": "Spearman rank correlation",
+      "n_total": 525,
+      "statistic": -0.1329530484725581,
+      "p_value": 0.002268391934897583,
+      "effect_size_name": "spearman_rho",
+      "effect_size": -0.1329530484725581,
+      "p_value_bh_fdr": 0.003024522579863444,
+      "significant_fdr_05": true
+    },
+    {
+      "hypothesis_id": "H2",
+      "description": "Album vs Single observed chart days",
+      "unit_of_analysis": "song_id",
+      "test_name": "Mann-Whitney U",
+      "n_total": 575,
+      "statistic": 30495.5,
+      "p_value": 5.197247619154866e-08,
+      "effect_size_name": "rank_biserial_r",
+      "effect_size": 0.2619318456846895,
+      "p_value_bh_fdr": 1.0394495238309733e-07,
+      "significant_fdr_05": true
+    },
+    {
+      "hypothesis_id": "H3",
+      "description": "Explicit vs Non-explicit observed chart days",
+      "unit_of_analysis": "song_id",
+      "test_name": "Mann-Whitney U",
+      "n_total": 575,
+      "statistic": 38304.5,
+      "p_value": 0.2391640150958202,
+      "effect_size_name": "rank_biserial_r",
+      "effect_size": 0.05711999999999995,
+      "p_value_bh_fdr": 0.2391640150958202,
+      "significant_fdr_05": false
+    },
+    {
+      "hypothesis_id": "H4",
+      "description": "First spell vs first confirmed re-entry spell duration (paired by song)",
+      "unit_of_analysis": "song_id (paired)",
+      "test_name": "Wilcoxon signed-rank",
+      "n_total": 183,
+      "statistic": 3417.0,
+      "p_value": 1.4595095966598725e-08,
+      "effect_size_name": "median_diff_days",
+      "effect_size": 4.0,
+      "p_value_bh_fdr": 5.83803838663949e-08,
+      "significant_fdr_05": true
+    }
+  ],
+  "archetypes": [
+    {
+      "archetype": "Re-entry Trajectory",
+      "song_count": 219,
+      "median_observed_days": 65.0,
+      "median_best_position": 15.0
+    },
+    {
+      "archetype": "Short-Lived Appearance (<=7d)",
+      "song_count": 206,
+      "median_observed_days": 2.0,
+      "median_best_position": 31.0
+    },
+    {
+      "archetype": "Moderate Run (8-29d)",
+      "song_count": 64,
+      "median_observed_days": 13.0,
+      "median_best_position": 15.5
+    },
+    {
+      "archetype": "Left-Censored Cohort",
+      "song_count": 50,
+      "median_observed_days": 83.5,
+      "median_best_position": 21.0
+    },
+    {
+      "archetype": "Sustained Mid-Run (30-59d)",
+      "song_count": 27,
+      "median_observed_days": 41.0,
+      "median_best_position": 12.0
+    },
+    {
+      "archetype": "Long-Persisting Top-10 Hit (>=60d)",
+      "song_count": 9,
+      "median_observed_days": 68.0,
+      "median_best_position": 5.0
+    }
+  ]
+}

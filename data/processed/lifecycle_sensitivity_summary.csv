@@ -1,0 +1,5 @@
+window,slope_threshold,peak_tolerance,min_history,pct_Decline,pct_Mature,pct_Growth,pct_Peak,pct_Re-entered,pct_New Entry,pct_Unclassified
+5,0.3,2,3,34.67,25.35,21.78,12.11,2.41,1.9,1.78
+7,0.5,2,3,29.58,35.04,15.21,14.08,2.41,1.9,1.78
+7,0.8,2,3,17.83,51.38,9.05,15.64,2.41,1.9,1.78
+10,0.5,2,4,22.38,45.53,9.88,14.54,2.41,1.9,3.36

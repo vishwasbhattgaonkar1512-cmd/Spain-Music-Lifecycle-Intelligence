@@ -1,0 +1,1163 @@
+issue_code,severity,raw_row_id,description,treatment,resolution_status
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14350,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14351,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14352,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14353,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14354,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14355,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14356,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14357,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14358,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14359,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14360,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14361,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14362,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14363,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14364,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14365,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14366,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14367,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14368,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14369,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14370,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14371,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14372,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14373,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14374,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14375,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14376,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14377,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14378,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14379,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14380,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14381,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14382,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14383,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14384,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14385,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14386,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14387,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14388,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14389,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14390,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14391,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14392,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14393,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14394,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14395,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14396,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14397,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14398,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14399,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14400,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14401,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14402,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14403,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14404,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14405,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14406,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14407,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14408,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14409,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14410,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14411,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14412,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14413,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14414,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14415,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14416,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14417,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14418,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14419,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14420,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14421,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14422,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14423,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14424,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14425,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14426,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14427,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14428,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14429,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14430,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14431,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14432,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14433,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14434,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14435,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14436,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14437,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14438,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14439,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14440,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14441,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14442,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14443,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14444,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14445,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14446,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14447,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14448,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+DOUBLE_SNAPSHOT_QUARANTINE,Critical,14449,Quarantined row from 2025-03-01 double snapshot.,excluded_from_primary_canonical,unresolved
+POPULARITY_ZERO,Medium,2602,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,2613,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,2629,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,3635,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5008,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5012,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5200,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5202,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5203,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5204,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5207,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5208,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5209,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5210,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5212,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5214,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5216,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5217,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5219,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5222,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,5223,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6472,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6600,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6756,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6765,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6766,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6774,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6775,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6786,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6792,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6795,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6806,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6816,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6824,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6825,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6836,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6842,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,6845,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7131,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7450,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7451,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7452,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7453,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7454,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7455,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7456,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7457,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7458,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7460,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7461,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7462,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7463,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7464,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7466,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7467,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7468,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7469,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7471,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7472,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7474,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7490,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7814,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,7839,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,8523,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,8538,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9552,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9562,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9574,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9582,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9595,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9596,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9597,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9599,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9915,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9923,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9927,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9937,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9938,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9943,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,9947,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,14159,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,14182,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,14214,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,15515,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,15520,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,16796,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,16881,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,17754,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,18279,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,19955,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,22382,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,22664,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,23009,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,23011,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,23018,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,23022,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,23024,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,23026,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,23033,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,23035,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,23036,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,23039,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,23040,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,23044,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,23046,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+POPULARITY_ZERO,Medium,23047,popularity == 0 on chart,flagged_unsuitable_for_model,flagged
+SINGLE_MULTITRACK,Low,3,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,12,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,31,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,34,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,53,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,63,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,85,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,87,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,103,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,113,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,135,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,137,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,155,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,162,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,186,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,190,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,205,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,213,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,236,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,239,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,254,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,264,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,286,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,289,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,304,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,313,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,337,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,341,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,355,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,363,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,387,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,391,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,405,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,413,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,437,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,441,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,455,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,464,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,487,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,488,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,507,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,511,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,539,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,540,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,555,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,561,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,588,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,590,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,605,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,611,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,636,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,639,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,657,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,661,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,683,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,689,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,707,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,709,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,731,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,737,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,757,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,759,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,781,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,787,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,809,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,810,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,833,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,837,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,860,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,861,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,885,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,889,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,909,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,910,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,935,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,941,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,959,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,961,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,985,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,992,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1010,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1013,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1032,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1040,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1060,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1063,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1072,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1087,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1111,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1115,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1124,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1136,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1160,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1165,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1171,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1187,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1212,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1216,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1238,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1245,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1261,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1266,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1290,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1311,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1317,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1340,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1360,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1367,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1397,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1410,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1421,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1460,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1471,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1510,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1521,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1561,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1570,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1611,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1620,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1661,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1671,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1711,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1720,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1760,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1767,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1810,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1814,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1861,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1867,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1913,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1918,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1963,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,1968,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2013,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2018,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2063,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2070,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2113,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2122,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2163,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2170,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2213,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2223,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2266,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2275,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2315,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2325,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2365,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2378,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2416,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2428,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2466,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2478,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2516,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2528,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2566,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2577,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2619,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2627,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2668,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2677,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2717,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2727,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2769,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2778,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2819,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2830,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2869,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2880,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2919,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2931,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2969,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,2979,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3019,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3030,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3069,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3080,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3120,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3132,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3170,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3180,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3220,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3231,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3269,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3279,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3319,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3334,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3369,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3384,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3420,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3434,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3470,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3480,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3483,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3516,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3532,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3534,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3566,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3582,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3584,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3616,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3633,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3665,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3683,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3716,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3734,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3766,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3784,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3819,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3836,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3868,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3886,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3918,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3936,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3969,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,3986,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4020,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4039,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4069,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4090,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4119,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4140,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4170,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4190,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4220,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4239,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4270,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4288,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4320,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4338,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4369,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4388,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4417,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4438,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4467,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4488,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4518,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4542,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4567,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4591,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4620,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4638,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4671,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4688,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4720,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4738,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4769,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4789,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4818,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4841,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4870,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4893,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4920,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4943,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4970,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,4993,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5022,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5046,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5072,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5095,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5122,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5148,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5173,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5198,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5244,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5292,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5339,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5389,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5429,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5482,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5536,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5586,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5636,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5686,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5736,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5780,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5830,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5881,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5932,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,5985,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6036,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6086,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6135,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6188,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6239,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6288,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6338,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6388,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6436,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6494,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6542,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6592,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6645,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6695,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6743,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6798,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6848,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6894,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6944,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,6995,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7045,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7096,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7124,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7138,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7141,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7170,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7174,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7190,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7214,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7224,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7230,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7247,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7262,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7273,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7276,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7293,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7312,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7323,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7326,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7343,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7361,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7377,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7381,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7399,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7414,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7434,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7444,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7483,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7533,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7577,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7624,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7674,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7720,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7768,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7818,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7868,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7919,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,7972,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8022,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8073,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8123,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8173,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8224,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8273,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8327,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8379,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8423,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8481,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8535,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8588,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8638,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8686,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8737,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8787,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8838,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,8899,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,9943,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,10785,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,10836,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,10845,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,10870,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,10917,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,10969,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,11059,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,11119,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,11169,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13039,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13069,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13110,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13159,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13209,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13255,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13305,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13355,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13405,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13455,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13505,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13555,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13604,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13653,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13705,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13756,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13803,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13853,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13905,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,13955,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14009,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14059,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14110,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14159,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14214,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14264,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14314,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14466,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14492,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14519,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14538,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14567,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14589,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14617,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14639,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14666,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14680,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14715,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14727,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14763,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14779,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14813,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14827,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14866,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14877,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14920,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14936,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14970,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,14986,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15019,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15031,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15071,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15087,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15122,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15137,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15170,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15187,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15220,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15234,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15271,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15283,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15328,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15330,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15377,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15387,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15429,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15442,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15478,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15491,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15536,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15538,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15585,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15595,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15636,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15642,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15686,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15697,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15735,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15748,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15781,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15786,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15837,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15840,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15885,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15886,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15934,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15938,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15965,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,15981,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16012,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16030,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16061,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16089,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16111,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16141,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16159,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16193,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16210,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16245,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16260,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16297,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16307,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16349,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16355,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16399,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16405,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16449,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16455,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16498,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16505,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16544,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16549,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16555,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16594,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16599,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16606,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16648,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16649,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16655,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16688,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16697,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16699,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16704,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16744,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16747,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16755,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16797,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16805,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16848,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16856,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16906,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,16956,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17006,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17056,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17106,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17132,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17157,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17175,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17214,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17263,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17314,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17365,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17416,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17461,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17510,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17548,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17559,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17609,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17660,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17708,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17758,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17810,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17849,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17860,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17891,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17910,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17948,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,17959,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18010,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18039,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18060,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18082,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18111,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18137,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18161,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18195,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18211,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18245,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18261,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18310,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18360,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18401,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18410,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18451,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18460,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18501,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18509,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18551,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18560,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18601,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18612,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18651,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18662,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18701,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18712,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18751,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18763,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18801,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18812,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18851,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18863,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18901,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18914,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18951,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,18966,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19001,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19019,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19051,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19068,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19101,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19117,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19151,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19168,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19201,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19219,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19251,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19267,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19301,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19317,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19351,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19367,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19401,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19417,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19452,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19471,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19488,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19502,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19521,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19538,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19553,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19570,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19588,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19603,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19620,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19638,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19653,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19670,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19692,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19703,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19726,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19735,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19754,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19772,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19782,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19804,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19823,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19841,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19854,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19870,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19893,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19904,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19920,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19953,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,19971,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20003,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20021,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20053,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20069,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20103,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20119,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20154,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20169,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20205,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20220,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20255,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20270,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20305,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20322,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20355,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20376,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20405,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20428,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20456,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20476,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20506,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20526,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20556,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20576,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20607,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20627,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20642,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20657,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20679,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20693,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20707,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20729,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20739,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20758,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20782,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20790,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20808,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20833,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20841,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20858,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20882,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20883,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20910,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20922,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20929,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20960,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20972,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,20979,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21008,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21023,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21031,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21061,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21075,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21081,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21111,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21125,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21131,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21160,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21171,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21181,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21212,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21220,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21232,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21263,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21269,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21281,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21312,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21333,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21363,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21383,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21388,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21391,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21392,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21396,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21413,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21438,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21462,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21488,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21512,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21549,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21562,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21597,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21612,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21649,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21662,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21714,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21764,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21814,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21861,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21910,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,21960,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22012,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22063,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22112,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22162,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22211,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22261,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22312,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22363,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22412,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22464,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22513,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22563,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22613,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22665,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22714,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22764,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22815,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22865,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22916,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,22965,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23017,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23069,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23116,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23166,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23216,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23266,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23316,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23365,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23416,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23465,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23515,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23565,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23617,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23667,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23718,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23767,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23816,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23866,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23916,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,23969,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24018,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24068,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24119,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24167,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24215,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24268,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24318,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24340,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24368,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24378,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24417,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24418,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24467,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24471,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24513,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24520,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24562,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24568,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24611,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24617,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24661,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24667,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24710,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24721,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24748,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24761,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24770,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24811,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24825,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24862,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24874,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24911,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24923,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24963,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,24976,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25015,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25016,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25065,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25066,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25113,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25114,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25163,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25165,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25211,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25214,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25262,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25264,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25312,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25314,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25363,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25365,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25412,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25414,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25462,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25467,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25514,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25518,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25564,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25568,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25613,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25619,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25665,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25670,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25713,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25719,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25764,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25772,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25813,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25822,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25864,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25873,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25877,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25899,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25913,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25922,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25949,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25964,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25974,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,25985,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26014,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26025,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26031,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26048,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26064,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26072,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26075,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26076,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26114,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26119,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26123,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26129,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26163,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26170,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26171,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26177,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26214,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26219,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26221,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26229,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26264,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26269,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26274,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26280,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26314,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26320,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26322,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26336,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26361,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26363,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26367,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26386,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26410,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26411,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26420,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26433,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26457,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26460,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26465,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26485,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26508,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26509,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26517,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26538,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26559,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26560,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26567,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26590,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26609,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26610,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26615,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26633,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26659,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26660,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26667,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26685,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26709,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26710,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26714,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26736,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26759,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26760,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26765,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26788,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26809,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26811,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26815,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26838,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26859,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26861,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26871,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26888,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26910,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26912,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26923,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26936,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26959,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26963,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26970,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,26986,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27009,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27014,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27024,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27038,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27058,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27065,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27075,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27088,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27107,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27116,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27125,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27135,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27156,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27167,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27171,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27185,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27206,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27217,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27223,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27237,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27258,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27277,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27281,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27306,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27317,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27324,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27346,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27357,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27367,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27376,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27407,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27424,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27427,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27449,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27457,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27472,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27479,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27506,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27521,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27529,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27548,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27559,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27573,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27577,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27592,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27628,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27639,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27642,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27672,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27687,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27698,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27722,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27735,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27749,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27770,album_type=='single' with total_tracks>1,flagged_preserved,flagged
+SINGLE_MULTITRACK,Low,27792,album_type=='single' with total_tracks>1,flagged_preserved,flagged

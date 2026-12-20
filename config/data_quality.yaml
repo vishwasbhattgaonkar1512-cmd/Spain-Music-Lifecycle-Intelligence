@@ -1,0 +1,46 @@
+# SMLI Phase 02 Data Quality & Preprocessing Configuration
+transformation_version: "0.2.0"
+
+paths:
+  raw_csv: "data/raw/Atlantic_Spain.csv"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+  reports_dir: "reports"
+
+schema:
+  required_columns:
+    - date
+    - position
+    - song
+    - artist
+    - popularity
+    - duration_ms
+    - album_type
+    - total_tracks
+    - is_explicit
+    - album_cover_url
+  date_format: "%d-%m-%Y"
+  expected_daily_rows: 50
+  valid_position_min: 1
+  valid_position_max: 50
+
+snapshot_policy:
+  target_date: "2025-03-01"
+  # Options: "quarantine" (exclude from primary daily churn), "keep_first", "keep_last"
+  treatment: "quarantine"
+  canonical_selection: null
+  quarantine_status: "unresolved"
+  rationale: >
+    2025-03-01 contains 100 rows (two 50-position snapshots: 15 exact duplicates,
+    35 conflicting records). Without external timestamp provenance, neither
+    snapshot can be justified as canonical; both are preserved for sensitivity analysis.
+  approval_status: "pending_review"
+
+metadata_policy:
+  popularity_zero_flag: true
+  popularity_suitable_for_historical_model: false
+  valid_album_types:
+    - single
+    - album
+  duration_ms_min_warn: 60000
+  duration_ms_max_warn: 600000

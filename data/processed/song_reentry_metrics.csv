@@ -1,0 +1,669 @@
+song_id,reentry_spell_number,prev_spell_end_date,reentry_start_date,gap_days,prev_spell_days,reentry_spell_days,reentry_first_position,reentry_best_position,reentry_type
+0 confianza||rvfv,2,2025-06-02,2025-06-05,2,1,19,31,23,confirmed_reentry
+1000cosas||lola indigo & manuel turizo,2,2025-03-13,2025-03-15,1,4,10,3,3,uncertain_reappearance
+1000cosas||lola indigo & manuel turizo,3,2025-03-24,2025-03-26,1,10,107,7,7,uncertain_reappearance
+1000cosas||lola indigo & manuel turizo,4,2025-07-10,2025-07-12,1,107,32,18,18,uncertain_reappearance
+1000cosas||lola indigo & manuel turizo,5,2025-08-12,2025-08-14,1,32,92,19,19,uncertain_reappearance
+100xciento||foreign teck & eladio carrion & de la ghetto,2,2025-04-30,2025-05-03,2,1,2,20,20,confirmed_reentry
+100xciento||foreign teck & eladio carrion & de la ghetto,3,2025-05-04,2025-05-07,2,2,7,26,13,confirmed_reentry
+100xciento||foreign teck & eladio carrion & de la ghetto,4,2025-05-13,2025-05-15,1,7,1,37,37,confirmed_reentry
+2xll||jc reyes & yovngchimi & slayter,2,2025-07-13,2025-07-17,3,2,24,43,35,confirmed_reentry
+4to 23||aitana,2,2025-07-10,2025-07-12,1,4,5,37,37,uncertain_reappearance
+58||jhayco,2,2025-09-08,2025-09-11,2,1,6,49,43,confirmed_reentry
+58||jhayco,3,2025-09-16,2025-09-18,1,6,1,45,45,confirmed_reentry
+a 300||jc reyes & pedro calderon,2,2024-10-13,2024-10-19,5,69,79,47,15,confirmed_reentry
+a 300||jc reyes & pedro calderon & blacknife,2,2025-02-28,2025-03-02,1,54,12,20,15,uncertain_reappearance
+a 300||jc reyes & pedro calderon & blacknife,3,2025-03-13,2025-03-15,1,12,10,26,21,uncertain_reappearance
+a 300||jc reyes & pedro calderon & blacknife,4,2025-03-24,2025-03-26,1,10,30,25,17,uncertain_reappearance
+a new star (2 0 2 4)||rels b,2,2025-05-12,2025-05-15,2,4,11,38,32,confirmed_reentry
+a new star (2 0 2 4)||rels b,3,2025-05-25,2025-05-30,4,11,1,50,50,confirmed_reentry
+adivino||myke towers & bad bunny,2,2025-07-10,2025-07-12,1,74,32,8,5,uncertain_reappearance
+adivino||myke towers & bad bunny,3,2025-08-12,2025-08-14,1,32,10,20,20,uncertain_reappearance
+akureyri||aitana & sebastian yatra,2,2025-05-30,2025-06-01,1,33,1,49,49,confirmed_reentry
+alakran||feid,2,2024-12-03,2024-12-05,1,2,1,48,48,confirmed_reentry
+all i want for christmas is you||mariah carey,2,2024-12-04,2024-12-08,3,2,5,26,26,confirmed_reentry
+all i want for christmas is you||mariah carey,3,2024-12-12,2024-12-17,4,5,11,44,1,confirmed_reentry
+all i want for christmas is you||mariah carey,4,2024-12-27,2025-01-01,4,11,2,45,45,confirmed_reentry
+alucin||eugenio esquivel & grupo marca registrada & sebastian esquivel,2,2025-01-20,2025-01-22,1,8,12,43,38,confirmed_reentry
+alucin||eugenio esquivel & grupo marca registrada & sebastian esquivel,3,2025-02-02,2025-03-04,29,12,5,43,36,confirmed_reentry
+alucin||eugenio esquivel & grupo marca registrada & sebastian esquivel,4,2025-03-08,2025-03-11,2,5,2,44,44,confirmed_reentry
+alucin||eugenio esquivel & grupo marca registrada & sebastian esquivel,5,2025-03-12,2025-03-20,7,2,1,45,45,confirmed_reentry
+alucin||eugenio esquivel & grupo marca registrada & sebastian esquivel,6,2025-03-20,2025-03-22,1,1,1,21,21,confirmed_reentry
+alucin||eugenio esquivel & grupo marca registrada & sebastian esquivel,7,2025-03-22,2025-03-30,7,1,2,24,24,confirmed_reentry
+alucin||eugenio esquivel & grupo marca registrada & sebastian esquivel,8,2025-03-31,2025-04-02,1,2,4,25,25,confirmed_reentry
+amanece||anuel aa & haze,2,2024-05-26,2024-06-22,26,2,2,48,47,confirmed_reentry
+amanece||anuel aa & haze,3,2024-06-23,2025-06-26,367,2,11,50,47,confirmed_reentry
+amargura||karol g,2,2024-05-27,2024-05-29,1,2,34,49,39,confirmed_reentry
+amargura||karol g,3,2024-07-01,2024-07-03,1,34,6,50,46,confirmed_reentry
+amargura||karol g,4,2024-07-08,2025-07-12,368,6,32,47,16,uncertain_reappearance
+amargura||karol g,5,2025-08-12,2025-08-14,1,32,79,18,18,uncertain_reappearance
+antes||rvfv & edu garcía,2,2024-06-24,2024-06-28,3,38,10,49,42,confirmed_reentry
+antes||rvfv & edu garcía,3,2024-07-07,2024-07-13,5,10,10,49,45,confirmed_reentry
+apaga el cel||floyymenor,2,2025-08-12,2025-08-14,1,3,10,31,31,uncertain_reappearance
+apaga el cel||floyymenor,3,2025-08-23,2025-09-04,11,10,1,50,50,confirmed_reentry
+apaga el cel||floyymenor & lewis somes,2,2025-07-10,2025-07-12,1,46,29,16,16,uncertain_reappearance
+apt.||rosé & bruno mars,2,2025-10-26,2025-10-30,3,4,3,42,42,confirmed_reentry
+arena y sal||omar montes & saiko & tunvao,2,2024-12-24,2024-12-28,3,218,24,37,29,confirmed_reentry
+asi es la vida||enrique iglesias & maria becerra,2,2024-11-24,2024-11-26,1,3,6,48,44,confirmed_reentry
+asi es la vida||enrique iglesias & maria becerra,3,2024-12-01,2025-01-20,49,6,1,50,50,confirmed_reentry
+asi es la vida||enrique iglesias & maria becerra,4,2025-01-20,2025-01-22,1,1,1,49,49,confirmed_reentry
+asi es la vida||enrique iglesias & maria becerra,5,2025-01-22,2025-01-24,1,1,36,48,38,uncertain_reappearance
+asi es la vida||enrique iglesias & maria becerra,6,2025-02-28,2025-03-02,1,36,12,42,40,uncertain_reappearance
+asi es la vida||enrique iglesias & maria becerra,7,2025-03-13,2025-03-15,1,12,4,49,48,uncertain_reappearance
+asi es la vida||enrique iglesias & maria becerra,8,2025-03-18,2025-03-21,2,4,3,49,48,confirmed_reentry
+ayer||dellafuente,2,2025-06-16,2025-06-18,1,1,1,49,49,confirmed_reentry
+baby hello||rauw alejandro,2,2025-02-28,2025-03-02,1,235,12,33,33,uncertain_reappearance
+baby hello||rauw alejandro,3,2025-03-13,2025-03-15,1,12,10,44,44,uncertain_reappearance
+baby hello||rauw alejandro,4,2025-03-24,2025-03-26,1,10,23,45,43,uncertain_reappearance
+baby hello||rauw alejandro,5,2025-04-17,2025-04-19,1,23,1,50,50,confirmed_reentry
+bad boy||chris jedi & gaby music & dei v,2,2025-02-28,2025-03-02,1,18,9,23,23,uncertain_reappearance
+badgyal||saiko,2,2025-07-10,2025-07-12,1,74,32,5,5,uncertain_reappearance
+badgyal||saiko,3,2025-08-12,2025-08-14,1,32,102,9,6,uncertain_reappearance
+bailando bachata||chayanne,2,2025-05-13,2025-05-26,12,1,8,49,45,confirmed_reentry
+bby boo - remix||izaak & jhayco & anuel aa,2,2025-07-10,2025-07-12,1,103,12,30,30,uncertain_reappearance
+beautiful things||benson boone,2,2025-03-13,2025-03-15,1,1,10,40,25,uncertain_reappearance
+beautiful things||benson boone,3,2025-03-24,2025-03-26,1,10,33,30,17,uncertain_reappearance
+beautiful things||benson boone,4,2025-04-27,2025-05-07,9,33,40,49,39,confirmed_reentry
+beautiful things||benson boone,5,2025-06-15,2025-06-17,1,40,7,46,46,confirmed_reentry
+"besame (feat. tiago pzk, khea & neo pistea) - remix||bhavi & seven kayne & milo j",2,2025-04-27,2025-04-29,1,4,1,50,50,confirmed_reentry
+"besame (feat. tiago pzk, khea & neo pistea) - remix||bhavi & seven kayne & milo j",3,2025-04-29,2025-05-01,1,1,6,46,46,confirmed_reentry
+besitos bb 2.0||el perla & omar montes & saiko,2,2025-10-16,2025-10-18,1,1,7,22,22,confirmed_reentry
+besitos bb 2.0||el perla & omar montes & saiko,3,2025-10-24,2025-10-29,4,7,3,32,24,confirmed_reentry
+brindis||duki,2,2025-11-03,2025-11-06,2,1,2,41,41,confirmed_reentry
+buenas||quevedo & saiko,2,2025-02-28,2025-03-02,1,158,11,39,39,uncertain_reappearance
+buscando money||twenty six & tayson kryss,2,2025-02-28,2025-03-02,1,27,12,17,14,uncertain_reappearance
+buscando money||twenty six & tayson kryss,3,2025-03-13,2025-03-15,1,12,10,22,21,uncertain_reappearance
+buscando money||twenty six & tayson kryss,4,2025-03-24,2025-03-26,1,10,23,36,31,uncertain_reappearance
+capri sun||b10 & kilvertz,2,2025-08-12,2025-08-14,1,13,1,50,50,uncertain_reappearance
+casanova||soolking & lola indigo & rvfv,2,2025-02-28,2025-03-02,1,81,12,10,10,uncertain_reappearance
+casanova||soolking & lola indigo & rvfv,3,2025-03-13,2025-03-15,1,12,10,13,13,uncertain_reappearance
+casanova||soolking & lola indigo & rvfv,4,2025-03-24,2025-03-26,1,10,33,20,19,uncertain_reappearance
+casanova||soolking & lola indigo & rvfv,5,2025-04-27,2025-04-29,1,33,31,48,36,confirmed_reentry
+caída del cielo <3||rels b,2,2025-04-28,2025-05-01,2,1,1,48,48,confirmed_reentry
+celine (with kidd keo)||ghost killer track & kidd keo,2,2025-11-23,2025-11-25,1,52,3,48,44,confirmed_reentry
+chula||jc reyes,2,2024-12-30,2025-01-16,16,3,5,50,49,confirmed_reentry
+chulo pt.2||bad gyal & tokischa & young miko,2,2024-07-08,2024-08-03,25,15,72,46,28,confirmed_reentry
+classy 101||feid,2,2024-12-16,2025-01-05,19,15,13,50,44,confirmed_reentry
+classy 101||feid & young miko,2,2024-10-13,2024-10-29,15,149,34,48,35,confirmed_reentry
+clavaito||chanel & abraham mateo,2,2024-10-13,2025-01-01,79,149,4,40,40,confirmed_reentry
+coco chanel||eladio carrion,2,2024-08-29,2024-09-03,4,104,15,47,40,confirmed_reentry
+coco chanel||eladio carrion,3,2024-09-17,2024-09-22,4,15,8,50,48,confirmed_reentry
+coco loco||maluma,2,2024-10-13,2024-11-18,35,105,7,50,45,confirmed_reentry
+coco loco||maluma,3,2024-11-24,2024-11-26,1,7,1,49,49,confirmed_reentry
+cohete||shakira,2,2025-03-24,2025-03-26,1,1,5,39,39,uncertain_reappearance
+colmillo||tainy,2,2024-10-22,2024-11-10,18,4,5,18,18,confirmed_reentry
+columbia||quevedo,2,2025-02-28,2025-03-02,1,236,12,21,17,uncertain_reappearance
+columbia||quevedo,3,2025-03-13,2025-03-15,1,12,10,21,21,uncertain_reappearance
+columbia||quevedo,4,2025-03-24,2025-03-26,1,10,33,23,23,uncertain_reappearance
+columbia||quevedo,5,2025-04-27,2025-04-29,1,33,73,46,22,uncertain_reappearance
+columbia||quevedo,6,2025-07-10,2025-07-12,1,73,32,26,25,uncertain_reappearance
+columbia||quevedo,7,2025-08-12,2025-08-14,1,32,64,25,25,uncertain_reappearance
+columbia||quevedo,8,2025-10-16,2025-11-01,15,64,2,50,46,confirmed_reentry
+como camarón||estopa,2,2024-11-29,2024-12-15,15,1,10,48,41,confirmed_reentry
+como camarón||estopa,3,2024-12-24,2024-12-26,1,10,22,49,32,confirmed_reentry
+como camarón||estopa,4,2025-01-16,2025-02-20,34,22,2,50,50,confirmed_reentry
+comuna 3||jc reyes & the rudeboyz,2,2025-07-10,2025-07-12,1,54,32,14,13,uncertain_reappearance
+comuna 3||jc reyes & the rudeboyz,3,2025-08-12,2025-08-14,1,32,10,39,39,uncertain_reappearance
+comuna 3||jc reyes & the rudeboyz,4,2025-08-23,2025-08-25,1,10,24,48,41,confirmed_reentry
+conexión||cano,2,2025-11-02,2025-11-08,5,7,7,50,47,confirmed_reentry
+contigo (with tiësto)||karol g & tiësto,2,2025-02-28,2025-03-02,1,12,12,19,19,uncertain_reappearance
+contigo (with tiësto)||karol g & tiësto,3,2025-03-13,2025-03-15,1,12,10,27,27,uncertain_reappearance
+corazón roto - remix||brray & jhayco & ryan castro,2,2024-08-29,2024-09-01,2,20,13,47,26,confirmed_reentry
+corazón roto pt. 3||brray & anuel aa & chencho corleone,2,2024-11-29,2024-12-06,6,78,4,50,48,confirmed_reentry
+corazón roto pt. 3||brray & anuel aa & chencho corleone,3,2024-12-09,2024-12-11,1,4,1,50,50,confirmed_reentry
+corazón roto pt. 3||brray & anuel aa & chencho corleone,4,2024-12-11,2024-12-13,1,1,7,50,46,confirmed_reentry
+corazón roto pt. 3||brray & anuel aa & chencho corleone,5,2024-12-19,2024-12-28,8,7,4,48,48,confirmed_reentry
+corazón roto pt. 3||brray & anuel aa & chencho corleone,6,2024-12-31,2025-01-26,25,4,10,49,38,confirmed_reentry
+corleone||saiko,2,2025-01-06,2025-01-10,3,14,6,49,44,confirmed_reentry
+cosas pendientes||maluma,2,2025-11-24,2025-11-27,2,1,1,37,37,confirmed_reentry
+cosas que no te dije||saiko,2,2025-02-28,2025-03-02,1,197,12,30,25,uncertain_reappearance
+cosas que no te dije||saiko,3,2025-03-13,2025-03-15,1,12,10,33,31,uncertain_reappearance
+cosas que no te dije||saiko,4,2025-03-24,2025-03-26,1,10,33,31,31,uncertain_reappearance
+cosmeticos||myke towers,2,2024-11-25,2024-11-29,3,1,1,48,48,confirmed_reentry
+crush||sky rompiendo & dei v,2,2025-07-10,2025-07-12,1,95,32,36,34,uncertain_reappearance
+crush||sky rompiendo & dei v,3,2025-08-12,2025-08-14,1,32,10,37,37,uncertain_reappearance
+cuando te vi | crossover #5||big one & maria becerra & trueno,2,2025-07-10,2025-07-12,1,6,32,23,12,uncertain_reappearance
+cuando te vi | crossover #5||big one & maria becerra & trueno,3,2025-08-12,2025-08-14,1,32,76,11,11,uncertain_reappearance
+cupido||engel montaz & kuv507 & latinnites music,2,2025-04-27,2025-04-29,1,10,3,44,33,confirmed_reentry
+cupido||engel montaz & kuv507 & latinnites music,3,2025-05-01,2025-05-31,29,3,1,41,41,confirmed_reentry
+cupido||engel montaz & kuv507 & latinnites music,4,2025-05-31,2025-06-05,4,1,1,44,44,confirmed_reentry
+cupido||tini,2,2024-08-29,2024-09-12,13,104,1,49,49,confirmed_reentry
+cúrame||rauw alejandro,2,2025-08-12,2025-08-14,1,12,3,45,45,uncertain_reappearance
+deportivo||blessd & anuel aa,2,2025-11-16,2025-11-21,4,1,3,50,35,confirmed_reentry
+desataaa||ovy on the drums & myke towers & saiko,2,2025-03-24,2025-03-26,1,8,103,9,9,uncertain_reappearance
+desataaa||ovy on the drums & myke towers & saiko,3,2025-07-06,2025-07-08,1,103,2,50,50,confirmed_reentry
+despechá||rosalía,2,2024-05-24,2024-05-29,4,3,3,42,42,confirmed_reentry
+despechá||rosalía,3,2024-05-31,2024-06-05,4,3,4,46,44,confirmed_reentry
+despechá||rosalía,4,2024-06-08,2024-06-10,1,4,19,49,39,confirmed_reentry
+despechá||rosalía,5,2024-06-28,2024-07-03,4,19,2,49,49,confirmed_reentry
+despechá||rosalía,6,2024-07-04,2024-07-10,5,2,12,48,47,confirmed_reentry
+despechá||rosalía,7,2024-07-21,2024-07-30,8,12,4,48,48,confirmed_reentry
+despechá||rosalía,8,2024-08-02,2024-08-07,4,4,2,50,50,confirmed_reentry
+despechá||rosalía,9,2024-08-08,2025-01-01,145,2,2,49,49,confirmed_reentry
+después de la 1||cris mj & floyymenor,2,2025-11-16,2025-11-18,1,59,1,47,47,confirmed_reentry
+después de la 1||cris mj & floyymenor,3,2025-11-18,2025-11-20,1,1,1,50,50,confirmed_reentry
+después de la 1||cris mj & floyymenor,4,2025-11-20,2025-11-22,1,1,2,49,43,confirmed_reentry
+diablita (feat. yovngchimi)||myke towers,2,2025-08-24,2025-08-28,3,1,8,44,40,confirmed_reentry
+diabólica||cris mj,2,2025-03-13,2025-03-15,1,1,10,42,14,uncertain_reappearance
+diabólica||cris mj,3,2025-03-24,2025-03-26,1,10,107,19,14,uncertain_reappearance
+diabólica||cris mj,4,2025-07-10,2025-07-12,1,107,32,35,35,uncertain_reappearance
+diabólica||cris mj,5,2025-08-12,2025-08-14,1,32,6,44,44,uncertain_reappearance
+die with a smile||lady gaga & bruno mars,2,2025-08-31,2025-09-24,23,1,5,50,43,confirmed_reentry
+die with a smile||lady gaga & bruno mars,3,2025-09-28,2025-10-01,2,5,5,48,44,confirmed_reentry
+die with a smile||lady gaga & bruno mars,4,2025-10-05,2025-10-08,2,5,5,49,47,confirmed_reentry
+die with a smile||lady gaga & bruno mars,5,2025-10-12,2025-10-19,6,5,1,49,49,confirmed_reentry
+die with a smile||lady gaga & bruno mars,6,2025-10-19,2025-10-22,2,1,12,46,31,confirmed_reentry
+die with a smile||lady gaga & bruno mars,7,2025-11-02,2025-11-04,1,12,13,44,29,confirmed_reentry
+die with a smile||lady gaga & bruno mars,8,2025-11-16,2025-11-18,1,13,6,50,37,confirmed_reentry
+diluvio||rauw alejandro,2,2025-02-28,2025-03-02,1,131,12,29,29,uncertain_reappearance
+diluvio||rauw alejandro,3,2025-03-13,2025-03-15,1,12,10,25,25,uncertain_reappearance
+diluvio||rauw alejandro,4,2025-03-24,2025-03-26,1,10,33,27,27,uncertain_reappearance
+diluvio||rauw alejandro,5,2025-04-27,2025-10-14,169,33,1,49,49,confirmed_reentry
+doblexxó||j balvin,2,2025-08-11,2025-08-14,2,2,10,47,38,uncertain_reappearance
+donde se aprende a querer?||mora,2,2024-12-24,2024-12-28,3,117,4,39,39,confirmed_reentry
+donde se aprende a querer?||mora,3,2024-12-31,2025-01-03,2,4,18,50,35,confirmed_reentry
+donde se aprende a querer?||mora,4,2025-01-20,2025-01-23,2,18,1,46,46,confirmed_reentry
+donde se aprende a querer?||mora,5,2025-01-23,2025-01-25,1,1,3,50,45,confirmed_reentry
+donde se aprende a querer?||mora,6,2025-01-27,2025-01-30,2,3,1,50,50,confirmed_reentry
+donde se aprende a querer?||mora,7,2025-01-30,2025-02-10,10,1,8,48,48,confirmed_reentry
+déjame entrar||rauw alejandro,2,2025-07-25,2025-07-27,1,1,1,50,50,confirmed_reentry
+déjame entrar||rauw alejandro,3,2025-07-27,2025-11-17,112,1,7,17,17,confirmed_reentry
+el cielo||sky rompiendo & feid & myke towers,2,2024-12-24,2024-12-28,3,204,24,40,34,confirmed_reentry
+el cielo||sky rompiendo & feid & myke towers,3,2025-01-20,2025-01-22,1,24,38,46,40,uncertain_reappearance
+el cielo||sky rompiendo & feid & myke towers,4,2025-02-28,2025-03-02,1,38,2,46,46,uncertain_reappearance
+el cielo||sky rompiendo & feid & myke towers,5,2025-03-03,2025-03-06,2,2,1,50,50,confirmed_reentry
+el cielo||sky rompiendo & feid & myke towers,6,2025-03-06,2025-03-09,2,1,1,50,50,confirmed_reentry
+el condenao||lola indigo,2,2024-12-18,2024-12-20,1,2,5,42,35,confirmed_reentry
+el condenao||lola indigo,3,2024-12-24,2024-12-28,3,5,4,47,46,confirmed_reentry
+el condenao||lola indigo,4,2024-12-31,2025-01-04,3,4,1,49,49,confirmed_reentry
+el conjuntito||el bobe & omar montes,2,2025-03-24,2025-03-26,1,1,107,13,1,uncertain_reappearance
+el conjuntito||el bobe & omar montes,3,2025-07-10,2025-07-12,1,107,32,20,20,uncertain_reappearance
+el conjuntito||el bobe & omar montes,4,2025-08-12,2025-08-14,1,32,39,26,26,uncertain_reappearance
+el conjuntito||el bobe & omar montes,5,2025-09-21,2025-09-23,1,39,1,50,50,confirmed_reentry
+el fin del mundo||la la love you,2,2025-06-20,2025-06-24,3,18,8,47,41,confirmed_reentry
+el fin del mundo||la la love you,3,2025-07-01,2025-07-22,20,8,2,48,48,confirmed_reentry
+el fin del mundo||la la love you,4,2025-07-23,2025-08-17,24,2,3,50,47,confirmed_reentry
+el fin del mundo||la la love you,5,2025-08-19,2025-08-24,4,3,11,50,37,confirmed_reentry
+el fin del mundo||la la love you,6,2025-09-03,2025-09-05,1,11,9,47,42,confirmed_reentry
+el fin del mundo||la la love you,7,2025-09-13,2025-09-15,1,9,11,50,42,confirmed_reentry
+el fin del mundo||la la love you,8,2025-09-25,2025-10-05,9,11,4,50,46,confirmed_reentry
+el fin del mundo||la la love you,9,2025-10-08,2025-10-15,6,4,1,50,50,confirmed_reentry
+el fin del mundo||la la love you,10,2025-10-15,2025-10-17,1,1,16,49,43,confirmed_reentry
+el fin del mundo||la la love you,11,2025-11-01,2025-11-05,3,16,1,50,50,confirmed_reentry
+el fin del mundo||la la love you,12,2025-11-05,2025-11-07,1,1,10,49,40,confirmed_reentry
+el fin del mundo||la la love you,13,2025-11-16,2025-11-19,2,10,1,50,50,confirmed_reentry
+el fin del mundo||la la love you,14,2025-11-19,2025-11-21,1,1,3,46,46,confirmed_reentry
+el malo||eladio carrion,2,2025-02-10,2025-02-12,1,21,6,46,33,confirmed_reentry
+el mambo||kiko rivera,2,2025-02-21,2025-02-26,4,141,3,44,44,uncertain_reappearance
+el merengue||marshmello,2,2024-12-24,2024-12-28,3,51,24,45,22,confirmed_reentry
+el merengue||marshmello,3,2025-01-20,2025-01-22,1,24,3,50,49,confirmed_reentry
+el merengue||marshmello,4,2025-01-24,2025-01-27,2,3,3,50,48,confirmed_reentry
+el merengue||marshmello,5,2025-01-29,2025-03-03,32,3,1,49,49,confirmed_reentry
+el merengue||marshmello,6,2025-03-03,2025-03-08,4,1,3,49,45,confirmed_reentry
+el merengue||marshmello,7,2025-03-10,2025-03-13,2,3,1,48,48,uncertain_reappearance
+el merengue||marshmello,8,2025-03-13,2025-03-16,2,1,1,50,50,uncertain_reappearance
+el merengue||marshmello,9,2025-03-16,2025-03-18,1,1,2,47,47,confirmed_reentry
+el merengue||marshmello,10,2025-03-19,2025-03-21,1,2,1,48,48,confirmed_reentry
+el merengue||marshmello,11,2025-03-21,2025-03-23,1,1,2,50,49,uncertain_reappearance
+el merengue||marshmello,12,2025-03-24,2025-03-26,1,2,31,42,36,uncertain_reappearance
+el merengue||marshmello,13,2025-04-25,2025-05-06,10,31,66,47,24,uncertain_reappearance
+el merengue||marshmello,14,2025-07-10,2025-07-12,1,66,32,28,25,uncertain_reappearance
+el merengue||marshmello,15,2025-08-12,2025-08-14,1,32,95,30,21,uncertain_reappearance
+el merengue||marshmello,16,2025-11-16,2025-11-18,1,95,1,46,46,confirmed_reentry
+el pantalon - rumbas||omar montes,2,2025-07-10,2025-07-12,1,39,32,21,19,uncertain_reappearance
+el pantalon - rumbas||omar montes,3,2025-08-12,2025-08-14,1,32,30,28,26,uncertain_reappearance
+el patio||pepe y vizio & delaossa & kiddo,2,2025-02-28,2025-03-02,1,7,12,13,8,uncertain_reappearance
+el patio||pepe y vizio & delaossa & kiddo,3,2025-03-13,2025-03-15,1,12,10,9,9,uncertain_reappearance
+el patio||pepe y vizio & delaossa & kiddo,4,2025-03-24,2025-03-26,1,10,107,8,8,uncertain_reappearance
+el patio||pepe y vizio & delaossa & kiddo,5,2025-07-10,2025-07-12,1,107,9,49,47,uncertain_reappearance
+el patio||pepe y vizio & delaossa & kiddo,6,2025-07-20,2025-07-22,1,9,1,50,50,confirmed_reentry
+el patio||pepe y vizio & delaossa & kiddo,7,2025-07-22,2025-08-12,20,1,1,49,49,uncertain_reappearance
+el patio||pepe y vizio & delaossa & kiddo,8,2025-08-12,2025-08-18,5,1,2,50,50,uncertain_reappearance
+el patio||pepe y vizio & delaossa & kiddo,9,2025-08-19,2025-08-26,6,2,2,49,49,confirmed_reentry
+el tonto||lola indigo,2,2024-10-13,2024-10-29,15,149,3,49,48,confirmed_reentry
+el tonto||lola indigo,3,2024-10-31,2024-11-02,1,3,16,48,44,confirmed_reentry
+el tonto||lola indigo,4,2024-11-17,2024-11-30,12,16,23,47,38,confirmed_reentry
+el tonto||lola indigo,5,2024-12-22,2024-12-28,5,23,14,49,46,confirmed_reentry
+empelotica||lenny tavárez & feid,2,2025-02-25,2025-02-28,2,1,1,37,37,uncertain_reappearance
+empelotica||lenny tavárez & feid,3,2025-02-28,2025-03-02,1,1,12,22,16,uncertain_reappearance
+empelotica||lenny tavárez & feid,4,2025-03-13,2025-03-15,1,12,10,23,23,uncertain_reappearance
+empelotica||lenny tavárez & feid,5,2025-03-24,2025-03-26,1,10,4,49,46,uncertain_reappearance
+empelotica||lenny tavárez & feid,6,2025-03-29,2025-03-31,1,4,7,47,42,confirmed_reentry
+en to lao||haze & jhayco,2,2024-06-19,2024-06-21,1,5,4,49,48,confirmed_reentry
+en to lao||haze & jhayco,3,2024-06-24,2024-06-30,5,4,2,50,45,confirmed_reentry
+enamórate||nicki nicole & bad gyal,2,2024-11-16,2024-11-18,1,1,14,31,31,confirmed_reentry
+eroticaaaaaaa||gonzy,2,2025-10-13,2025-10-16,2,1,6,49,46,confirmed_reentry
+eroticaaaaaaa||gonzy,3,2025-10-21,2025-10-24,2,6,8,50,38,confirmed_reentry
+eskeleto||saiko,2,2025-06-08,2025-08-11,63,42,2,47,42,uncertain_reappearance
+eskeleto||saiko,3,2025-08-12,2025-08-14,1,2,10,35,24,uncertain_reappearance
+eskeleto||saiko,4,2025-08-23,2025-08-25,1,10,33,46,37,confirmed_reentry
+eskeleto||saiko,5,2025-09-26,2025-09-28,1,33,26,50,38,confirmed_reentry
+espectacular||sky rompiendo & rauw alejandro,2,2025-04-25,2025-04-27,1,1,1,50,50,confirmed_reentry
+espresso||sabrina carpenter,2,2025-06-15,2025-06-17,1,7,17,50,39,confirmed_reentry
+eva longoria||ozuna,2,2024-10-15,2024-10-22,6,65,12,47,44,confirmed_reentry
+eva longoria||ozuna,3,2024-11-02,2024-11-12,9,12,13,48,46,confirmed_reentry
+falsos recuerdos||abraham mateo & omar montes,2,2025-02-01,2025-02-03,1,1,23,48,32,confirmed_reentry
+fardos||jc reyes & de la ghetto,2,2025-02-28,2025-03-02,1,11,12,1,1,uncertain_reappearance
+fardos||jc reyes & de la ghetto,3,2025-03-13,2025-03-15,1,12,10,2,2,uncertain_reappearance
+fardos||jc reyes & de la ghetto,4,2025-03-24,2025-03-26,1,10,107,2,2,uncertain_reappearance
+fardos||jc reyes & de la ghetto,5,2025-07-10,2025-07-12,1,107,19,24,24,uncertain_reappearance
+ferxxo 151||feid,2,2024-10-13,2024-11-01,18,14,6,50,46,confirmed_reentry
+ferxxo 30||feid,2,2024-10-07,2024-10-13,5,1,1,50,50,confirmed_reentry
+flow violento - remix||yosoyplex & ruven,2,2024-05-30,2024-06-05,5,1,5,49,46,confirmed_reentry
+flow violento - remix||yosoyplex & ruven,3,2024-06-09,2024-06-19,9,5,2,49,46,confirmed_reentry
+flowers||miley cyrus,2,2024-06-03,2024-06-06,2,17,1,50,50,confirmed_reentry
+fortnight (feat. post malone)||taylor swift,2,2025-04-28,2025-04-30,1,8,1,46,46,confirmed_reentry
+friki||gonzy,2,2025-07-10,2025-07-12,1,62,32,9,8,uncertain_reappearance
+friki||gonzy,3,2025-08-12,2025-08-14,1,32,103,17,10,uncertain_reappearance
+friki||gonzy,4,2025-11-24,2025-11-26,1,103,1,49,49,confirmed_reentry
+g-wa||zheus,2,2025-11-23,2025-11-25,1,3,1,42,42,confirmed_reentry
+g-wa||zheus,3,2025-11-25,2025-11-27,1,1,1,39,39,confirmed_reentry
+gata only||floyymenor,2,2025-08-12,2025-08-14,1,3,49,24,24,uncertain_reappearance
+gata only||floyymenor,3,2025-10-01,2025-10-07,5,49,1,49,49,confirmed_reentry
+gata only||floyymenor,4,2025-10-07,2025-10-09,1,1,1,50,50,confirmed_reentry
+gata only||floyymenor,5,2025-10-09,2025-10-14,4,1,1,50,50,confirmed_reentry
+gata only||floyymenor & cris mj,2,2025-02-28,2025-03-02,1,5,12,8,3,uncertain_reappearance
+gata only||floyymenor & cris mj,3,2025-03-13,2025-03-15,1,12,10,4,3,uncertain_reappearance
+gata only||floyymenor & cris mj,4,2025-03-24,2025-03-26,1,10,44,3,2,uncertain_reappearance
+gata only||floyymenor & cris mj,5,2025-05-08,2025-05-11,2,44,61,6,3,uncertain_reappearance
+gata only||floyymenor & cris mj,6,2025-07-10,2025-07-12,1,61,29,10,9,uncertain_reappearance
+gatita gangster||karol g,2,2024-10-13,2024-10-24,10,31,32,50,40,confirmed_reentry
+gitana (feat. bryartz)||pablo chill-e,2,2025-06-15,2025-06-17,1,44,1,47,47,confirmed_reentry
+goteras||omar montes & jc reyes,2,2025-07-10,2025-07-12,1,11,32,2,2,uncertain_reappearance
+goteras||omar montes & jc reyes,3,2025-08-12,2025-08-14,1,32,102,3,3,uncertain_reappearance
+gran día||mau y ricky & guaynaa,2,2025-05-18,2025-05-21,2,3,5,39,29,confirmed_reentry
+gran día||mau y ricky & guaynaa,3,2025-05-25,2025-05-28,2,5,5,50,17,confirmed_reentry
+guay||ozuna & bad gyal,2,2025-07-10,2025-07-12,1,81,9,41,39,uncertain_reappearance
+hay lupita||lomiiel,2,2025-08-12,2025-08-14,1,32,67,5,5,uncertain_reappearance
+hay lupita||lomiiel,3,2025-10-19,2025-10-21,1,67,2,37,37,confirmed_reentry
+hay lupita||lomiiel,4,2025-10-22,2025-10-28,5,2,2,46,46,confirmed_reentry
+haz lo que quieras conmigo||walls,2,2025-09-22,2025-09-26,3,1,1,50,50,confirmed_reentry
+haz lo que quieras conmigo||walls,3,2025-09-26,2025-10-02,5,1,18,49,38,confirmed_reentry
+hermosa casualidad||sen senra & aitana,2,2025-06-02,2025-06-05,2,1,5,48,39,confirmed_reentry
+hey lil mama||eladio carrion,2,2025-02-28,2025-03-02,1,39,12,26,23,uncertain_reappearance
+hey lil mama||eladio carrion,3,2025-03-13,2025-03-15,1,12,10,31,30,uncertain_reappearance
+hey lil mama||eladio carrion,4,2025-03-24,2025-03-26,1,10,5,41,40,uncertain_reappearance
+hey lil mama||eladio carrion,5,2025-03-30,2025-04-01,1,5,6,49,47,confirmed_reentry
+hey lil mama||eladio carrion,6,2025-04-06,2025-04-09,2,6,5,49,47,confirmed_reentry
+hey mor||ozuna,2,2024-08-15,2024-08-22,6,90,4,50,50,confirmed_reentry
+hey mor||ozuna,3,2024-08-25,2024-09-10,15,4,3,49,49,confirmed_reentry
+holanda||jhayco,2,2025-01-20,2025-01-22,1,170,38,38,31,uncertain_reappearance
+holanda||jhayco,3,2025-02-28,2025-03-02,1,38,8,47,47,uncertain_reappearance
+holanda||jhayco,4,2025-03-09,2025-03-11,1,8,2,45,45,confirmed_reentry
+i like the way you kiss me||artemas,2,2025-04-04,2025-04-09,4,1,19,46,19,confirmed_reentry
+i like the way you kiss me||artemas,3,2025-04-27,2025-05-02,4,19,1,50,50,confirmed_reentry
+imperio||duki,2,2025-11-17,2025-11-20,2,15,4,46,46,confirmed_reentry
+"japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)||oscar el ruso & samuel g & omar montes",2,2025-01-20,2025-01-22,1,3,38,45,26,uncertain_reappearance
+"japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)||oscar el ruso & samuel g & omar montes",3,2025-02-28,2025-03-02,1,38,12,37,37,uncertain_reappearance
+"japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)||oscar el ruso & samuel g & omar montes",4,2025-03-13,2025-03-15,1,12,6,46,42,uncertain_reappearance
+"japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)||oscar el ruso & samuel g & omar montes",5,2025-03-20,2025-04-01,11,6,1,50,50,confirmed_reentry
+"japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)||oscar el ruso & samuel g & omar montes",6,2025-04-01,2025-05-05,33,1,3,49,46,confirmed_reentry
+"japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)||oscar el ruso & samuel g & omar montes",7,2025-05-07,2025-05-26,18,3,3,47,47,confirmed_reentry
+"japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)||oscar el ruso & samuel g & omar montes",8,2025-05-28,2025-06-03,5,3,2,45,45,confirmed_reentry
+"japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)||oscar el ruso & samuel g & omar montes",9,2025-06-04,2025-06-14,9,2,2,50,50,confirmed_reentry
+"japoni (feat. camin, moncho chavea, jthyago & samueliyo baby)||oscar el ruso & samuel g & omar montes",10,2025-06-15,2025-06-17,1,2,1,49,49,confirmed_reentry
+ktm||jhayco & bryant myers & luar la l,2,2025-03-24,2025-03-26,1,1,3,50,49,uncertain_reappearance
+la baby||brytiago,2,2024-11-03,2024-11-05,1,1,4,49,22,confirmed_reentry
+la baby||brytiago,3,2024-11-08,2024-11-15,6,4,1,26,26,confirmed_reentry
+la baby||brytiago,4,2024-11-15,2024-11-17,1,1,5,29,21,confirmed_reentry
+la baby||brytiago,5,2024-11-21,2024-11-27,5,5,2,50,41,confirmed_reentry
+la baby||brytiago,6,2024-11-28,2024-11-30,1,2,3,3,3,confirmed_reentry
+la bachata||manuel turizo,2,2024-10-13,2024-10-22,8,149,130,45,11,uncertain_reappearance
+la bachata||manuel turizo,3,2025-02-28,2025-03-02,1,130,12,36,23,uncertain_reappearance
+la bachata||manuel turizo,4,2025-03-13,2025-03-15,1,12,10,24,19,uncertain_reappearance
+la bachata||manuel turizo,5,2025-03-24,2025-03-26,1,10,107,17,14,uncertain_reappearance
+la bachata||manuel turizo,6,2025-07-10,2025-07-12,1,107,32,17,12,uncertain_reappearance
+la bachata||manuel turizo,7,2025-08-12,2025-08-14,1,32,95,16,11,uncertain_reappearance
+la bachata||manuel turizo,8,2025-11-16,2025-11-18,1,95,2,48,46,confirmed_reentry
+la capi||myke towers,2,2025-02-28,2025-03-02,1,77,12,24,13,uncertain_reappearance
+la capi||myke towers,3,2025-03-13,2025-03-15,1,12,10,19,19,uncertain_reappearance
+la capi||myke towers,4,2025-03-24,2025-03-26,1,10,33,28,23,uncertain_reappearance
+la capi||myke towers,5,2025-04-27,2025-05-06,8,33,1,50,50,confirmed_reentry
+la capi||myke towers,6,2025-05-06,2025-05-08,1,1,1,50,50,confirmed_reentry
+la capi||myke towers,7,2025-05-08,2025-05-10,1,1,5,48,46,confirmed_reentry
+la capi||myke towers,8,2025-05-14,2025-05-20,5,5,1,49,49,confirmed_reentry
+la capi||myke towers,9,2025-05-20,2025-06-24,34,1,17,48,31,uncertain_reappearance
+la capi||myke towers,10,2025-07-10,2025-07-12,1,17,32,34,29,uncertain_reappearance
+la capi||myke towers,11,2025-08-12,2025-08-14,1,32,43,33,27,uncertain_reappearance
+la falda||myke towers,2,2025-02-28,2025-03-02,1,96,12,4,4,uncertain_reappearance
+la falda||myke towers,3,2025-03-13,2025-03-15,1,12,10,7,6,uncertain_reappearance
+la falda||myke towers,4,2025-03-24,2025-03-26,1,10,107,5,4,uncertain_reappearance
+la falda||myke towers,5,2025-07-10,2025-07-12,1,107,32,12,9,uncertain_reappearance
+la falda||myke towers,6,2025-08-12,2025-08-14,1,32,95,10,9,uncertain_reappearance
+la falda||myke towers,7,2025-11-16,2025-11-18,1,95,6,35,35,confirmed_reentry
+la fiesta||pedro capó,2,2024-05-25,2024-05-27,1,8,1,50,50,confirmed_reentry
+la fiesta||pedro capó,3,2024-05-27,2024-06-17,20,1,5,50,45,confirmed_reentry
+la fiesta||pedro capó,4,2024-06-21,2024-06-25,3,5,3,50,50,confirmed_reentry
+la inocente||mora,2,2024-06-03,2024-06-20,16,5,5,49,45,confirmed_reentry
+la inocente||mora,3,2024-06-24,2024-07-13,18,5,3,50,48,confirmed_reentry
+la inocente||mora,4,2024-07-15,2024-07-19,3,3,4,49,47,confirmed_reentry
+la inocente||mora,5,2024-07-22,2024-07-26,3,4,11,48,48,confirmed_reentry
+la inocente||mora,6,2024-08-05,2024-08-09,3,11,3,50,50,confirmed_reentry
+la marina sta morena||figa flawas,2,2025-08-12,2025-08-14,1,6,63,34,19,uncertain_reappearance
+la nena||lyanno & rauw alejandro,2,2025-05-13,2025-05-22,8,23,4,49,47,confirmed_reentry
+la ranger (feat. myke towers)||the academy: segunda misión & justin quiles & lenny tavárez,2,2025-07-10,2025-07-12,1,102,5,42,42,uncertain_reappearance
+la raíz d€l mal||cruz cafuné,2,2025-07-21,2025-07-24,2,1,3,50,48,confirmed_reentry
+la reina||lola indigo,2,2025-07-10,2025-07-12,1,25,32,6,4,uncertain_reappearance
+la reina||lola indigo,3,2025-08-12,2025-08-14,1,32,105,4,4,uncertain_reappearance
+la rizos [dime si le comento a la pura]||las 2k & chardo chardemio & melody records international,2,2025-09-15,2025-09-21,5,22,47,45,22,confirmed_reentry
+la última||quevedo,2,2025-02-28,2025-03-02,1,26,12,16,16,uncertain_reappearance
+la última||quevedo,3,2025-03-13,2025-03-15,1,12,9,35,35,uncertain_reappearance
+la_original.mp3||emilia,2,2024-12-24,2024-12-28,3,51,63,42,11,uncertain_reappearance
+la_original.mp3||emilia,3,2025-02-28,2025-03-02,1,63,12,14,10,uncertain_reappearance
+la_original.mp3||emilia,4,2025-03-13,2025-03-15,1,12,10,17,17,uncertain_reappearance
+la_original.mp3||emilia,5,2025-03-24,2025-03-26,1,10,33,18,18,uncertain_reappearance
+la_original.mp3||emilia,6,2025-04-27,2025-05-03,5,33,32,49,27,confirmed_reentry
+lady madrizzz||céro,2,2024-11-04,2024-11-07,2,2,114,47,8,uncertain_reappearance
+lady madrizzz||céro,3,2025-02-28,2025-03-02,1,114,1,49,49,uncertain_reappearance
+lala||myke towers,2,2025-02-28,2025-03-02,1,245,12,41,41,uncertain_reappearance
+lala||myke towers,3,2025-03-13,2025-08-03,142,12,10,45,36,uncertain_reappearance
+lala||myke towers,4,2025-08-12,2025-08-14,1,10,42,40,33,uncertain_reappearance
+lo que tiene||morad & beny jr & rvfv,2,2025-03-13,2025-03-15,1,4,10,5,5,uncertain_reappearance
+lo que tiene||morad & beny jr & rvfv,3,2025-03-24,2025-03-26,1,10,107,6,5,uncertain_reappearance
+lo que tiene||morad & beny jr & rvfv,4,2025-07-10,2025-07-12,1,107,32,31,31,uncertain_reappearance
+lo que tiene||morad & beny jr & rvfv,5,2025-08-12,2025-08-14,1,32,10,36,36,uncertain_reappearance
+lo que tiene||morad & beny jr & rvfv,6,2025-08-23,2025-08-25,1,10,91,40,24,confirmed_reentry
+lollipop||darell,2,2024-12-24,2024-12-28,3,84,21,46,40,confirmed_reentry
+los del espacio||lit killah,2,2025-01-20,2025-01-22,1,231,26,47,41,confirmed_reentry
+luces de tecno||feid,2,2024-12-24,2024-12-28,3,86,38,41,33,confirmed_reentry
+luna llena||beny jr,2,2025-08-12,2025-08-14,1,13,106,15,4,uncertain_reappearance
+luna||feid,2,2025-02-28,2025-03-02,1,89,12,5,3,uncertain_reappearance
+luna||feid,3,2025-03-13,2025-03-15,1,12,10,6,4,uncertain_reappearance
+luna||feid,4,2025-03-24,2025-03-26,1,10,107,4,4,uncertain_reappearance
+luna||feid,5,2025-07-10,2025-07-12,1,107,32,15,10,uncertain_reappearance
+luna||feid,6,2025-08-12,2025-08-14,1,32,106,13,10,uncertain_reappearance
+m.a.i||milo j,2,2025-02-28,2025-03-02,1,43,12,6,6,uncertain_reappearance
+m.a.i||milo j,3,2025-03-13,2025-03-15,1,12,10,12,12,uncertain_reappearance
+m.a.i||milo j,4,2025-03-24,2025-03-26,1,10,33,22,19,uncertain_reappearance
+m.a.i||milo j,5,2025-04-27,2025-04-30,2,33,1,50,50,confirmed_reentry
+madrid city||ana mena,2,2024-10-08,2024-10-24,15,9,128,48,13,uncertain_reappearance
+madrid city||ana mena,3,2025-02-28,2025-03-02,1,128,12,35,32,uncertain_reappearance
+madrid city||ana mena,4,2025-03-13,2025-03-15,1,12,10,36,31,uncertain_reappearance
+madrid city||ana mena,5,2025-03-24,2025-03-26,1,10,21,43,29,uncertain_reappearance
+mal de amores||natos y waor & israel b,2,2025-02-11,2025-02-15,3,1,3,29,29,confirmed_reentry
+mami chula||jhayco & quevedo,2,2024-08-29,2024-09-05,6,104,14,50,44,confirmed_reentry
+mamichula - con nicki nicole||trueno,2,2025-02-28,2025-03-02,1,11,12,9,7,uncertain_reappearance
+mamichula - con nicki nicole||trueno,3,2025-03-13,2025-03-15,1,12,10,28,27,uncertain_reappearance
+mamichula - con nicki nicole||trueno,4,2025-03-24,2025-03-26,1,10,9,37,37,uncertain_reappearance
+mamichula - con nicki nicole||trueno,5,2025-04-03,2025-04-05,1,9,1,50,50,confirmed_reentry
+manos rotas||dellafuente & morad,2,2025-02-28,2025-03-02,1,103,12,2,2,uncertain_reappearance
+manos rotas||dellafuente & morad,3,2025-03-13,2025-03-15,1,12,10,8,8,uncertain_reappearance
+manos rotas||dellafuente & morad,4,2025-03-24,2025-03-26,1,10,96,10,10,uncertain_reappearance
+manos rotas||dellafuente & morad,5,2025-06-29,2025-07-02,2,96,9,45,43,uncertain_reappearance
+manos rotas||dellafuente & morad,6,2025-07-10,2025-07-12,1,9,2,48,48,uncertain_reappearance
+manos rotas||dellafuente & morad,7,2025-07-13,2025-07-18,4,2,3,47,47,confirmed_reentry
+manos rotas||dellafuente & morad,8,2025-07-20,2025-07-31,10,3,13,45,40,uncertain_reappearance
+manos rotas||dellafuente & morad,9,2025-08-12,2025-08-14,1,13,10,42,42,uncertain_reappearance
+manos rotas||dellafuente & morad,10,2025-08-23,2025-08-25,1,10,21,50,44,confirmed_reentry
+manos rotas||dellafuente & morad,11,2025-09-14,2025-09-17,2,21,5,50,43,confirmed_reentry
+manos rotas||dellafuente & morad,12,2025-09-21,2025-09-25,3,5,4,50,47,confirmed_reentry
+manos rotas||dellafuente & morad,13,2025-09-28,2025-09-30,1,4,2,50,49,confirmed_reentry
+manos rotas||dellafuente & morad,14,2025-10-01,2025-10-15,13,2,5,47,42,confirmed_reentry
+manos rotas||dellafuente & morad,15,2025-10-19,2025-10-21,1,5,27,47,34,confirmed_reentry
+manos rotas||dellafuente & morad,16,2025-11-16,2025-11-18,1,27,6,49,35,confirmed_reentry
+maquillaje - remix||renn & myke towers & nio garcia,2,2025-07-10,2025-07-12,1,1,3,29,25,uncertain_reappearance
+maquillaje||renn & yexel,2,2025-03-24,2025-03-26,1,4,26,38,18,uncertain_reappearance
+maquillaje||renn & yexel,3,2025-04-20,2025-04-25,4,26,3,36,36,confirmed_reentry
+maquillaje||renn & yexel,4,2025-04-27,2025-05-02,4,3,32,49,29,confirmed_reentry
+martini||dei v,2,2025-07-10,2025-07-12,1,70,6,25,25,uncertain_reappearance
+martini||dei v,3,2025-07-17,2025-08-03,16,6,9,49,46,confirmed_reentry
+martini||dei v,4,2025-08-11,2025-09-05,24,9,3,48,48,confirmed_reentry
+martini||dei v,5,2025-09-07,2025-09-14,6,3,1,50,50,confirmed_reentry
+martini||dei v,6,2025-09-14,2025-09-16,1,1,20,47,38,confirmed_reentry
+martini||dei v,7,2025-10-05,2025-10-11,5,20,12,34,32,confirmed_reentry
+martini||dei v,8,2025-10-22,2025-10-24,1,12,24,48,31,confirmed_reentry
+martini||dei v,9,2025-11-16,2025-11-19,2,24,5,47,40,confirmed_reentry
+media luna||mora,2,2024-09-08,2024-09-18,9,10,4,50,50,confirmed_reentry
+mi ex tenía razón||karol g,2,2024-08-25,2025-07-23,331,13,9,50,35,confirmed_reentry
+mi luz (ft. rels b)||rvfv,2,2024-12-01,2024-12-03,1,40,14,48,41,confirmed_reentry
+mi luz (ft. rels b)||rvfv,3,2024-12-16,2024-12-21,4,14,3,50,50,confirmed_reentry
+mi luz (ft. rels b)||rvfv,4,2024-12-23,2025-01-05,12,3,16,49,34,confirmed_reentry
+mi luz (ft. rels b)||rvfv,5,2025-01-20,2025-01-26,5,16,5,50,47,confirmed_reentry
+mi luz (ft. rels b)||rvfv,6,2025-01-30,2025-05-26,115,5,2,50,50,confirmed_reentry
+mi luz (ft. rels b)||rvfv,7,2025-05-27,2025-06-01,4,2,2,50,49,confirmed_reentry
+mi luz (ft. rels b)||rvfv,8,2025-06-02,2025-06-04,1,2,37,48,39,uncertain_reappearance
+mi luz (ft. rels b)||rvfv,9,2025-07-10,2025-08-01,21,37,3,49,48,uncertain_reappearance
+mi luz (ft. rels b)||rvfv,10,2025-08-03,2025-08-15,11,3,2,49,49,confirmed_reentry
+mi luz (ft. rels b)||rvfv,11,2025-08-16,2025-08-26,9,2,12,50,40,confirmed_reentry
+mi luz (ft. rels b)||rvfv,12,2025-09-06,2025-09-08,1,12,3,49,49,confirmed_reentry
+mi luz (ft. rels b)||rvfv,13,2025-09-10,2025-09-13,2,3,16,49,38,confirmed_reentry
+mi luz (ft. rels b)||rvfv,14,2025-09-28,2025-09-30,1,16,15,48,32,confirmed_reentry
+mi luz (ft. rels b)||rvfv,15,2025-10-14,2025-10-17,2,15,2,42,42,confirmed_reentry
+"milo j: bzrp music sessions, vol. 57||bizarrap & milo j",2,2024-11-24,2024-11-26,1,49,3,50,48,confirmed_reentry
+"milo j: bzrp music sessions, vol. 57||bizarrap & milo j",3,2024-11-28,2025-02-04,67,3,7,42,35,confirmed_reentry
+mis tías||juanjo bona,2,2025-07-21,2025-07-23,1,1,1,47,47,confirmed_reentry
+modelito||mora,2,2025-02-28,2025-03-02,1,173,12,25,19,uncertain_reappearance
+modelito||mora,3,2025-03-13,2025-03-15,1,12,10,32,26,uncertain_reappearance
+modelito||mora,4,2025-03-24,2025-03-26,1,10,33,26,26,uncertain_reappearance
+modelito||mora,5,2025-04-27,2025-04-29,1,33,50,49,34,confirmed_reentry
+monaco||bad bunny,2,2024-12-16,2024-12-28,11,64,4,44,44,confirmed_reentry
+monaco||bad bunny,3,2024-12-31,2025-01-03,2,4,10,49,46,confirmed_reentry
+my love||de la ghetto & quevedo,2,2024-06-05,2024-06-07,1,2,25,47,36,confirmed_reentry
+narcotics (with bryant myers)||dei v & bryant myers,2,2025-02-28,2025-03-02,1,148,12,28,21,uncertain_reappearance
+narcotics (with bryant myers)||dei v & bryant myers,3,2025-03-13,2025-03-15,1,12,10,20,17,uncertain_reappearance
+narcotics (with bryant myers)||dei v & bryant myers,4,2025-03-24,2025-03-26,1,10,14,24,23,uncertain_reappearance
+narcotics (with bryant myers)||dei v & bryant myers,5,2025-04-08,2025-06-04,56,14,1,50,50,confirmed_reentry
+narcotics (with bryant myers)||dei v & bryant myers,6,2025-06-04,2025-06-10,5,1,2,50,50,confirmed_reentry
+no estuviste en lo malo - remix||morad & beny jr & dellafuente,2,2024-11-24,2024-11-26,1,49,6,47,40,confirmed_reentry
+no estuviste en lo malo - remix||morad & beny jr & dellafuente,3,2024-12-01,2024-12-03,1,6,49,47,30,confirmed_reentry
+no estuviste en lo malo - remix||morad & beny jr & dellafuente,4,2025-01-20,2025-01-22,1,49,6,48,40,confirmed_reentry
+no estuviste en lo malo - remix||morad & beny jr & dellafuente,5,2025-01-27,2025-01-30,2,6,2,49,49,confirmed_reentry
+no estuviste en lo malo||morad,2,2024-05-20,2024-05-25,4,3,3,48,48,confirmed_reentry
+no estuviste en lo malo||morad,3,2024-05-27,2024-05-30,2,3,4,50,46,confirmed_reentry
+no estuviste en lo malo||morad,4,2024-06-02,2024-06-23,20,4,1,50,50,confirmed_reentry
+no has cambiado||baby rasta & noriel & hades66,2,2025-10-13,2025-10-15,1,1,9,11,11,confirmed_reentry
+no has cambiado||baby rasta & noriel & hades66,3,2025-10-23,2025-10-29,5,9,3,20,19,confirmed_reentry
+no has cambiado||baby rasta & noriel & hades66,4,2025-10-31,2025-11-02,1,3,4,32,15,confirmed_reentry
+no has cambiado||baby rasta & noriel & hades66,5,2025-11-05,2025-11-11,5,4,5,45,28,confirmed_reentry
+no has cambiado||baby rasta & noriel & hades66,6,2025-11-15,2025-11-26,10,5,2,47,40,confirmed_reentry
+no pienso llamar||soge culebra,2,2025-02-28,2025-03-02,1,138,1,50,50,uncertain_reappearance
+no te quieren conmigo||gaby music & lunay & luar la l,2,2025-02-28,2025-03-02,1,71,12,12,11,uncertain_reappearance
+no te quieren conmigo||gaby music & lunay & luar la l,3,2025-03-13,2025-03-15,1,12,10,15,14,uncertain_reappearance
+no te quieren conmigo||gaby music & lunay & luar la l,4,2025-03-24,2025-03-26,1,10,16,16,16,uncertain_reappearance
+no_se_ve.mp3||emilia,2,2024-12-19,2025-01-06,17,46,15,50,42,confirmed_reentry
+no_se_ve.mp3||emilia,3,2025-01-20,2025-01-27,6,15,14,49,42,confirmed_reentry
+no_se_ve.mp3||emilia & ludmilla & zecca,2,2024-10-13,2024-10-29,15,128,6,45,43,confirmed_reentry
+nochentera||vicco,2,2024-10-06,2024-11-19,43,142,2,50,49,confirmed_reentry
+nochentera||vicco,3,2024-11-20,2024-12-03,12,2,2,45,45,confirmed_reentry
+nochentera||vicco,4,2024-12-04,2024-12-31,26,2,10,50,20,confirmed_reentry
+oa||anuel aa & quevedo & maluma,2,2025-02-28,2025-03-02,1,136,12,32,32,uncertain_reappearance
+oa||anuel aa & quevedo & maluma,3,2025-03-13,2025-03-15,1,12,10,37,33,uncertain_reappearance
+oa||anuel aa & quevedo & maluma,4,2025-03-24,2025-03-26,1,10,33,34,30,uncertain_reappearance
+offline||young miko,2,2025-06-01,2025-06-03,1,56,13,49,45,confirmed_reentry
+ohnana||kapo,2,2025-07-10,2025-07-12,1,7,32,7,2,uncertain_reappearance
+ohnana||kapo,3,2025-08-12,2025-08-14,1,32,106,2,2,uncertain_reappearance
+orgullosa de papá||cano,2,2025-11-02,2025-11-14,11,2,3,50,45,confirmed_reentry
+orgullosa de papá||cano,3,2025-11-16,2025-11-23,6,3,1,45,45,confirmed_reentry
+pacto (feat. bryant myers & dei v) - remix||jay wheeler & anuel aa & hades66,2,2024-08-29,2024-09-01,2,32,29,50,36,confirmed_reentry
+pacto (feat. bryant myers & dei v) - remix||jay wheeler & anuel aa & hades66,3,2024-09-29,2024-10-02,2,29,5,49,45,confirmed_reentry
+passoa||jhayco & kapo,2,2025-08-17,2025-08-20,2,1,19,40,19,confirmed_reentry
+pedro||jaxomy & agatino romero & raffaella carrà,2,2025-05-15,2025-05-19,3,32,3,50,42,confirmed_reentry
+peligrosa||floyymenor,2,2025-08-12,2025-08-14,1,13,106,23,3,uncertain_reappearance
+perreo lento||chris jedi & gaby music & dei v,2,2025-03-13,2025-03-15,1,12,10,38,28,uncertain_reappearance
+perreo lento||chris jedi & gaby music & dei v,3,2025-03-24,2025-03-26,1,10,4,46,43,uncertain_reappearance
+perro negro||bad bunny,2,2025-02-28,2025-03-02,1,138,12,15,15,uncertain_reappearance
+perro negro||bad bunny,3,2025-03-13,2025-03-15,1,12,10,16,16,uncertain_reappearance
+perro negro||bad bunny,4,2025-03-24,2025-03-26,1,10,33,21,17,uncertain_reappearance
+perro negro||bad bunny,5,2025-04-27,2025-05-31,33,33,1,40,40,confirmed_reentry
+piribiri||jc reyes & pedro calderon,2,2024-08-21,2024-08-29,7,13,1,48,48,confirmed_reentry
+piribiri||jc reyes & pedro calderon,3,2024-08-29,2024-09-03,4,1,27,49,37,confirmed_reentry
+playa del inglés||quevedo,2,2024-10-13,2024-12-03,50,149,10,50,48,confirmed_reentry
+polaris - remix||saiko & feid & quevedo,2,2025-02-28,2025-03-02,1,263,12,34,32,uncertain_reappearance
+polaris - remix||saiko & feid & quevedo,3,2025-03-13,2025-03-15,1,12,10,41,38,uncertain_reappearance
+polaris - remix||saiko & feid & quevedo,4,2025-03-24,2025-03-26,1,10,26,32,31,uncertain_reappearance
+potra salvaje - hard remix||isabel aaiún & fernando moreno,2,2025-07-10,2025-07-12,1,43,32,4,3,uncertain_reappearance
+potra salvaje - hard remix||isabel aaiún & fernando moreno,3,2025-08-12,2025-08-14,1,32,37,12,12,uncertain_reappearance
+potra salvaje - hard remix||isabel aaiún & fernando moreno,4,2025-09-19,2025-09-23,3,37,2,41,41,confirmed_reentry
+potra salvaje||isabel aaiún,2,2025-07-10,2025-07-12,1,4,32,38,14,uncertain_reappearance
+potra salvaje||isabel aaiún,3,2025-08-12,2025-08-14,1,32,10,41,38,uncertain_reappearance
+potra salvaje||isabel aaiún,4,2025-08-23,2025-08-25,1,10,4,43,42,confirmed_reentry
+problemas mentales||jzaeb & eix,2,2025-03-20,2025-03-22,1,1,1,22,22,confirmed_reentry
+punto g||quevedo,2,2024-08-29,2024-09-03,4,104,21,50,43,confirmed_reentry
+punto g||quevedo,3,2024-09-23,2024-10-02,8,21,5,50,46,confirmed_reentry
+punto g||quevedo,4,2024-10-06,2024-11-21,45,5,4,50,46,confirmed_reentry
+punto g||quevedo,5,2024-11-24,2024-11-26,1,4,21,46,40,confirmed_reentry
+punto g||quevedo,6,2024-12-16,2025-01-07,21,21,7,44,42,confirmed_reentry
+qlona||karol g,2,2025-02-28,2025-03-02,1,194,12,31,31,uncertain_reappearance
+qlona||karol g,3,2025-03-13,2025-03-15,1,12,10,39,39,uncertain_reappearance
+qlona||karol g,4,2025-03-24,2025-03-26,1,10,5,47,39,uncertain_reappearance
+qlona||karol g,5,2025-03-30,2025-04-01,1,5,8,48,43,confirmed_reentry
+qlona||karol g,6,2025-04-08,2025-04-20,11,8,1,50,50,confirmed_reentry
+qlona||karol g,7,2025-04-20,2025-05-31,40,1,1,30,30,confirmed_reentry
+qlona||karol g,8,2025-05-31,2025-06-22,21,1,4,49,49,confirmed_reentry
+qlona||karol g,9,2025-06-25,2025-06-27,1,4,1,50,50,confirmed_reentry
+qlona||karol g,10,2025-06-27,2025-07-05,7,1,6,50,43,uncertain_reappearance
+qlona||karol g,11,2025-07-10,2025-07-12,1,6,32,43,11,uncertain_reappearance
+qlona||karol g,12,2025-08-12,2025-08-14,1,32,67,21,21,uncertain_reappearance
+"quevedo: bzrp music sessions, vol. 52||bizarrap & quevedo",2,2024-08-29,2024-09-03,4,104,24,45,38,confirmed_reentry
+"quevedo: bzrp music sessions, vol. 52||bizarrap & quevedo",3,2024-09-26,2024-10-02,5,24,2,47,47,confirmed_reentry
+"quevedo: bzrp music sessions, vol. 52||bizarrap & quevedo",4,2024-10-03,2025-01-01,89,2,3,47,43,confirmed_reentry
+quien es dei v?||dei v,2,2025-02-28,2025-03-02,1,158,12,40,35,uncertain_reappearance
+quien es dei v?||dei v,3,2025-03-13,2025-03-15,1,12,10,48,40,uncertain_reappearance
+quien es dei v?||dei v,4,2025-03-24,2025-03-26,1,10,15,44,40,uncertain_reappearance
+rapido (with cris mj)||dei v,2,2025-06-16,2025-06-18,1,1,23,27,10,uncertain_reappearance
+rapido (with cris mj)||dei v,3,2025-07-10,2025-07-12,1,23,32,13,7,uncertain_reappearance
+rapido (with cris mj)||dei v,4,2025-08-12,2025-08-14,1,32,106,7,5,uncertain_reappearance
+rara vez||taiu & milo j,2,2024-09-23,2024-10-07,13,129,7,48,34,confirmed_reentry
+rara vez||taiu & milo j,3,2024-10-13,2024-10-22,8,7,4,49,45,confirmed_reentry
+rara vez||taiu & milo j,4,2024-10-25,2024-12-04,39,4,6,50,47,confirmed_reentry
+rara vez||taiu & milo j,5,2024-12-09,2024-12-13,3,6,1,49,49,confirmed_reentry
+"rauw alejandro: bzrp music sessions, vol. 56||bizarrap & rauw alejandro",2,2024-10-06,2024-10-08,1,105,6,49,48,confirmed_reentry
+real gangsta love||trueno,2,2025-07-10,2025-07-12,1,35,32,3,3,uncertain_reappearance
+real gangsta love||trueno,3,2025-08-12,2025-08-14,1,32,81,6,6,uncertain_reappearance
+real gangsta love||trueno,4,2025-11-02,2025-11-11,8,81,6,50,43,confirmed_reentry
+reina||mora,2,2025-02-28,2025-03-02,1,183,12,27,26,uncertain_reappearance
+reina||mora,3,2025-03-13,2025-03-15,1,12,10,29,28,uncertain_reappearance
+reina||mora,4,2025-03-24,2025-03-26,1,10,23,33,31,uncertain_reappearance
+remix exclusivo||feid,2,2024-05-29,2024-05-31,1,12,5,50,45,confirmed_reentry
+"ride or die, pt. 2 (with villano antillano & tokischa)||sevdaliza & villano antillano & tokischa",2,2025-04-27,2025-05-10,12,2,3,50,42,confirmed_reentry
+romero santo||dellafuente,2,2025-06-16,2025-06-18,1,1,4,43,42,confirmed_reentry
+rompeolas||martin urrutia,2,2025-04-12,2025-04-18,5,1,1,39,39,confirmed_reentry
+rueda||rvfv,2,2025-06-02,2025-06-05,2,1,36,50,21,uncertain_reappearance
+rueda||rvfv,3,2025-07-10,2025-07-12,1,36,32,45,40,uncertain_reappearance
+rueda||rvfv,4,2025-08-12,2025-08-14,1,32,1,48,48,uncertain_reappearance
+s91||karol g,2,2024-08-29,2024-09-01,2,45,4,49,43,confirmed_reentry
+santa||rvssian,2,2025-07-10,2025-07-12,1,50,32,11,9,uncertain_reappearance
+santa||rvssian,3,2025-08-12,2025-08-14,1,32,106,14,12,uncertain_reappearance
+se me olvida||maisak & feid,2,2025-11-02,2025-11-04,1,71,1,50,50,confirmed_reentry
+se me olvida||maisak & feid,3,2025-11-04,2025-11-10,5,1,7,50,42,confirmed_reentry
+seda||bad bunny,2,2024-12-24,2024-12-28,3,72,24,34,31,confirmed_reentry
+seda||bad bunny,3,2025-01-20,2025-01-22,1,24,23,41,33,confirmed_reentry
+sexesexy||mushkaa,2,2025-03-31,2025-04-04,3,1,1,47,47,confirmed_reentry
+sexesexy||mushkaa,3,2025-04-04,2025-04-10,5,1,4,49,43,confirmed_reentry
+seya||gims,2,2025-02-03,2025-02-14,10,106,1,50,50,confirmed_reentry
+seya||gims,3,2025-02-14,2025-02-26,11,1,2,50,50,confirmed_reentry
+"shakira: bzrp music sessions, vol. 53||bizarrap & shakira",2,2024-07-01,2024-07-03,1,45,16,47,47,confirmed_reentry
+si antes te hubiera conocido||karol g,2,2025-07-10,2025-07-12,1,19,32,1,1,uncertain_reappearance
+si antes te hubiera conocido||karol g,3,2025-08-12,2025-08-14,1,32,106,1,1,uncertain_reappearance
+si no es contigo||cris mj,2,2025-07-10,2025-07-12,1,23,32,39,31,uncertain_reappearance
+si no es contigo||cris mj,3,2025-08-12,2025-08-14,1,32,10,32,31,uncertain_reappearance
+si no es contigo||cris mj,4,2025-08-23,2025-08-25,1,10,27,42,42,confirmed_reentry
+si no estás||iñigo quintero,2,2025-02-28,2025-03-02,1,162,12,38,37,uncertain_reappearance
+si no estás||iñigo quintero,3,2025-03-13,2025-03-15,1,12,2,43,43,uncertain_reappearance
+si no estás||iñigo quintero,4,2025-03-16,2025-03-19,2,2,1,48,48,confirmed_reentry
+si no estás||iñigo quintero,5,2025-03-19,2025-03-21,1,1,1,46,46,confirmed_reentry
+si no estás||iñigo quintero,6,2025-03-21,2025-03-23,1,1,1,47,47,confirmed_reentry
+si no estás||iñigo quintero,7,2025-03-23,2025-03-26,2,1,5,48,39,uncertain_reappearance
+si no estás||iñigo quintero,8,2025-03-30,2025-04-02,2,5,2,47,47,confirmed_reentry
+si sabe ferxxo||blessd,2,2025-01-29,2025-01-31,1,2,29,32,27,uncertain_reappearance
+"si si si si (feat. eladio carrion, bryant myers, dei v)||the academy: segunda misión & justin quiles & lenny tavárez",2,2025-04-01,2025-04-06,4,1,22,26,16,confirmed_reentry
+"si si si si (feat. eladio carrion, bryant myers, dei v)||the academy: segunda misión & justin quiles & lenny tavárez",3,2025-04-27,2025-05-05,7,22,35,50,37,confirmed_reentry
+sin gato (miau!)||rels b,2,2024-05-29,2024-06-03,4,2,1,48,48,confirmed_reentry
+sorry 4 that much||feid,2,2025-07-10,2025-07-12,1,32,6,40,40,uncertain_reappearance
+star||jc reyes,2,2025-10-20,2025-10-23,2,1,36,49,7,confirmed_reentry
+suano||ntg & amenazzy,2,2025-07-10,2025-07-12,1,56,23,27,27,uncertain_reappearance
+suano||ntg & amenazzy,3,2025-08-03,2025-08-09,5,23,1,50,50,confirmed_reentry
+supernova||saiko,2,2024-10-13,2024-10-19,5,149,2,50,49,confirmed_reentry
+supernova||saiko,3,2024-10-20,2024-10-23,2,2,1,49,49,confirmed_reentry
+supernova||saiko,4,2024-10-23,2024-10-26,2,1,13,47,42,confirmed_reentry
+supernova||saiko,5,2024-11-07,2024-11-09,1,13,2,50,50,confirmed_reentry
+supernova||saiko,6,2024-11-10,2024-11-12,1,2,13,49,43,confirmed_reentry
+supernova||saiko,7,2024-11-24,2024-11-26,1,13,21,45,40,confirmed_reentry
+supernova||saiko,8,2024-12-16,2025-04-28,132,21,6,33,33,confirmed_reentry
+tacos gucci||anuel aa,2,2025-02-23,2025-02-25,1,6,4,40,23,uncertain_reappearance
+tacos gucci||anuel aa,3,2025-02-28,2025-03-04,3,4,2,49,49,uncertain_reappearance
+también||myke towers,2,2025-08-24,2025-09-02,8,1,87,47,5,confirmed_reentry
+thalía - remix||cyril kamer & rvfv & polimá westcoast,2,2025-07-20,2025-07-22,1,3,1,49,49,confirmed_reentry
+thalía - remix||cyril kamer & rvfv & polimá westcoast,3,2025-07-22,2025-07-24,1,1,20,43,25,uncertain_reappearance
+thalía - remix||cyril kamer & rvfv & polimá westcoast,4,2025-08-12,2025-08-14,1,20,10,38,38,uncertain_reappearance
+thalía||cyril kamer,2,2025-03-24,2025-03-26,1,10,71,11,9,uncertain_reappearance
+the emptiness machine||linkin park,2,2025-09-21,2025-09-26,4,11,5,39,30,confirmed_reentry
+the emptiness machine||linkin park,3,2025-09-30,2025-10-02,1,5,1,46,46,confirmed_reentry
+tqg||karol g,2,2024-08-28,2025-07-22,327,103,12,46,30,confirmed_reentry
+tqg||karol g,3,2025-08-02,2025-08-04,1,12,5,49,47,confirmed_reentry
+tqmqa||eladio carrion,2,2024-12-24,2024-12-26,1,8,18,48,32,confirmed_reentry
+tqmqa||eladio carrion,3,2025-01-12,2025-01-21,8,18,6,15,15,confirmed_reentry
+trato de estar bien||duki,2,2025-11-03,2025-11-06,2,1,4,45,44,confirmed_reentry
+trending remix (with myke towers)||dei v,2,2025-03-13,2025-03-15,1,11,10,10,10,uncertain_reappearance
+trending remix (with myke towers)||dei v,3,2025-03-24,2025-03-26,1,10,107,12,10,uncertain_reappearance
+trending remix (with myke towers)||dei v,4,2025-07-10,2025-07-12,1,107,9,44,44,uncertain_reappearance
+tu silueta||diegote,2,2025-08-12,2025-08-14,1,30,76,8,6,uncertain_reappearance
+tu$$i (with dei v)||yovngchimi,2,2025-03-13,2025-03-15,1,12,10,14,11,uncertain_reappearance
+tu$$i (with dei v)||yovngchimi,3,2025-03-24,2025-03-26,1,10,33,14,14,uncertain_reappearance
+tu$$i (with dei v)||yovngchimi,4,2025-04-27,2025-04-29,1,33,73,43,28,uncertain_reappearance
+tu$$i (with dei v)||yovngchimi,5,2025-07-10,2025-07-12,1,73,3,46,46,uncertain_reappearance
+tu$$i (with dei v)||yovngchimi,6,2025-07-14,2025-07-17,2,3,8,49,44,confirmed_reentry
+tu$$i (with dei v)||yovngchimi,7,2025-07-24,2025-07-26,1,8,16,48,38,confirmed_reentry
+tu$$i (with dei v)||yovngchimi,8,2025-08-10,2025-08-12,1,16,1,50,50,uncertain_reappearance
+tu$$i (with dei v)||yovngchimi,9,2025-08-12,2025-08-14,1,1,3,46,46,uncertain_reappearance
+un desperdicio||rels b,2,2025-04-28,2025-05-01,2,1,15,34,29,confirmed_reentry
+un rodeoooo||rels b,2,2024-08-29,2024-09-05,6,38,19,47,37,confirmed_reentry
+un x100to||grupo frontera & bad bunny,2,2024-06-10,2024-06-12,1,24,3,50,50,confirmed_reentry
+una bachata||lola indigo,2,2025-02-28,2025-03-02,1,25,12,18,18,uncertain_reappearance
+una bachata||lola indigo,3,2025-03-13,2025-03-15,1,12,10,30,30,uncertain_reappearance
+una bachata||lola indigo,4,2025-03-24,2025-03-26,1,10,12,35,32,uncertain_reappearance
+una bachata||lola indigo,5,2025-04-06,2025-04-11,4,12,17,49,40,confirmed_reentry
+una foto remix (feat. emilia)||mesita & nicki nicole & tiago pzk,2,2025-02-28,2025-03-02,1,49,12,7,7,uncertain_reappearance
+una foto remix (feat. emilia)||mesita & nicki nicole & tiago pzk,3,2025-03-13,2025-03-15,1,12,10,11,11,uncertain_reappearance
+una foto remix (feat. emilia)||mesita & nicki nicole & tiago pzk,4,2025-03-24,2025-03-26,1,10,82,15,14,uncertain_reappearance
+vagabundo||sebastian yatra & manuel turizo & beéle,2,2024-09-23,2024-09-27,3,129,116,23,17,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,3,2025-01-20,2025-01-22,1,116,38,36,32,uncertain_reappearance
+vagabundo||sebastian yatra & manuel turizo & beéle,4,2025-02-28,2025-03-02,1,38,12,44,43,uncertain_reappearance
+vagabundo||sebastian yatra & manuel turizo & beéle,5,2025-03-13,2025-03-15,1,12,4,47,46,uncertain_reappearance
+vagabundo||sebastian yatra & manuel turizo & beéle,6,2025-03-18,2025-03-29,10,4,2,48,45,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,7,2025-03-30,2025-04-01,1,2,3,41,41,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,8,2025-04-03,2025-04-05,1,3,7,45,44,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,9,2025-04-11,2025-04-13,1,7,4,50,48,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,10,2025-04-16,2025-04-21,4,4,2,50,50,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,11,2025-04-22,2025-06-03,41,2,2,47,47,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,12,2025-06-04,2025-06-09,4,2,7,42,42,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,13,2025-06-15,2025-06-17,1,7,1,45,45,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,14,2025-06-17,2025-06-22,4,1,13,50,41,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,15,2025-07-04,2025-07-06,1,13,5,50,48,uncertain_reappearance
+vagabundo||sebastian yatra & manuel turizo & beéle,16,2025-07-10,2025-07-22,11,5,3,47,46,uncertain_reappearance
+vagabundo||sebastian yatra & manuel turizo & beéle,17,2025-07-24,2025-07-28,3,3,3,49,49,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,18,2025-07-30,2025-08-04,4,3,3,50,48,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,19,2025-08-06,2025-08-11,4,3,2,50,48,uncertain_reappearance
+vagabundo||sebastian yatra & manuel turizo & beéle,20,2025-08-12,2025-08-14,1,2,1,49,49,uncertain_reappearance
+vagabundo||sebastian yatra & manuel turizo & beéle,21,2025-08-14,2025-08-17,2,1,7,48,40,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,22,2025-08-23,2025-08-25,1,7,8,39,39,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,23,2025-09-01,2025-09-09,7,8,2,49,49,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,24,2025-09-10,2025-10-06,25,2,7,48,37,confirmed_reentry
+vagabundo||sebastian yatra & manuel turizo & beéle,25,2025-10-12,2025-10-14,1,7,3,45,45,confirmed_reentry
+vista al mar||quevedo,2,2024-06-17,2024-07-22,34,28,1,50,50,confirmed_reentry
+vista al mar||quevedo,3,2024-07-22,2024-07-26,3,1,4,50,49,confirmed_reentry
+"vvs switch (feat. hades66, luar la l & cdobleta) - remix||pressure 9x19 & anuel aa & yovngchimi",2,2025-03-24,2025-03-26,1,8,5,40,38,uncertain_reappearance
+wanda||quevedo,2,2024-10-06,2024-12-05,59,142,3,50,49,confirmed_reentry
+we can't be friends (wait for your love)||ariana grande,2,2025-03-13,2025-03-15,1,3,3,34,33,uncertain_reappearance
+we can't be friends (wait for your love)||ariana grande,3,2025-03-17,2025-03-19,1,3,2,50,47,confirmed_reentry
+where she goes||bad bunny,2,2024-10-06,2024-10-14,7,139,15,25,25,confirmed_reentry
+wya remix red||j abdiel & de la rose & yan block,2,2025-06-26,2025-07-04,7,8,7,38,26,uncertain_reappearance
+wya remix red||j abdiel & de la rose & yan block,3,2025-07-10,2025-07-12,1,7,32,22,22,uncertain_reappearance
+wya remix red||j abdiel & de la rose & yan block,4,2025-08-12,2025-08-14,1,32,10,27,27,uncertain_reappearance
+wya remix red||j abdiel & de la rose & yan block,5,2025-08-23,2025-08-25,1,10,70,45,28,confirmed_reentry
+wya remix red||j abdiel & de la rose & yan block,6,2025-11-02,2025-11-04,1,70,13,43,42,confirmed_reentry
+x'clusivo - remix||gonzy & saiko & arcángel,2,2025-03-13,2025-03-15,1,11,10,1,1,uncertain_reappearance
+x'clusivo - remix||gonzy & saiko & arcángel,3,2025-03-24,2025-03-26,1,10,107,1,1,uncertain_reappearance
+x'clusivo - remix||gonzy & saiko & arcángel,4,2025-07-10,2025-07-12,1,107,32,19,19,uncertain_reappearance
+x'clusivo - remix||gonzy & saiko & arcángel,5,2025-08-12,2025-08-14,1,32,60,22,19,uncertain_reappearance
+x'clusivo||gonzy,2,2025-02-28,2025-03-02,1,29,8,3,3,uncertain_reappearance
+yandel 150||yandel,2,2024-08-29,2024-09-03,4,104,21,46,35,confirmed_reentry
+yo lo soñé||saiko,2,2025-07-10,2025-07-12,1,74,32,33,33,uncertain_reappearance
+yo lo soñé||saiko,3,2025-08-12,2025-08-14,1,32,3,43,43,uncertain_reappearance
+yo sé||yan block & torrres,2,2025-11-02,2025-11-04,1,2,24,46,8,confirmed_reentry
+yotuloko||omar montes & rels b,2,2025-08-12,2025-08-14,1,30,84,29,25,uncertain_reappearance
+"young miko: bzrp music sessions, vol. 58||bizarrap & young miko",2,2025-02-28,2025-03-02,1,47,12,11,10,uncertain_reappearance
+"young miko: bzrp music sessions, vol. 58||bizarrap & young miko",3,2025-03-13,2025-03-15,1,12,10,18,18,uncertain_reappearance
+"young miko: bzrp music sessions, vol. 58||bizarrap & young miko",4,2025-03-24,2025-03-26,1,10,30,29,26,uncertain_reappearance
+"young miko: bzrp music sessions, vol. 58||bizarrap & young miko",5,2025-04-24,2025-04-26,1,30,1,50,50,confirmed_reentry
+zorra||nebulossa,2,2025-02-19,2025-05-13,82,15,6,30,22,confirmed_reentry

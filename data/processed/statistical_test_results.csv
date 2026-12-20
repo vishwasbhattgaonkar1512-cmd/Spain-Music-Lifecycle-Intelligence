@@ -1,0 +1,5 @@
+hypothesis_id,description,unit_of_analysis,test_name,n_total,statistic,p_value,effect_size_name,effect_size,p_value_bh_fdr,significant_fdr_05
+H1,Initial observed rank vs observed persistence (non-left-censored),song_id,Spearman rank correlation,525,-0.1329530484725581,0.002268391934897583,spearman_rho,-0.1329530484725581,0.003024522579863444,True
+H2,Album vs Single observed chart days,song_id,Mann-Whitney U,575,30495.5,5.197247619154866e-08,rank_biserial_r,0.2619318456846895,1.0394495238309733e-07,True
+H3,Explicit vs Non-explicit observed chart days,song_id,Mann-Whitney U,575,38304.5,0.2391640150958202,rank_biserial_r,0.05711999999999995,0.2391640150958202,False
+H4,First spell vs first confirmed re-entry spell duration (paired by song),song_id (paired),Wilcoxon signed-rank,183,3417.0,1.4595095966598725e-08,median_diff_days,4.0,5.83803838663949e-08,True

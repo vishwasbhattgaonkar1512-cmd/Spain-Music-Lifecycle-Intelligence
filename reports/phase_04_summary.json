@@ -1,0 +1,148 @@
+{
+  "target_summary": {
+    "total_rows": 27700,
+    "exit_within_1_valid_day": {
+      "eligible_rows": 27400,
+      "excluded_rows": 300,
+      "positive_exits": 943,
+      "prevalence": 0.034416058394160585
+    },
+    "exit_within_3_valid_days": {
+      "eligible_rows": 26823,
+      "excluded_rows": 877,
+      "positive_exits": 2299,
+      "prevalence": 0.08571002497856317
+    },
+    "exit_within_7_valid_days": {
+      "eligible_rows": 25716,
+      "excluded_rows": 1984,
+      "positive_exits": 4151,
+      "prevalence": 0.16141701664333488
+    }
+  },
+  "leakage_audit": {
+    "forbidden_columns_present": [],
+    "leakage_check_passed": true,
+    "columns_with_nulls": {}
+  },
+  "split_info": {
+    "total_unique_dates": 554,
+    "embargo_valid_days": 7,
+    "train_dates": [
+      "2024-05-18",
+      "2025-04-17"
+    ],
+    "val_dates": [
+      "2025-04-25",
+      "2025-08-14"
+    ],
+    "test_dates": [
+      "2025-08-22",
+      "2025-11-27"
+    ]
+  },
+  "horizon_summaries": {
+    "exit_within_1_valid_day": {
+      "best_model": "RandomForest",
+      "test_metrics_raw": {
+        "prevalence": 0.0443298969072165,
+        "roc_auc": 0.9037791324853867,
+        "pr_auc": 0.3716101439037343,
+        "brier_score": 0.03457248619091441,
+        "log_loss": 0.12495165183117395,
+        "balanced_accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "test_metrics_calibrated": {
+        "prevalence": 0.0443298969072165,
+        "roc_auc": 0.9037791324853867,
+        "pr_auc": 0.3716101439037343,
+        "brier_score": 0.03455118818838085,
+        "log_loss": 0.13043784447074033,
+        "balanced_accuracy": 0.573507940091819,
+        "precision": 0.5238095238095238,
+        "recall": 0.15348837209302327,
+        "f1": 0.23741007194244604
+      }
+    },
+    "exit_within_3_valid_days": {
+      "best_model": "RandomForest",
+      "test_metrics_raw": {
+        "prevalence": 0.10252631578947369,
+        "roc_auc": 0.8884239102424231,
+        "pr_auc": 0.4683022827400557,
+        "brier_score": 0.06892943371601781,
+        "log_loss": 0.22707893328873874,
+        "balanced_accuracy": 0.5681748448157852,
+        "precision": 0.5950413223140496,
+        "recall": 0.14784394250513347,
+        "f1": 0.23684210526315788
+      },
+      "test_metrics_calibrated": {
+        "prevalence": 0.10252631578947369,
+        "roc_auc": 0.8884239102424231,
+        "pr_auc": 0.4683022827400557,
+        "brier_score": 0.07102128777736447,
+        "log_loss": 0.24207700607703317,
+        "balanced_accuracy": 0.6347654547197339,
+        "precision": 0.6016949152542372,
+        "recall": 0.2915811088295688,
+        "f1": 0.39280774550484093
+      }
+    },
+    "exit_within_7_valid_days": {
+      "best_model": "RandomForest",
+      "test_metrics_raw": {
+        "prevalence": 0.17802197802197803,
+        "roc_auc": 0.9016518122400474,
+        "pr_auc": 0.6580315986150123,
+        "brier_score": 0.09037812405907077,
+        "log_loss": 0.29006083737391547,
+        "balanced_accuracy": 0.7096586782861293,
+        "precision": 0.7077798861480076,
+        "recall": 0.4604938271604938,
+        "f1": 0.5579655946148093
+      },
+      "test_metrics_calibrated": {
+        "prevalence": 0.17802197802197803,
+        "roc_auc": 0.9016518122400474,
+        "pr_auc": 0.6580315986150123,
+        "brier_score": 0.09299188848596246,
+        "log_loss": 0.30343595379268,
+        "balanced_accuracy": 0.7096586782861293,
+        "precision": 0.7077798861480076,
+        "recall": 0.4604938271604938,
+        "f1": 0.5579655946148093
+      }
+    }
+  },
+  "top_features_h7": [
+    {
+      "feature": "position",
+      "importance_mean": 0.08901284866574286,
+      "importance_std": 0.006109974968196727
+    },
+    {
+      "feature": "prev_position",
+      "importance_mean": 0.014229786653395981,
+      "importance_std": 0.007432448056517068
+    },
+    {
+      "feature": "hist_total_obs_days",
+      "importance_mean": 0.012635427435023727,
+      "importance_std": 0.0015545344199006904
+    },
+    {
+      "feature": "worst_pos_to_date",
+      "importance_mean": 0.01225014450648898,
+      "importance_std": 0.003269318005511714
+    },
+    {
+      "feature": "rolling_std_pos_7d",
+      "importance_mean": 0.01066996948750929,
+      "importance_std": 0.0015170866335029102
+    }
+  ]
+}
