@@ -9,11 +9,11 @@ from app.theme import apply_theme
 apply_theme()
 st.title("Executive Overview")
 
-obs = load_csv("chart_observations.csv")
 songs = load_csv("song_master.csv")
 monthly = load_csv("monthly_churn_metrics.csv")
 lc_sum = load_csv("song_lifecycle_summary.csv")
 p3 = load_json_report("phase_03_summary.json")
+manifest = load_json_report("preprocessing_manifest.json")
 
 c1, c2, c3, c4 = st.columns(4)
 c1.metric("Unique Songs (Provisional)", f"{len(songs):,}")
@@ -23,7 +23,7 @@ c4.metric("Avg Jaccard Similarity", f"{p3['churn']['mean_jaccard_similarity']:.4
 
 c5, c6, c7, c8 = st.columns(4)
 c5.metric("Valid Chart Dates", f"{p3['churn']['total_valid_dates']:,}")
-c6.metric("Canonical Observations", f"{len(obs):,}")
+c6.metric("Canonical Observations", f"{manifest['output_row_counts']['chart_observations']:,}")
 c7.metric("Median Spell Duration", f"{p3['spells']['median_observed_days']:.1f} d")
 c8.metric("Confirmed Re-entries", f"{p3['reentry']['confirmed_reentry_events']:,}")
 

@@ -30,13 +30,13 @@ st.markdown(
 )
 
 try:
-    obs = load_csv("chart_observations.csv")
     songs = load_csv("song_master.csv")
     p3 = load_json_report("phase_03_summary.json")
+    manifest = load_json_report("preprocessing_manifest.json")
 
     c1, c2, c3, c4 = st.columns(4)
-    c1.metric("Canonical Observations", f"{len(obs):,}")
-    c2.metric("Valid Chart Dates", f"{obs['date_standardized'].nunique():,}")
+    c1.metric("Canonical Observations", f"{manifest['output_row_counts']['chart_observations']:,}")
+    c2.metric("Valid Chart Dates", f"{p3['churn']['total_valid_dates']:,}")
     c3.metric("Provisional Song IDs", f"{len(songs):,}")
     c4.metric("Confirmed Re-entries", f"{p3['reentry']['confirmed_reentry_events']:,}")
 

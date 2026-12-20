@@ -15,6 +15,11 @@ REPORTS_DIR = Path("reports")
 MODELS_DIR = Path("models/phase_04")
 
 
+def has_csv(filename: str) -> bool:
+    """Return True if a processed CSV exists on disk."""
+    return (PROCESSED_DIR / filename).exists()
+
+
 @st.cache_data(show_spinner=False)
 def load_csv(filename: str) -> pd.DataFrame:
     """Load a processed CSV safely with clear error reporting."""
