@@ -19,8 +19,10 @@
 | **3. Comprehensive Research Paper (PDF)** | [SMLI_Comprehensive_Research_Paper.pdf](reports/research_paper/SMLI_Comprehensive_Research_Paper.pdf) |
 | **4. Research Paper (DOCX / Markdown)** | [DOCX](reports/research_paper/SMLI_Comprehensive_Research_Paper.docx) \| [Markdown](reports/research_paper/SMLI_Comprehensive_Research_Paper.md) |
 | **5. References, Figure Index & Reproducibility** | [IEEE References](reports/research_paper/SMLI_Research_Paper_References.md) \| [Figure Index](reports/research_paper/SMLI_Figure_Index.md) \| [Reproducibility Guide](reports/research_paper/SMLI_Research_Reproducibility_Guide.md) |
-| **6. Project Explanation Video** | *Pending — URL to be added* |
-| **7. Internship Experience & Feedback Video** | *Pending — URL to be added* |
+| **6. Project Explanation & Live Demonstration** | [Watch Project Video](https://drive.google.com/file/d/1Xy4huDTe3I3EuqrDxHtvlIu02RgG4AFc/view?usp=sharing) — Complete project overview, technical approach, and dashboard walkthrough. |
+| **7. Internship Experience & Feedback** | [Watch Internship Video](https://drive.google.com/file/d/1RyIqdxeRTKEHmgmnhTg5yOkTCf-5W8sr/view?usp=sharing) — Internship journey, project experience, learning outcomes, and feedback. |
+
+*Note: Ensure both Google Drive videos are accessible to reviewers with the link-sharing permission set to **Anyone with the link — Viewer**.*
 
 ---
 
